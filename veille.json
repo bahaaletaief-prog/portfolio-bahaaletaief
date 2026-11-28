@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-11-28T00:06:14Z",
+ "updatedAt": "2026-11-28T16:57:56Z",
  "articles": [
+  {
+   "id": "4a71b24513490503",
+   "source": "ZDNet",
+   "title": "SAP : des pirates ciblent son code source sur GitHub avec l'aide de l'IA",
+   "link": "https://www.zdnet.fr/actualites/sap-des-pirates-ciblent-son-code-source-sur-github-avec-laide-de-lia-508869.htm#xtor=RSS-1",
+   "summary": "SAP confirme un incident de sécurité informatique. Selon Der Spiegel, les attaquants ont ciblé les dépôts GitHub de l'éditeur allemand en dérobant des jetons d'authentification d'employés, probablement via une IA agentique. À ce stade,…",
+   "date": "2026-11-28T10:11:58Z",
+   "local": false
+  },
+  {
+   "id": "8fa55c891ad2e738",
+   "source": "ZDNet",
+   "title": "US Open à New York : Holafly États-Unis illimitée évite les mauvaises surprises de data",
+   "link": "https://www.zdnet.fr/publicite/us-open-a-new-york-holafly-etats-unis-illimitee-evite-les-mauvaises-surprises-de-data-501136.htm#xtor=RSS-1",
+   "summary": "Direction New York pour suivre l'US Open ? L'eSIM Holafly États-Unis propose de la data illimitée à prix fixe par jour, sans surprise de facturation.",
+   "date": "2026-11-28T10:11:44Z",
+   "local": false
+  },
   {
    "id": "d6799fee408861cf",
    "source": "IT-Connect",
@@ -206,24 +224,6 @@
    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
    "date": "2026-11-26T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "a8c0a5b3d64967b3",
-   "source": "ZDNet",
-   "title": "Artex et les autres : ces « frameworks » offensifs basés sur l’IA qui accélèrent le tempo de la menace",
-   "link": "https://www.zdnet.fr/actualites/artex-et-les-autres-ces-frameworks-offensifs-bases-sur-lia-qui-accelerent-le-tempo-de-la-menace-508642.htm#xtor=RSS-1",
-   "summary": "Derrière Artex, cet outil qui permet d’automatiser des attaques, plusieurs dizaines d’autres « frameworks » ont également été identifiés. Autant d’outils qui permettent aux attaquants de prendre de vitesse les défenseurs.",
-   "date": "2026-11-26T10:11:38Z",
-   "local": false
-  },
-  {
-   "id": "d595995231ea72ae",
-   "source": "ZDNet",
-   "title": "ZDNET Morning 26/11/2026 : Incident de sécurité chez 1Password, Le secteur financier évalue le quantique, Starmind : un réseau de datacenters IA en orbite,...",
-   "link": "https://www.zdnet.fr/actualites/zdnet-morning-26-11-2026-incident-de-securite-chez-1password-le-secteur-financier-evalue-le-quantique-starmind-un-reseau-de-datacenters-ia-en-orbite-508680.htm#xtor=RSS-1",
-   "summary": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-   "date": "2026-11-26T10:11:33Z",
    "local": false
   },
   {
