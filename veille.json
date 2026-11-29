@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-11-28T16:57:56Z",
+ "updatedAt": "2026-11-29T13:30:38Z",
  "articles": [
+  {
+   "id": "b6f252f225ec5bba",
+   "source": "IT-Connect",
+   "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+   "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+   "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been…",
+   "date": "2026-11-29T13:15:25Z",
+   "local": false
+  },
   {
    "id": "4a71b24513490503",
    "source": "ZDNet",
@@ -197,15 +206,6 @@
    "link": "https://www.it-connect.fr/navires-pirates-iran-fortigate/",
    "summary": "Pétroliers, méthanier : jusqu'à 50 navires auraient subi une cyberattaque via des pare-feu FortiGate non patchés. Washington soupçonne l'Iran. Le post Jusqu’à 50 navires piratés via des failles FortiGate : l’Iran soupçonné par les…",
    "date": "2026-11-26T16:14:00Z",
-   "local": false
-  },
-  {
-   "id": "525a0784c36f74cb",
-   "source": "IT-Connect",
-   "title": "La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de données",
-   "link": "https://www.it-connect.fr/fifa-cyberattaque-handsome-boy-hacking-club-fuite-donnees/",
-   "summary": "La FIFA confirme un vol de données personnelles et professionnelles, revendiqué par le Handsome Boy Hacking Club : voici ce que l'on sait. Le post La FIFA confirme une cyberattaque : le Handsome Boy Hacking Club revendique le vol de…",
-   "date": "2026-11-26T15:22:58Z",
    "local": false
   },
   {
