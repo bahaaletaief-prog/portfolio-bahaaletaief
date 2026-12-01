@@ -1,6 +1,87 @@
 {
- "updatedAt": "2026-11-30T08:39:43Z",
+ "updatedAt": "2026-12-01T02:31:51Z",
  "articles": [
+  {
+   "id": "a890767fa73de8ec",
+   "source": "LeMagIT",
+   "title": "Datacenters IA en France : The Shift Project alerte sur le manque d’électricité",
+   "link": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite",
+   "summary": "Les projets de datacenters pour l’IA déferlent sur le territoire français, avec à la clé des réservations de puissance électrique qui finissent par concurrencer d’autres projets de décarbonation industrielle, prévient le think tank.",
+   "date": "2026-11-30T20:00:00Z",
+   "local": false
+  },
+  {
+   "id": "43b959ff29434965",
+   "source": "LeMagIT",
+   "title": "Ransomware : un affidé Rhysida s'est également mis à l'IA",
+   "link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
+   "summary": "Le nombre d'enseignes de rançongiciels dont des affidés utilisent l'IA pour conduire leurs attaques continue de progresser. La liste vient de s'allonger avec Rhysida.",
+   "date": "2026-11-30T16:53:00Z",
+   "local": true
+  },
+  {
+   "id": "ea9bf7b90686fa99",
+   "source": "Le Monde Informatique",
+   "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
+   "summary": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements…",
+   "date": "2026-11-30T16:06:08Z",
+   "local": false
+  },
+  {
+   "id": "7c93db7035e663fe",
+   "source": "Le Monde Informatique",
+   "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+   "summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que…",
+   "date": "2026-11-30T14:28:18Z",
+   "local": false
+  },
+  {
+   "id": "f1773ac28c229fe7",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
+   "summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
+   "date": "2026-11-30T14:09:17Z",
+   "local": false
+  },
+  {
+   "id": "e431f48221a18cf9",
+   "source": "Le Monde Informatique",
+   "title": "Identité numérique : Docaposte lance Wallet Ready",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
+   "summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
+   "date": "2026-11-30T12:52:19Z",
+   "local": false
+  },
+  {
+   "id": "514c8d31a84d3c77",
+   "source": "LeMagIT",
+   "title": "Quand la cyberattaque commence dans les systèmes industriels",
+   "link": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
+   "summary": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
+   "date": "2026-11-30T12:40:00Z",
+   "local": true
+  },
+  {
+   "id": "d84bc42ba1a449da",
+   "source": "ZDNet",
+   "title": "L’IA pourrait fragiliser le chiffrement avant l’arrivée des ordinateurs quantiques",
+   "link": "https://www.zdnet.fr/actualites/lia-pourrait-fragiliser-le-chiffrement-avant-larrivee-des-ordinateurs-quantiques-508895.htm#xtor=RSS-1",
+   "summary": "Les progrès de l’intelligence artificielle en mathématiques ravivent les craintes d’une remise en cause des mécanismes cryptographiques.",
+   "date": "2026-11-30T10:11:21Z",
+   "local": false
+  },
+  {
+   "id": "dfd52c1847329212",
+   "source": "ZDNet",
+   "title": "Anthropic, pourquoi sa faille post-quantique ne casse pas le chiffrement RSA",
+   "link": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1",
+   "summary": "Anthropic s'apprête à publier une annonce sur la sécurité du chiffrement post-quantique. Loin des rumeurs d'un cassage de l'algorithme RSA-2048, cette découverte cible les standards censés protéger les entreprises contre les futurs…",
+   "date": "2026-11-30T08:11:19Z",
+   "local": false
+  },
   {
    "id": "18aa0f860928e1f4",
    "source": "Le Monde Informatique",
@@ -56,12 +137,39 @@
    "local": false
   },
   {
+   "id": "5808e1b829ea8cec",
+   "source": "ZDNet",
+   "title": "Laurent Galvani, Fidens by TVH Consulting : Cyber Monday : quand les collaborateurs deviennent la première ligne de défense face aux cybermenaces",
+   "link": "https://www.zdnet.fr/tribune/laurent-galvani-fidens-by-tvh-consulting-cyber-monday-quand-les-collaborateurs-deviennent-la-premiere-ligne-de-defense-face-aux-cybermenaces-508639.htm#xtor=RSS-1",
+   "summary": "Si le Cyber Monday fait le bonheur des acheteurs, il ouvre aussi une brèche dans l'entreprise : phishing chirurgical, fraude au virement, usurpation d'identité. Laurent Galvani, Expert Cybersécurité GRC & Avant-Vente chez Fidens by TVH…",
+   "date": "2026-11-30T05:11:34Z",
+   "local": false
+  },
+  {
+   "id": "28e8a84ca94b6df1",
+   "source": "ZDNet",
+   "title": "La Poste s’entend avec 4 syndicats sur l’IA au travail",
+   "link": "https://www.zdnet.fr/actualites/la-poste-sentend-avec-4-syndicats-sur-lia-au-travail-508909.htm#xtor=RSS-1",
+   "summary": "Pour garantir aux collaborateurs un cadre de confiance, La Poste a signé un accord cadre sur l’IA avec 4 organisations syndicales (CFDT, CGT, FO et CFE-CGC). Signé pour 28 mois, il prévoit notamment la création d’un comité dialogue social.",
+   "date": "2026-11-30T05:11:29Z",
+   "local": false
+  },
+  {
    "id": "b6ad4e86d234c59c",
    "source": "LeMagIT",
-   "title": "Windows Server 2028 mettra l'accent sur la résilience, l'IA et la sécurité",
+   "title": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
    "link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
-   "summary": "Microsoft vient d’officialiser les pré-versions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des…",
-   "date": "2026-11-29T22:14:00Z",
+   "summary": "Microsoft vient d’officialiser les préversions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des…",
+   "date": "2026-11-30T02:30:00Z",
+   "local": false
+  },
+  {
+   "id": "65f84aca9fe11c40",
+   "source": "ZDNet",
+   "title": "Piratage du CHU de Bordeaux : 30 Go de données exfiltrées",
+   "link": "https://www.zdnet.fr/actualites/piratage-du-chu-de-bordeaux-30-go-de-donnees-exfiltrees-508915.htm#xtor=RSS-1",
+   "summary": "Un nouveau gang vient de viser cet établissement de santé, les cybercriminels de « Scarlettgroup ».",
+   "date": "2026-11-30T02:11:05Z",
    "local": false
   },
   {
@@ -71,15 +179,6 @@
    "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
    "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been…",
    "date": "2026-11-29T13:15:25Z",
-   "local": false
-  },
-  {
-   "id": "4a71b24513490503",
-   "source": "ZDNet",
-   "title": "SAP : des pirates ciblent son code source sur GitHub avec l'aide de l'IA",
-   "link": "https://www.zdnet.fr/actualites/sap-des-pirates-ciblent-son-code-source-sur-github-avec-laide-de-lia-508869.htm#xtor=RSS-1",
-   "summary": "SAP confirme un incident de sécurité informatique. Selon Der Spiegel, les attaquants ont ciblé les dépôts GitHub de l'éditeur allemand en dérobant des jetons d'authentification d'employés, probablement via une IA agentique. À ce stade,…",
-   "date": "2026-11-28T10:11:58Z",
    "local": false
   },
   {
@@ -101,57 +200,12 @@
    "local": true
   },
   {
-   "id": "026114624245300f",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques en série, les systèmes IT sous pression",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-es-systemes-it-sous-pression",
-   "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la…",
-   "date": "2026-11-27T15:24:08Z",
-   "local": false
-  },
-  {
-   "id": "8aa8e6d82d674d9e",
-   "source": "Le Monde Informatique",
-   "title": "Le Royaume-Uni rejette une pétition réclamant l’interdiction de nouveaux datacenters dédiés à l'IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-royaume-uni-rejette-une-petition-reclamant-l-interdiction-de-nouveaux-datacenters-dedies-a-l-ia",
-   "summary": "Le gouvernement britannique a déclaré qu’il n’a “aucune intention” d'interdire la construction de nouveaux centres de données destinés à l'IA, malgré une pétition parlementaire dénonçant leur consommation de ressources et leurs…",
-   "date": "2026-11-27T14:50:50Z",
-   "local": false
-  },
-  {
-   "id": "05052e2cee070d55",
-   "source": "Le Monde Informatique",
-   "title": "Binance rétablit les retraits après le piratage de 6,3 Md$ de crypto-actifs",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-retablit-les-retraits-apres-le-piratage-de-6-3-md-de-crypto-actifs",
-   "summary": "Près d’un mois après le vol de crypto-actifs survenu le 29 octobre, Binance annonce avoir achevé la remise en service des retraits sur sa plateforme. L’exchange avait suspendu cette fonctionnalité pour contenir l’incident et sécuriser ses…",
-   "date": "2026-11-27T14:39:12Z",
-   "local": false
-  },
-  {
    "id": "9fe23cca0fddef4a",
    "source": "CNIL",
    "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
    "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
    "summary": "Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les…",
    "date": "2026-11-27T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "6bc062806a4005dc",
-   "source": "ZDNet",
-   "title": "La CNAF bascule ses ordinateurs en libre service de Windows à Linux",
-   "link": "https://www.zdnet.fr/actualites/la-cnaf-bascule-ses-ordinateurs-en-libre-service-de-windows-a-linux-508732.htm#xtor=RSS-1",
-   "summary": "La Caisse Nationale des Affaires Familiales bascule 2400 ordinateurs proposés en libre service dans ses agences vers des systèmes d'exploitation basés sur Linux. Un choix justifié à la fois par des considérations de sécurité, de…",
-   "date": "2026-11-27T11:11:44Z",
-   "local": false
-  },
-  {
-   "id": "e4d829e20062c4a6",
-   "source": "ZDNet",
-   "title": "Test Pebble Index 01 : une bague pour prendre des notes à l’aide d’IA",
-   "link": "https://www.zdnet.fr/guide-achat/test-pebble-index-01-une-bague-pour-prendre-des-notes-a-laide-dia-508766.htm#xtor=RSS-1",
-   "summary": "Cet anneau pourvu d’un bouton ne vous surveille pas 24 heures sur 24, 7 jours sur 7. Il enregistre uniquement ce que vous lui souffler et organise le tout via un agent d’intelligence artificielle installé sur votre smartphone.",
-   "date": "2026-11-27T11:11:33Z",
    "local": false
   },
   {
@@ -171,60 +225,6 @@
    "summary": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
    "date": "2026-11-27T10:06:00Z",
    "local": false
-  },
-  {
-   "id": "358fdfe6361a1076",
-   "source": "Le Monde Informatique",
-   "title": "Cybersécurité : les agents IA prennent le contrôle du cloud plus vite que les entreprises ne sécurisent leurs accès",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-les-agents-ia-prennent-le-controle-du-cloud-plus-vite-que-les-entreprises-ne-securisent-leurs-acces",
-   "summary": "99 % des entreprises utilisent des agents IA dans leurs chaînes de développement. Mais leur capacité à modifier du codeet à intervenir en production progresse plus vite que les dispositifs de sécurité, selon une étude de Palo Alto Networks.",
-   "date": "2026-11-27T09:56:54Z",
-   "local": false
-  },
-  {
-   "id": "953efe4636bb588e",
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 27 novembre 2026 : une semaine d’une intensité sans précédent",
-   "link": "https://www.lemagit.fr/actualites/366655521/Cyberhebdo-du-27-novembre-2026-une-semaine-dune-intensite-sans-precedent",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "date": "2026-11-27T08:45:00Z",
-   "local": false
-  },
-  {
-   "id": "aa2edb604a716904",
-   "source": "LeMagIT",
-   "title": "Jules choisit une passerelle de sécurité souveraine pour ses magasins",
-   "link": "https://www.lemagit.fr/etude/Jules-opte-pour-une-passerelle-de-securite-souveraine-pour-ses-magasins",
-   "summary": "Victime d’une cyberattaque en 2022, l’enseigne de prêt-à-porter masculin a renforcé ses mesures de sécurité, mais s’est heurtée au manque de réactivité de son fournisseur de Gateway américain. Son RSO s’est tourné vers une solution…",
-   "date": "2026-11-27T07:58:00Z",
-   "local": false
-  },
-  {
-   "id": "3053c6f7e41b8532",
-   "source": "ZDNet",
-   "title": "Gmail perso, budget sous 1 000 €, les petites mairies particulièrement vulnérables aux cyberattaques",
-   "link": "https://www.zdnet.fr/actualites/gmail-perso-budget-sous-1-000-e-les-petites-mairies-particulierement-vulnerables-aux-cyberattaques-508823.htm#xtor=RSS-1",
-   "summary": "La fracture numérique et territoriale laisse les maires ruraux sur le bord du chemin face aux cybermenaces, mentionne une étude, alors que l'AMF se tenait cette semaine.",
-   "date": "2026-11-27T07:11:30Z",
-   "local": true
-  },
-  {
-   "id": "23e075745b1cc14c",
-   "source": "ZDNet",
-   "title": "Black Friday Ubigi : 20 % de réduction sur les eSIM de voyage à data illimitée, c'est le moment d'en profiter !",
-   "link": "https://www.zdnet.fr/publicite/black-friday-ubigi-20-de-reduction-sur-les-esim-de-voyage-a-data-illimitee-cest-le-moment-den-profiter-508513.htm#xtor=RSS-1",
-   "summary": "Un code, BLACKFRIDAY, et votre prochain voyage vous coûte moins cher. Jusqu’au 3 décembre 2026, Ubigi vous laisse décrocher une sélection de forfaits eSIM en données illimitées, du Japon aux États-Unis en passant par l’Europe. Vous n’avez…",
-   "date": "2026-11-27T04:11:48Z",
-   "local": false
-  },
-  {
-   "id": "7cadc7c983ab98ac",
-   "source": "LeMagIT",
-   "title": "Rançongiciels : une menace qui s’intensifie (nouveau magazine Information sécurité)",
-   "link": "https://www.lemagit.fr/actualites/366655557/Rancongiciels-une-menace-qui-sintensifie",
-   "summary": "Si la France peut apparaître relativement protégée de l’intensification de la menace, il serait malvenu de baisser la garde. Car la menace des ransomwares change, qualitativement, avec un raccourcissement de la fenêtre de détection. C’est…",
-   "date": "2026-11-26T13:10:00Z",
-   "local": true
   },
   {
    "id": "6af9cdef6caeffb7",
@@ -272,6 +272,15 @@
    "local": false
   },
   {
+   "id": "1700d681d34dc401",
+   "source": "CERT-FR · actualités",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-017 (13 avril 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-017/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
+   "date": "2026-04-13T00:00:00Z",
+   "local": false
+  },
+  {
    "id": "2f1590c92fc71b4b",
    "source": "CERT-FR · actualités",
    "title": "Bulletin d'actualité CERTFR-2026-ACT-015 (07 avril 2026)",
@@ -287,15 +296,6 @@
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-014/",
    "summary": "Le démarrage sécurisé (UEFI Secure Boot) est une fonctionnalité de sécurité disponible sur les ordinateurs PC clients et serveurs depuis 2011. Son rôle est de sécuriser la séquence de démarrage de l’appareil, en vérifiant l’intégrité du…",
    "date": "2026-04-02T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "9e345114268a3992",
-   "source": "CERT-FR · actualités",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-013 (30 mars 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-013/",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
-   "date": "2026-03-30T00:00:00Z",
    "local": false
   },
   {
