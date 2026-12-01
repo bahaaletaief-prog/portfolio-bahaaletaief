@@ -1,21 +1,165 @@
 {
- "updatedAt": "2026-12-01T02:31:51Z",
+ "updatedAt": "2026-12-01T22:48:39Z",
  "articles": [
+  {
+   "id": "904a2f50e7672996",
+   "source": "IT-Connect",
+   "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
+   "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
+   "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en…",
+   "date": "2026-12-01T14:40:24Z",
+   "local": false
+  },
+  {
+   "id": "4ae9ba632fd4c652",
+   "source": "IT-Connect",
+   "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
+   "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
+   "summary": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID : comment préparer le…",
+   "date": "2026-12-01T13:40:02Z",
+   "local": false
+  },
+  {
+   "id": "f0e8ecee2a11cef1",
+   "source": "LeMagIT",
+   "title": "Le cloud privé de Free Pro obtient la qualification SecNumCloud 3.2",
+   "link": "https://www.lemagit.fr/actualites/366655431/Le-cloud-prive-de-Free-Pro-obtient-la-qualification-SecNumCloud-32",
+   "summary": "La filiale B2B d’iliad décroche le visa de l’ANSSI pour Dedicated Secure Cloud. Elle vise notamment les administrations, la santé et les grandes entreprises.",
+   "date": "2026-12-01T11:46:00Z",
+   "local": false
+  },
+  {
+   "id": "627823cdf0c77405",
+   "source": "Le Monde Informatique",
+   "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
+   "summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de…",
+   "date": "2026-12-01T10:39:25Z",
+   "local": false
+  },
+  {
+   "id": "1faef0f25b9fcc03",
+   "source": "Le Monde Informatique",
+   "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
+   "summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle…",
+   "date": "2026-12-01T09:49:16Z",
+   "local": false
+  },
+  {
+   "id": "8d589ac8d35291be",
+   "source": "LeMagIT",
+   "title": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
+   "link": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
+   "summary": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
+   "date": "2026-12-01T09:28:00Z",
+   "local": false
+  },
+  {
+   "id": "45d9d6110aa12dd3",
+   "source": "ZDNet",
+   "title": "Face aux attaques par IA, Cisco et AWS automatisent les opérations de sécurité",
+   "link": "https://www.zdnet.fr/actualites/face-aux-attaques-par-ia-cisco-et-aws-automatisent-les-operations-de-securite-508973.htm#xtor=RSS-1",
+   "summary": "Cisco lance avec AWS un centre de sécurité piloté par des agents d'IA, avec validation humaine.",
+   "date": "2026-12-01T09:12:59Z",
+   "local": false
+  },
+  {
+   "id": "51ff9a1867b76a0c",
+   "source": "IT-Connect",
+   "title": "AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace",
+   "link": "https://www.it-connect.fr/aws-quick-docs-sheets-slides-amazon/",
+   "summary": "AWS Quick (ex-Amazon Quick) lance Quick Docs, Sheets et Slides, où des agents IA éditent vos fichiers, face à Microsoft 365 et Google Workspace. Le post AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace a été publié sur…",
+   "date": "2026-12-01T08:23:00Z",
+   "local": false
+  },
+  {
+   "id": "15825623a25d569b",
+   "source": "ZDNet",
+   "title": "Anthropic teste les normes du NIST avec Claude, aucun risque pour vos données",
+   "link": "https://www.zdnet.fr/actualites/anthropic-teste-les-normes-du-nist-avec-claude-aucun-risque-pour-vos-donnees-508970.htm#xtor=RSS-1",
+   "summary": "Anthropic publie l'explication d'une attaque quantique théorique contre la cryptographie sur réseaux structurés, base des standards post-quantiques ML-KEM et ML-DSA. Cette percée, réalisée avec des modèles Claude inédits, est sans impact…",
+   "date": "2026-12-01T08:12:02Z",
+   "local": false
+  },
+  {
+   "id": "ab8ee8b18d532c4e",
+   "source": "Le Monde Informatique",
+   "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
+   "summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs…",
+   "date": "2026-12-01T07:30:00Z",
+   "local": false
+  },
+  {
+   "id": "a0a74c34ee1b28e3",
+   "source": "ZDNet",
+   "title": "Sécurité pratique : renforcez la protection de votre compte 1Password ou d’autres concurrents",
+   "link": "https://www.zdnet.fr/pratique/securite-pratique-renforcez-la-protection-de-votre-compte-1password-ou-dautres-concurrents-508966.htm#xtor=RSS-1",
+   "summary": "Vous vous inquiétez suite aux informations faisant état d'une récente fuite de données dans ce fameux gestionnaire de mots de passe? Voici six mesures à prendre pour mieux protéger votre accès à ces types de service.",
+   "date": "2026-12-01T07:12:33Z",
+   "local": false
+  },
+  {
+   "id": "6e96c4429f7a7496",
+   "source": "IT-Connect",
+   "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+   "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+   "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler…",
+   "date": "2026-12-01T05:57:43Z",
+   "local": false
+  },
+  {
+   "id": "514aedf5a74dcf00",
+   "source": "LeMagIT",
+   "title": "La vague de l’AI agentique offensive s’étend",
+   "link": "https://www.lemagit.fr/actualites/366655605/La-vague-de-lAI-agentique-offensive-setend",
+   "summary": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
+   "date": "2026-12-01T05:51:00Z",
+   "local": false
+  },
+  {
+   "id": "6d48b953071dc949",
+   "source": "ZDNet",
+   "title": "Gaia Ferrero Regis, Byzantine : Cyberattaques : à l’ère de l’IA, une seule erreur ne devrait plus pouvoir tout compromettre",
+   "link": "https://www.zdnet.fr/tribune/gaia-ferrero-regis-byzantine-cyberattaques-a-lere-de-lia-une-seule-erreur-ne-devrait-plus-pouvoir-tout-compromettre-508660.htm#xtor=RSS-1",
+   "summary": "Piratage record chez Binance, cyberattaque au Crédit Mutuel Arkéa, tentative déjouée à la Banque Delubac : l'IA accélère l'exploitation de failles déjà connues. Gaia Ferrero Regis, CEO de Byzantine, explique pourquoi les entreprises…",
+   "date": "2026-12-01T05:12:46Z",
+   "local": false
+  },
+  {
+   "id": "2b0ff5c22219287d",
+   "source": "ZDNet",
+   "title": "En janvier 2027, les tarifs des services cloud vont s'envoler",
+   "link": "https://www.zdnet.fr/actualites/en-janvier-2027-les-tarifs-des-services-cloud-vont-senvoler-509034.htm#xtor=RSS-1",
+   "summary": "Le fournisseur de service cloud suisse Infomaniak a annoncé lundi une hausse de ses tarifs, effective à partir de janvier 2027. Sur certaines configurations, les prix sont multipliés par trois. Scaleway fait de même de son côté.",
+   "date": "2026-12-01T04:12:33Z",
+   "local": false
+  },
   {
    "id": "a890767fa73de8ec",
    "source": "LeMagIT",
    "title": "Datacenters IA en France : The Shift Project alerte sur le manque d’électricité",
    "link": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite",
    "summary": "Les projets de datacenters pour l’IA déferlent sur le territoire français, avec à la clé des réservations de puissance électrique qui finissent par concurrencer d’autres projets de décarbonation industrielle, prévient le think tank.",
-   "date": "2026-11-30T20:00:00Z",
+   "date": "2026-12-01T02:00:00Z",
+   "local": false
+  },
+  {
+   "id": "b176bced72873c6b",
+   "source": "ZDNet",
+   "title": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance",
+   "link": "https://www.zdnet.fr/actualites/secnumcloud-free-pro-veut-bousculer-le-marche-du-cloud-de-confiance-509013.htm#xtor=RSS-1",
+   "summary": "La division BtoB de l’opérateur télécom a décroché la précieuse qualification de l’Anssi pour son offre de cloud privé. Fidèle à l’ADN de Free, elle entend simplifier l’accès au cloud de confiance à un nombre élargi d’organisations",
+   "date": "2026-12-01T01:12:56Z",
    "local": false
   },
   {
    "id": "43b959ff29434965",
    "source": "LeMagIT",
-   "title": "Ransomware : un affidé Rhysida s'est également mis à l'IA",
+   "title": "Ransomware : un affidé Rhysida s’est également mis à l’IA",
    "link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
-   "summary": "Le nombre d'enseignes de rançongiciels dont des affidés utilisent l'IA pour conduire leurs attaques continue de progresser. La liste vient de s'allonger avec Rhysida.",
+   "summary": "Le nombre d’enseignes de rançongiciels, dont des affidés utilisent l’IA pour conduire leurs attaques, continue de progresser. La liste vient de s’allonger avec Rhysida.",
    "date": "2026-11-30T16:53:00Z",
    "local": true
   },
@@ -47,15 +191,6 @@
    "local": false
   },
   {
-   "id": "e431f48221a18cf9",
-   "source": "Le Monde Informatique",
-   "title": "Identité numérique : Docaposte lance Wallet Ready",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/identite-numerique-docaposte-lance-wallet-ready",
-   "summary": "Disponible dès maintenant, cette plateforme permet de vérifier et d'émettre des attestations certifiées, en prévision de l'entrée en vigueur des nouvelles obligations européennes à partir de décembre 2026.",
-   "date": "2026-11-30T12:52:19Z",
-   "local": false
-  },
-  {
    "id": "514c8d31a84d3c77",
    "source": "LeMagIT",
    "title": "Quand la cyberattaque commence dans les systèmes industriels",
@@ -65,48 +200,12 @@
    "local": true
   },
   {
-   "id": "d84bc42ba1a449da",
-   "source": "ZDNet",
-   "title": "L’IA pourrait fragiliser le chiffrement avant l’arrivée des ordinateurs quantiques",
-   "link": "https://www.zdnet.fr/actualites/lia-pourrait-fragiliser-le-chiffrement-avant-larrivee-des-ordinateurs-quantiques-508895.htm#xtor=RSS-1",
-   "summary": "Les progrès de l’intelligence artificielle en mathématiques ravivent les craintes d’une remise en cause des mécanismes cryptographiques.",
-   "date": "2026-11-30T10:11:21Z",
-   "local": false
-  },
-  {
-   "id": "dfd52c1847329212",
-   "source": "ZDNet",
-   "title": "Anthropic, pourquoi sa faille post-quantique ne casse pas le chiffrement RSA",
-   "link": "https://www.zdnet.fr/actualites/anthropic-pourquoi-sa-faille-post-quantique-ne-casse-pas-le-chiffrement-rsa-508941.htm#xtor=RSS-1",
-   "summary": "Anthropic s'apprête à publier une annonce sur la sécurité du chiffrement post-quantique. Loin des rumeurs d'un cassage de l'algorithme RSA-2048, cette découverte cible les standards censés protéger les entreprises contre les futurs…",
-   "date": "2026-11-30T08:11:19Z",
-   "local": false
-  },
-  {
-   "id": "18aa0f860928e1f4",
-   "source": "Le Monde Informatique",
-   "title": "Cybersecurity Act : l’UE renoncerait à classer la Chine parmi les pays à risque",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurity-act-l-ue-renoncerait-a-classer-la-chine-parmi-les-pays-a-risque",
-   "summary": "Les États membres de l’Union européenne auraient renoncé à désigner des pays tiers présentant un risque pour la cybersécurité dans le cadre de la révision du Cybersecurity Act. Les équipementiers chinois, dont Huawei, resteraient…",
-   "date": "2026-11-30T08:00:00Z",
-   "local": false
-  },
-  {
    "id": "0957219ced2d396f",
    "source": "IT-Connect",
    "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
    "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
    "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles…",
    "date": "2026-11-30T07:44:14Z",
-   "local": false
-  },
-  {
-   "id": "db786389d1561321",
-   "source": "Le Monde Informatique",
-   "title": "Artex : 8 choses à savoir sur l'IA agentique qui accélère les cyberattaques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-8-choses-a-savoir-sur-l-ia-agentique-qui-accelere-les-cyberattaques",
-   "summary": "Moins de trois heures pour obtenir des privilèges élevés, jusqu'à 1 500 dollars de frais d'IA pour certaines campagnes : le framework open source Artex accélère les opérations offensives. Initialement conçu pour les tests d'intrusion, il…",
-   "date": "2026-11-30T07:30:00Z",
    "local": false
   },
   {
@@ -119,111 +218,12 @@
    "local": false
   },
   {
-   "id": "7bfe6df40207308a",
-   "source": "IT-Connect",
-   "title": "WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour pirater des sites WordPress",
-   "link": "https://www.it-connect.fr/wp-rocket-cve-2026-125812-faille-rce-exploitee/",
-   "summary": "CVE-2026-125812 : une faille critique dans WP Rocket permet d'exécuter du code PHP sans authentification. Elle est déjà exploitée, voici ce qu'il faut savoir. Le post WP Rocket : cette faille critique (CVE-2026-125812) est exploitée pour…",
-   "date": "2026-11-30T06:27:00Z",
-   "local": false
-  },
-  {
-   "id": "83f78ec8709f0e79",
-   "source": "IT-Connect",
-   "title": "Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque",
-   "link": "https://www.it-connect.fr/pcloud-pass-cyberattaque-gestionnaire-mots-de-passe/",
-   "summary": "pCloud confirme une cyberattaque contre pCloud Pass : des adresses e-mail exposées et des alertes de connexion suspectes, même avec la 2FA. Voici l'essentiel. Le post Le gestionnaire de mots de passe pCloud Pass victime d’une cyberattaque…",
-   "date": "2026-11-30T06:02:58Z",
-   "local": false
-  },
-  {
-   "id": "5808e1b829ea8cec",
-   "source": "ZDNet",
-   "title": "Laurent Galvani, Fidens by TVH Consulting : Cyber Monday : quand les collaborateurs deviennent la première ligne de défense face aux cybermenaces",
-   "link": "https://www.zdnet.fr/tribune/laurent-galvani-fidens-by-tvh-consulting-cyber-monday-quand-les-collaborateurs-deviennent-la-premiere-ligne-de-defense-face-aux-cybermenaces-508639.htm#xtor=RSS-1",
-   "summary": "Si le Cyber Monday fait le bonheur des acheteurs, il ouvre aussi une brèche dans l'entreprise : phishing chirurgical, fraude au virement, usurpation d'identité. Laurent Galvani, Expert Cybersécurité GRC & Avant-Vente chez Fidens by TVH…",
-   "date": "2026-11-30T05:11:34Z",
-   "local": false
-  },
-  {
-   "id": "28e8a84ca94b6df1",
-   "source": "ZDNet",
-   "title": "La Poste s’entend avec 4 syndicats sur l’IA au travail",
-   "link": "https://www.zdnet.fr/actualites/la-poste-sentend-avec-4-syndicats-sur-lia-au-travail-508909.htm#xtor=RSS-1",
-   "summary": "Pour garantir aux collaborateurs un cadre de confiance, La Poste a signé un accord cadre sur l’IA avec 4 organisations syndicales (CFDT, CGT, FO et CFE-CGC). Signé pour 28 mois, il prévoit notamment la création d’un comité dialogue social.",
-   "date": "2026-11-30T05:11:29Z",
-   "local": false
-  },
-  {
-   "id": "b6ad4e86d234c59c",
-   "source": "LeMagIT",
-   "title": "Windows Server 2028 mettra l’accent sur la résilience, l’IA et la sécurité",
-   "link": "https://www.lemagit.fr/actualites/366655562/Windows-Server-2028-mettra-laccent-sur-la-resilience-lIA-et-la-securite",
-   "summary": "Microsoft vient d’officialiser les préversions de son futur système pour serveurs. Parmi les premières améliorations notables, on note des fonctions de stockage et restauration plus riches, l’intégration d’Azure Foundry, ou encore des…",
-   "date": "2026-11-30T02:30:00Z",
-   "local": false
-  },
-  {
-   "id": "65f84aca9fe11c40",
-   "source": "ZDNet",
-   "title": "Piratage du CHU de Bordeaux : 30 Go de données exfiltrées",
-   "link": "https://www.zdnet.fr/actualites/piratage-du-chu-de-bordeaux-30-go-de-donnees-exfiltrees-508915.htm#xtor=RSS-1",
-   "summary": "Un nouveau gang vient de viser cet établissement de santé, les cybercriminels de « Scarlettgroup ».",
-   "date": "2026-11-30T02:11:05Z",
-   "local": false
-  },
-  {
-   "id": "b6f252f225ec5bba",
-   "source": "IT-Connect",
-   "title": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
-   "link": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
-   "summary": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post Azure API Management : une faille exploitée a exposé des secrets, Have I Been…",
-   "date": "2026-11-29T13:15:25Z",
-   "local": false
-  },
-  {
-   "id": "8fa55c891ad2e738",
-   "source": "ZDNet",
-   "title": "US Open à New York : Holafly États-Unis illimitée évite les mauvaises surprises de data",
-   "link": "https://www.zdnet.fr/publicite/us-open-a-new-york-holafly-etats-unis-illimitee-evite-les-mauvaises-surprises-de-data-501136.htm#xtor=RSS-1",
-   "summary": "Direction New York pour suivre l'US Open ? L'eSIM Holafly États-Unis propose de la data illimitée à prix fixe par jour, sans surprise de facturation.",
-   "date": "2026-11-28T10:11:44Z",
-   "local": false
-  },
-  {
-   "id": "d6799fee408861cf",
-   "source": "IT-Connect",
-   "title": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
-   "link": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
-   "summary": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal…",
-   "date": "2026-11-27T19:45:50Z",
-   "local": true
-  },
-  {
    "id": "9fe23cca0fddef4a",
    "source": "CNIL",
    "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
    "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
    "summary": "Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les…",
    "date": "2026-11-27T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "46d0e15443288f40",
-   "source": "LeMagIT",
-   "title": "CADA Act : entre adaptation et influence, le double discours des acteurs américains",
-   "link": "https://www.lemagit.fr/actualites/366655507/CADA-Act-entre-adaptation-et-influence-le-double-discours-des-acteurs-americains",
-   "summary": "Le CADA Act gêne les fournisseurs cloud qui prétendent à la commande publique. Malgré leurs efforts pour offrir davantage de contrôles locaux aux clients européens, le brouillon du texte fait la part belle aux concurrents européens. Un…",
-   "date": "2026-11-27T10:59:00Z",
-   "local": false
-  },
-  {
-   "id": "4f07ba2eee9957aa",
-   "source": "LeMagIT",
-   "title": "Artex : le DIVD donne un aperçu précieux de ce à quoi s’attendre",
-   "link": "https://www.lemagit.fr/actualites/366655506/Artex-le-DIVD-donne-un-apercu-precieux-de-ce-a-quoi-sattendre",
-   "summary": "L’ère des cyberattaques organisées par des frameworks offensifs agentiques dopés à l’IA s’est ouverte. L’institut danois de divulgation des vulnérabilités semble en avoir fait l’expérience. Il la partage.",
-   "date": "2026-11-27T10:06:00Z",
    "local": false
   },
   {
