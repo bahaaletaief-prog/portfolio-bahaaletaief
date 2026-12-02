@@ -1,6 +1,123 @@
 {
- "updatedAt": "2026-12-01T22:48:39Z",
+ "updatedAt": "2026-12-02T21:42:23Z",
  "articles": [
+  {
+   "id": "28182abf0596d5e1",
+   "source": "IT-Connect",
+   "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+   "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+   "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses…",
+   "date": "2026-12-02T20:27:58Z",
+   "local": false
+  },
+  {
+   "id": "c272feeffa908e68",
+   "source": "LeMagIT",
+   "title": "Ransomware : n0n, cette nouvelle enseigne prolifique à qui très peu disent oui",
+   "link": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui",
+   "summary": "L’enseigne de rançongiciel « n0n » est suivie depuis le mois de septembre. Depuis son apparition, elle a déjà revendiqué quelque 340 victimes, avec une pointe à rien de moins que 180 en novembre.",
+   "date": "2026-12-02T12:58:00Z",
+   "local": true
+  },
+  {
+   "id": "6813a316fff364a5",
+   "source": "IT-Connect",
+   "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+   "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+   "summary": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur…",
+   "date": "2026-12-02T12:26:47Z",
+   "local": false
+  },
+  {
+   "id": "5995c0e7c3b24c61",
+   "source": "ZDNet",
+   "title": "Capacités offensives de l’IA : une « augmentation significative » en cours, avertit l’homologue britannique de l’Anssi",
+   "link": "https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1",
+   "summary": "Le National Cyber Security Centre alerte sur un « changement majeur ». Pour les défenseurs, la réponse passe notamment par la chasse aux services exposés inutilement sur Internet.",
+   "date": "2026-12-02T12:12:35Z",
+   "local": false
+  },
+  {
+   "id": "62950c1890f08e11",
+   "source": "ZDNet",
+   "title": "Sécurité pratique : peut-on mettre des AirTags dans ses bagages en toute sécurité ?",
+   "link": "https://www.zdnet.fr/pratique/securite-pratique-peut-on-mettre-des-airtags-dans-ses-bagages-en-toute-securite-509062.htm#xtor=RSS-1",
+   "summary": "Le traqueur d’Apple peut vous apporter une tranquillité d'esprit pendant la période de forte affluence touristique, et surtout si vous prenez l’avion, mais lui et d’autres produits de même type peuvent également affecter votre vie privée.…",
+   "date": "2026-12-02T11:12:25Z",
+   "local": false
+  },
+  {
+   "id": "1e9d51036c4037d8",
+   "source": "ZDNet",
+   "title": "eSIM États-Unis : GoMoWorld ajoute 4 Go sans augmenter le prix",
+   "link": "https://www.zdnet.fr/publicite/esim-etats-unis-gomoworld-ajoute-4-go-sans-augmenter-le-prix-508845.htm#xtor=RSS-1",
+   "summary": "Pour les voyages aux États-Unis, GoMoWorld ajoute 4 Go à son forfait eSIM de 30 jours. L’enveloppe passe à 34 Go, sans hausse du prix affiché de 29,99 €.",
+   "date": "2026-12-02T10:12:56Z",
+   "local": false
+  },
+  {
+   "id": "3b6ed4f4a72975c9",
+   "source": "ZDNet",
+   "title": "re:Invent 2026 : AWS repense son cloud pour l'ère des agents IA",
+   "link": "https://www.zdnet.fr/actualites/reinvent-2026-aws-repense-son-cloud-pour-lere-des-agents-ia-509092.htm#xtor=RSS-1",
+   "summary": "Les logiciels ont un nouvel utilisateur intensif : l'agent IA, déjà à l'origine de l'essentiel du trafic sur Internet, selon le patron d'AWS. Le cloud doit être repensé, des puces à la sécurité, alors que les pénuries de composants…",
+   "date": "2026-12-02T09:12:21Z",
+   "local": false
+  },
+  {
+   "id": "10db37549779674f",
+   "source": "IT-Connect",
+   "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+   "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+   "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous…",
+   "date": "2026-12-02T08:54:00Z",
+   "local": false
+  },
+  {
+   "id": "c2695578b815d6f9",
+   "source": "IT-Connect",
+   "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
+   "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
+   "summary": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers…",
+   "date": "2026-12-02T08:23:20Z",
+   "local": false
+  },
+  {
+   "id": "d13bddff1ed2bed1",
+   "source": "ZDNet",
+   "title": "Test Thermal Master P3 Lite : une petite caméra thermique efficace pour votre smartphone",
+   "link": "https://www.zdnet.fr/guide-achat/test-thermal-master-p3-lite-une-petite-camera-thermique-efficace-pour-votre-smartphone-509006.htm#xtor=RSS-1",
+   "summary": "Sous la forme d’un module à brancher sur son mobile, cet appareil permet entre autres de détecter des points de déperdition de chaleur. L’exemple avec la recherche de fuites d’une cabane avant l’hiver.",
+   "date": "2026-12-02T07:12:50Z",
+   "local": false
+  },
+  {
+   "id": "63e6fa7b68e0d73e",
+   "source": "IT-Connect",
+   "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
+   "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
+   "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12…",
+   "date": "2026-12-02T06:38:39Z",
+   "local": false
+  },
+  {
+   "id": "d33b6b2c0e059067",
+   "source": "LeMagIT",
+   "title": "Harnais IA : chez AWS, Kiro passe en mode collaboratif",
+   "link": "https://www.lemagit.fr/actualites/366655483/Harnais-IA-chez-AWS-Kiro-passe-en-mode-collaboratif",
+   "summary": "AWS veut prouver que son harnais IA est aussi bon, voire meilleur que ceux d’OpenAI, d’Anthropic et de GitHub. À l’instar des solutions concurrentes, le fournisseur cloud mise sur l’aspect collaboratif, entre agents IA, entre développeurs…",
+   "date": "2026-12-02T06:37:00Z",
+   "local": false
+  },
+  {
+   "id": "230ff89c72807d96",
+   "source": "ZDNet",
+   "title": "Pourquoi j'ai abandonné mon gestionnaire de mots de passe dans le cloud au profit d'une application locale",
+   "link": "https://www.zdnet.fr/pratique/pourquoi-jai-abandonne-mon-gestionnaire-de-mots-de-passe-dans-le-cloud-au-profit-dune-application-locale-509074.htm#xtor=RSS-1",
+   "summary": "Pendant des années, j'ai utilisé des gestionnaires de mots de passe basés sur le cloud, comme Bitwarden, 1Password et LastPass. Grâce à ma nouvelle solution sur réseau local, je me sens plus en sécurité et j'ai davantage le contrôle.",
+   "date": "2026-12-02T01:12:06Z",
+   "local": false
+  },
   {
    "id": "904a2f50e7672996",
    "source": "IT-Connect",
@@ -8,15 +125,6 @@
    "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
    "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en…",
    "date": "2026-12-01T14:40:24Z",
-   "local": false
-  },
-  {
-   "id": "4ae9ba632fd4c652",
-   "source": "IT-Connect",
-   "title": "Fin du SMS et des questions secrètes dans Entra ID : comment préparer le SSPR avant 2027 ?",
-   "link": "https://www.it-connect.fr/entra-id-fin-sms-questions-securite-sspr/",
-   "summary": "Microsoft retire le SMS et les questions de sécurité d'Entra ID en 2027, et une passkey ne suffit pas pour le SSPR. Voici comment préparer vos utilisateurs. Le post Fin du SMS et des questions secrètes dans Entra ID : comment préparer le…",
-   "date": "2026-12-01T13:40:02Z",
    "local": false
   },
   {
@@ -56,33 +164,6 @@
    "local": false
   },
   {
-   "id": "45d9d6110aa12dd3",
-   "source": "ZDNet",
-   "title": "Face aux attaques par IA, Cisco et AWS automatisent les opérations de sécurité",
-   "link": "https://www.zdnet.fr/actualites/face-aux-attaques-par-ia-cisco-et-aws-automatisent-les-operations-de-securite-508973.htm#xtor=RSS-1",
-   "summary": "Cisco lance avec AWS un centre de sécurité piloté par des agents d'IA, avec validation humaine.",
-   "date": "2026-12-01T09:12:59Z",
-   "local": false
-  },
-  {
-   "id": "51ff9a1867b76a0c",
-   "source": "IT-Connect",
-   "title": "AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace",
-   "link": "https://www.it-connect.fr/aws-quick-docs-sheets-slides-amazon/",
-   "summary": "AWS Quick (ex-Amazon Quick) lance Quick Docs, Sheets et Slides, où des agents IA éditent vos fichiers, face à Microsoft 365 et Google Workspace. Le post AWS Quick : Amazon s’attaque à Microsoft 365 et Google Workspace a été publié sur…",
-   "date": "2026-12-01T08:23:00Z",
-   "local": false
-  },
-  {
-   "id": "15825623a25d569b",
-   "source": "ZDNet",
-   "title": "Anthropic teste les normes du NIST avec Claude, aucun risque pour vos données",
-   "link": "https://www.zdnet.fr/actualites/anthropic-teste-les-normes-du-nist-avec-claude-aucun-risque-pour-vos-donnees-508970.htm#xtor=RSS-1",
-   "summary": "Anthropic publie l'explication d'une attaque quantique théorique contre la cryptographie sur réseaux structurés, base des standards post-quantiques ML-KEM et ML-DSA. Cette percée, réalisée avec des modèles Claude inédits, est sans impact…",
-   "date": "2026-12-01T08:12:02Z",
-   "local": false
-  },
-  {
    "id": "ab8ee8b18d532c4e",
    "source": "Le Monde Informatique",
    "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
@@ -92,48 +173,12 @@
    "local": false
   },
   {
-   "id": "a0a74c34ee1b28e3",
-   "source": "ZDNet",
-   "title": "Sécurité pratique : renforcez la protection de votre compte 1Password ou d’autres concurrents",
-   "link": "https://www.zdnet.fr/pratique/securite-pratique-renforcez-la-protection-de-votre-compte-1password-ou-dautres-concurrents-508966.htm#xtor=RSS-1",
-   "summary": "Vous vous inquiétez suite aux informations faisant état d'une récente fuite de données dans ce fameux gestionnaire de mots de passe? Voici six mesures à prendre pour mieux protéger votre accès à ces types de service.",
-   "date": "2026-12-01T07:12:33Z",
-   "local": false
-  },
-  {
-   "id": "6e96c4429f7a7496",
-   "source": "IT-Connect",
-   "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
-   "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
-   "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler…",
-   "date": "2026-12-01T05:57:43Z",
-   "local": false
-  },
-  {
    "id": "514aedf5a74dcf00",
    "source": "LeMagIT",
-   "title": "La vague de l’AI agentique offensive s’étend",
+   "title": "La vague de l’IA agentique offensive s’étend",
    "link": "https://www.lemagit.fr/actualites/366655605/La-vague-de-lAI-agentique-offensive-setend",
    "summary": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
    "date": "2026-12-01T05:51:00Z",
-   "local": false
-  },
-  {
-   "id": "6d48b953071dc949",
-   "source": "ZDNet",
-   "title": "Gaia Ferrero Regis, Byzantine : Cyberattaques : à l’ère de l’IA, une seule erreur ne devrait plus pouvoir tout compromettre",
-   "link": "https://www.zdnet.fr/tribune/gaia-ferrero-regis-byzantine-cyberattaques-a-lere-de-lia-une-seule-erreur-ne-devrait-plus-pouvoir-tout-compromettre-508660.htm#xtor=RSS-1",
-   "summary": "Piratage record chez Binance, cyberattaque au Crédit Mutuel Arkéa, tentative déjouée à la Banque Delubac : l'IA accélère l'exploitation de failles déjà connues. Gaia Ferrero Regis, CEO de Byzantine, explique pourquoi les entreprises…",
-   "date": "2026-12-01T05:12:46Z",
-   "local": false
-  },
-  {
-   "id": "2b0ff5c22219287d",
-   "source": "ZDNet",
-   "title": "En janvier 2027, les tarifs des services cloud vont s'envoler",
-   "link": "https://www.zdnet.fr/actualites/en-janvier-2027-les-tarifs-des-services-cloud-vont-senvoler-509034.htm#xtor=RSS-1",
-   "summary": "Le fournisseur de service cloud suisse Infomaniak a annoncé lundi une hausse de ses tarifs, effective à partir de janvier 2027. Sur certaines configurations, les prix sont multipliés par trois. Scaleway fait de même de son côté.",
-   "date": "2026-12-01T04:12:33Z",
    "local": false
   },
   {
@@ -144,24 +189,6 @@
    "summary": "Les projets de datacenters pour l’IA déferlent sur le territoire français, avec à la clé des réservations de puissance électrique qui finissent par concurrencer d’autres projets de décarbonation industrielle, prévient le think tank.",
    "date": "2026-12-01T02:00:00Z",
    "local": false
-  },
-  {
-   "id": "b176bced72873c6b",
-   "source": "ZDNet",
-   "title": "SecNumCloud : Free Pro veut «bousculer» le marché du cloud de confiance",
-   "link": "https://www.zdnet.fr/actualites/secnumcloud-free-pro-veut-bousculer-le-marche-du-cloud-de-confiance-509013.htm#xtor=RSS-1",
-   "summary": "La division BtoB de l’opérateur télécom a décroché la précieuse qualification de l’Anssi pour son offre de cloud privé. Fidèle à l’ADN de Free, elle entend simplifier l’accès au cloud de confiance à un nombre élargi d’organisations",
-   "date": "2026-12-01T01:12:56Z",
-   "local": false
-  },
-  {
-   "id": "43b959ff29434965",
-   "source": "LeMagIT",
-   "title": "Ransomware : un affidé Rhysida s’est également mis à l’IA",
-   "link": "https://www.lemagit.fr/actualites/366655545/Ransomware-un-affide-Rhysida-sest-egalement-mis-a-lIA",
-   "summary": "Le nombre d’enseignes de rançongiciels, dont des affidés utilisent l’IA pour conduire leurs attaques, continue de progresser. La liste vient de s’allonger avec Rhysida.",
-   "date": "2026-11-30T16:53:00Z",
-   "local": true
   },
   {
    "id": "ea9bf7b90686fa99",
@@ -188,33 +215,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
    "summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
    "date": "2026-11-30T14:09:17Z",
-   "local": false
-  },
-  {
-   "id": "514c8d31a84d3c77",
-   "source": "LeMagIT",
-   "title": "Quand la cyberattaque commence dans les systèmes industriels",
-   "link": "https://www.lemagit.fr/actualites/366655567/Quand-la-cyberattaque-commence-dans-les-systemes-industriels",
-   "summary": "Un cybercriminel associé à l’enseigne de ransomware Booba Project a commencé par s’infiltrer dans le réseau de contrôle de l’eau d’une ville, avant de remonter à ses systèmes d’information.",
-   "date": "2026-11-30T12:40:00Z",
-   "local": true
-  },
-  {
-   "id": "0957219ced2d396f",
-   "source": "IT-Connect",
-   "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-   "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-   "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles…",
-   "date": "2026-11-30T07:44:14Z",
-   "local": false
-  },
-  {
-   "id": "c56ca53b4e1bf1c4",
-   "source": "IT-Connect",
-   "title": "4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des commandes sans authentification",
-   "link": "https://www.it-connect.fr/4http2shell-cacti-faille-zero-day/",
-   "summary": "Une faille zero-day surnommée 4HTTP2SHELL permet d'exécuter des commandes sur un serveur Cacti via le compte invité, sans authentification. Voici l'essentiel. Le post 4HTTP2SHELL : une faille zero-day dans Cacti permet d’exécuter des…",
-   "date": "2026-11-30T07:20:04Z",
    "local": false
   },
   {
@@ -308,6 +308,15 @@
    "local": false
   },
   {
+   "id": "94bc0f8b2ba18e2f",
+   "source": "CERT-FR · alertes",
+   "title": "Exploitations de vulnérabilités dans Ivanti Cloud Services Appliance (CSA) (22 octobre 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-013/",
+   "summary": "Ivanti a publié plusieurs avis de sécurité sur des vulnérabilités affectant CSA qui sont activement exploitées : * le 10 septembre 2024, Ivanti a publié un avis de sécurité concernant la vulnérabilité CVE-2024-8190 qui permet à un…",
+   "date": "2024-10-22T00:00:00Z",
+   "local": false
+  },
+  {
    "id": "0e0adda75a11b84a",
    "source": "CERT-FR · alertes",
    "title": "[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)",
@@ -342,15 +351,6 @@
    "summary": "Le 1 juillet 2024, OpenSSH a publié un avis de sécurité concernant la vulnérabilité critique CVE-2024-6387. Cette vulnérabilité permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les privilèges *root*.…",
    "date": "2024-07-01T00:00:00Z",
    "local": false
-  },
-  {
-   "id": "acfcae3d6a41ea3f",
-   "source": "CERT-FR · alertes",
-   "title": "[MàJ] Vulnérabilité dans Palo Alto Networks GlobalProtect (12 avril 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/",
-   "summary": "\\[Mise à jour du 10 mai 2024\\] Le CERT-FR est intervenu pour le traitement d'une compromission par rançongiciel au sein d'une entité française. Dans le cadre de cette attaque, la vulnérabilité a été exploitée pour ensuite réaliser une…",
-   "date": "2024-04-12T00:00:00Z",
-   "local": true
   },
   {
    "id": "97a33e5440915151",
