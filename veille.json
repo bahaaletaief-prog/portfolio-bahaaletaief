@@ -1,6 +1,51 @@
 {
- "updatedAt": "2026-12-04T13:54:30Z",
+ "updatedAt": "2026-12-04T23:19:55Z",
  "articles": [
+  {
+   "id": "20031fd0211e33bb",
+   "source": "Le Monde Informatique",
+   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins…",
+   "date": "2026-12-04T18:04:33Z",
+   "local": false
+  },
+  {
+   "id": "ad3d93a91fce7888",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques en série, les systèmes IT sous pression",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+   "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la…",
+   "date": "2026-12-04T16:31:15Z",
+   "local": false
+  },
+  {
+   "id": "c2b397d7f101ba9d",
+   "source": "Le Monde Informatique",
+   "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+   "summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par…",
+   "date": "2026-12-04T16:17:56Z",
+   "local": false
+  },
+  {
+   "id": "7eee6410dd9b422d",
+   "source": "Le Monde Informatique",
+   "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+   "summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région. L'initiative vise à accompagner les quelque 1 700 établissements…",
+   "date": "2026-12-04T15:05:04Z",
+   "local": true
+  },
+  {
+   "id": "89f0fedf826e8b38",
+   "source": "Le Monde Informatique",
+   "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+   "summary": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels. Les pirates menacent de divulguer ces…",
+   "date": "2026-12-04T14:53:52Z",
+   "local": false
+  },
   {
    "id": "3d9e142dd923bb45",
    "source": "Le Monde Informatique",
@@ -11,12 +56,30 @@
    "local": false
   },
   {
+   "id": "0ca4eff3f62cfcc6",
+   "source": "LeMagIT",
+   "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
+   "link": "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels",
+   "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
+   "date": "2026-12-04T12:08:00Z",
+   "local": true
+  },
+  {
    "id": "1cec3f2244a40610",
    "source": "CNIL",
    "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
    "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
-   "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi…",
+   "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à…",
    "date": "2026-12-04T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "7852a0f9fc89f006",
+   "source": "LeMagIT",
+   "title": "Cyberhebdo du 4 décembre 2026 : de mal en pis",
+   "link": "https://www.lemagit.fr/actualites/366655735/Cyberhebdo-du-4-decembre-2026-de-mal-en-pis",
+   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
+   "date": "2026-12-04T11:16:00Z",
    "local": false
   },
   {
@@ -38,15 +101,6 @@
    "local": false
   },
   {
-   "id": "69625c425cecd9ec",
-   "source": "Le Monde Informatique",
-   "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
-   "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à…",
-   "date": "2026-12-04T09:43:39Z",
-   "local": false
-  },
-  {
    "id": "28ecac7e2769b703",
    "source": "ZDNet",
    "title": "Audition de Jensen Huang : démocrates et républicains mettent en doute sa crédibilité",
@@ -56,39 +110,39 @@
    "local": false
   },
   {
+   "id": "1c6c595a218ed146",
+   "source": "ZDNet",
+   "title": "Menace IA sur le chiffrement : l’Anssi veut du post-quantique dès 2027 pour les produits critiques",
+   "link": "https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1",
+   "summary": "L’Anssi écarte tout risque immédiat lié aux récentes attaques théoriques découvertes par l’IA d’Anthropic. L’agence confirme toutefois un calendrier de transition post-quantique, avec des exigences de qualification dès 2027 et une…",
+   "date": "2026-12-04T06:12:12Z",
+   "local": false
+  },
+  {
+   "id": "d962398850a3f4df",
+   "source": "ZDNet",
+   "title": "Microsoft 365 : l'enregistrement cloud par défaut s'étend à Excel et PowerPoint",
+   "link": "https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1",
+   "summary": "Microsoft bascule la création de documents Word, Excel et PowerPoint sur Windows vers le cloud par défaut. Mais les administrateurs IT conservent le contrôle pour imposer, bloquer ou déléguer ce comportement sur leur parc.",
+   "date": "2026-12-04T06:12:11Z",
+   "local": false
+  },
+  {
    "id": "67a9934cc5364360",
    "source": "LeMagIT",
-   "title": "Le stockage objet évolue au service de l'IA",
+   "title": "Le stockage objet évolue au service de l’IA",
    "link": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
-   "summary": "Dans cet article, l’analyste Scott Sinclair du cabinet Omdia constate un besoin généralisé dans le secteur de moderniser le stockage des données face à la demande croissante en matière d'IA, comme le prouve les récentes améliorations…",
+   "summary": "Dans cet article, l’analyste Scott Sinclair du cabinet Omdia constate un besoin généralisé dans le secteur de moderniser le stockage des données face à la demande croissante en matière d’IA, comme le prouvent les récentes améliorations…",
    "date": "2026-12-04T05:30:00Z",
    "local": false
   },
   {
-   "id": "1325a015ae06b6dd",
-   "source": "Le Monde Informatique",
-   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-   "summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les…",
-   "date": "2026-12-03T16:52:52Z",
-   "local": false
-  },
-  {
-   "id": "fdb259b3318b0be9",
-   "source": "Le Monde Informatique",
-   "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
-   "summary": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des…",
-   "date": "2026-12-03T13:17:04Z",
-   "local": false
-  },
-  {
-   "id": "7d21f39d92da4c30",
+   "id": "90537fcb27224a9f",
    "source": "ZDNet",
-   "title": "Le space computing ou comment traiter les données depuis l’espace",
-   "link": "https://www.zdnet.fr/actualites/le-space-computing-ou-comment-traiter-les-donnees-depuis-lespace-509207.htm#xtor=RSS-1",
-   "summary": "Les projets d’infrastructures de traitement de données en orbite se multiplient. En Europe, Thales Alenia Space s’est associée à Cisco. Aux Etats-Unis, Nvidia a renforcé son partenariat avec SpaceX.",
-   "date": "2026-12-03T12:12:29Z",
+   "title": "Alois Wolff, Watt & Well : Cyber Resilience Act : la cybersécurité, de la surcouche à la clé de voûte",
+   "link": "https://www.zdnet.fr/tribune/alois-wolff-watt-well-cyber-resilience-act-la-cybersecurite-de-la-surcouche-a-la-cle-de-voute-508839.htm#xtor=RSS-1",
+   "summary": "Après la cyberattaque ayant visé les systèmes de réfrigération de plusieurs centaines de supermarchés français, le Cyber Resilience Act impose de repenser la conception même des équipements connectés. Alois Wolff, architecte logiciels…",
+   "date": "2026-12-04T05:12:48Z",
    "local": false
   },
   {
@@ -107,24 +161,6 @@
    "link": "https://www.cnil.fr/fr/air2026",
    "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
    "date": "2026-12-03T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "b05f0d99667a7700",
-   "source": "ZDNet",
-   "title": "IA et cybersécurité : dans les outils comme dans le travail, quelles perspectives d'avenir ?",
-   "link": "https://www.zdnet.fr/publicite/ia-et-cybersecurite-dans-les-outils-comme-dans-le-travail-quelles-perspectives-davenir-509197.htm#xtor=RSS-1",
-   "summary": "L’IA accélère les attaques et s’installe dans les outils censés protéger l’entreprise. Cofondateur et président de l’éditeur rennais GLIMPS, Cyrille Vignon défend la maîtrise de ses modèles et s’alarme d’une rupture dont la classe…",
-   "date": "2026-12-03T11:12:46Z",
-   "local": false
-  },
-  {
-   "id": "c26d6df22f99df9e",
-   "source": "ZDNet",
-   "title": "Cybersécurité : face aux attaques dopées à l’IA, AWS veut automatiser la riposte",
-   "link": "https://www.zdnet.fr/actualites/cybersecurite-face-aux-attaques-dopees-a-lia-aws-veut-automatiser-la-riposte-509186.htm#xtor=RSS-1",
-   "summary": "AWS alerte sur l’accélération des cyberattaques sous l’effet de l’intelligence artificielle. Le géant du cloud préconise d’automatiser la gestion des vulnérabilités, tout en renforçant le contrôle des agents IA en entreprise.",
-   "date": "2026-12-03T11:12:19Z",
    "local": false
   },
   {
@@ -182,15 +218,6 @@
    "local": false
   },
   {
-   "id": "63e6fa7b68e0d73e",
-   "source": "IT-Connect",
-   "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
-   "link": "https://www.it-connect.fr/nfs2root-cve-2026-99362-faille-noyau-linux-root-distance/",
-   "summary": "NFS2ROOT (CVE-2026-99362) : une faille dans le serveur NFS du noyau Linux permet de devenir root à distance, sans authentification. Voici ce qu'il faut savoir. Le post NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12…",
-   "date": "2026-12-02T06:38:39Z",
-   "local": false
-  },
-  {
    "id": "d33b6b2c0e059067",
    "source": "LeMagIT",
    "title": "Harnais IA : chez AWS, Kiro passe en mode collaboratif",
@@ -206,42 +233,6 @@
    "link": "https://www.lemagit.fr/actualites/366655431/Le-cloud-prive-de-Free-Pro-obtient-la-qualification-SecNumCloud-32",
    "summary": "La filiale B2B d’iliad décroche le visa de l’ANSSI pour Dedicated Secure Cloud. Elle vise notamment les administrations, la santé et les grandes entreprises.",
    "date": "2026-12-01T11:46:00Z",
-   "local": false
-  },
-  {
-   "id": "627823cdf0c77405",
-   "source": "Le Monde Informatique",
-   "title": "Microsoft Agent Framework : deux versions piégées sur PyPI",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-agent-framework-deux-versions-piegees-sur-pypi",
-   "summary": "Deux versions compromises de Microsoft Agent Framework ont été distribuées sur le registre de paquets Python PyPI. Conçues pour dérober des identifiants, elles visaient notamment les environnements cloud et les chaînes d'intégration et de…",
-   "date": "2026-12-01T10:39:25Z",
-   "local": false
-  },
-  {
-   "id": "1faef0f25b9fcc03",
-   "source": "Le Monde Informatique",
-   "title": "Cryptographie post-quantique : Anthropic explore de nouvelles pistes d’attaque avec Claude",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-anthropic-explore-de-nouvelles-pistes-d-attaque-avec-claude",
-   "summary": "Après plusieurs jours de spéculations autour d’une possible compromission de RSA-2048, Anthropic a dévoilé, le 30 novembre, quatre travaux de recherche consacrés à la cryptographie sur réseaux euclidiens. Réalisées à l’aide d’un modèle…",
-   "date": "2026-12-01T09:49:16Z",
-   "local": false
-  },
-  {
-   "id": "8d589ac8d35291be",
-   "source": "LeMagIT",
-   "title": "Des pirates auraient modifié du code source SAP : que faire pour se protéger ?",
-   "link": "https://www.lemagit.fr/actualites/366655548/Des-pirates-auraient-modifie-du-code-source-SAP-que-faire-pour-se-proteger",
-   "summary": "Des attaquants auraient réussi à accéder à l’environnement GitHub de SAP. Le spécialiste de la cybersécurité Onapsis collabore avec l’éditeur et détaille les précautions à prendre côté clients.",
-   "date": "2026-12-01T09:28:00Z",
-   "local": false
-  },
-  {
-   "id": "514aedf5a74dcf00",
-   "source": "LeMagIT",
-   "title": "La vague de l’IA agentique offensive s’étend",
-   "link": "https://www.lemagit.fr/actualites/366655605/La-vague-de-lAI-agentique-offensive-setend",
-   "summary": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
-   "date": "2026-12-01T05:51:00Z",
    "local": false
   },
   {
