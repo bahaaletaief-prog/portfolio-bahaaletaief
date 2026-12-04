@@ -1,6 +1,87 @@
 {
- "updatedAt": "2026-12-02T21:42:23Z",
+ "updatedAt": "2026-12-04T01:12:38Z",
  "articles": [
+  {
+   "id": "1325a015ae06b6dd",
+   "source": "Le Monde Informatique",
+   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+   "summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les…",
+   "date": "2026-12-03T16:52:52Z",
+   "local": false
+  },
+  {
+   "id": "fdb259b3318b0be9",
+   "source": "Le Monde Informatique",
+   "title": "NVIDIA : INC Ransom revendique le vol de 650 Go de données",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-inc-ransom-revendique-le-vol-de-650-go-de-donnees",
+   "summary": "Le groupe cybercriminel INC Ransom affirme avoir dérobé près de 650 Go de données appartenant à NVIDIA. Les informations revendiquées concerneraient notamment des documents de conception de puces, des logiciels propriétaires et des…",
+   "date": "2026-12-03T13:17:04Z",
+   "local": false
+  },
+  {
+   "id": "7d21f39d92da4c30",
+   "source": "ZDNet",
+   "title": "Le space computing ou comment traiter les données depuis l’espace",
+   "link": "https://www.zdnet.fr/actualites/le-space-computing-ou-comment-traiter-les-donnees-depuis-lespace-509207.htm#xtor=RSS-1",
+   "summary": "Les projets d’infrastructures de traitement de données en orbite se multiplient. En Europe, Thales Alenia Space s’est associée à Cisco. Aux Etats-Unis, Nvidia a renforcé son partenariat avec SpaceX.",
+   "date": "2026-12-03T12:12:29Z",
+   "local": false
+  },
+  {
+   "id": "1886f2603693438f",
+   "source": "CNIL",
+   "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+   "link": "https://www.cnil.fr/fr/air2026",
+   "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+   "date": "2026-12-03T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "b05f0d99667a7700",
+   "source": "ZDNet",
+   "title": "IA et cybersécurité : dans les outils comme dans le travail, quelles perspectives d'avenir ?",
+   "link": "https://www.zdnet.fr/publicite/ia-et-cybersecurite-dans-les-outils-comme-dans-le-travail-quelles-perspectives-davenir-509197.htm#xtor=RSS-1",
+   "summary": "L’IA accélère les attaques et s’installe dans les outils censés protéger l’entreprise. Cofondateur et président de l’éditeur rennais GLIMPS, Cyrille Vignon défend la maîtrise de ses modèles et s’alarme d’une rupture dont la classe…",
+   "date": "2026-12-03T11:12:46Z",
+   "local": false
+  },
+  {
+   "id": "c26d6df22f99df9e",
+   "source": "ZDNet",
+   "title": "Cybersécurité : face aux attaques dopées à l’IA, AWS veut automatiser la riposte",
+   "link": "https://www.zdnet.fr/actualites/cybersecurite-face-aux-attaques-dopees-a-lia-aws-veut-automatiser-la-riposte-509186.htm#xtor=RSS-1",
+   "summary": "AWS alerte sur l’accélération des cyberattaques sous l’effet de l’intelligence artificielle. Le géant du cloud préconise d’automatiser la gestion des vulnérabilités, tout en renforçant le contrôle des agents IA en entreprise.",
+   "date": "2026-12-03T11:12:19Z",
+   "local": false
+  },
+  {
+   "id": "0ed0bc0185422dcf",
+   "source": "ZDNet",
+   "title": "ZDNET Morning 03/12/2026 : Attaque contre Shadow, Tesla négocie avec Intel, Usages fragmentés de l'IA en entreprise,...",
+   "link": "https://www.zdnet.fr/actualites/zdnet-morning-03-12-2026-attaque-contre-shadow-tesla-negocie-avec-intel-usages-fragmentes-de-lia-en-entreprise-509195.htm#xtor=RSS-1",
+   "summary": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+   "date": "2026-12-03T10:12:18Z",
+   "local": false
+  },
+  {
+   "id": "31505a2fea6155b8",
+   "source": "ZDNet",
+   "title": "La galère de Shadow, visé par une « attaque coordonnée » d’agents IA",
+   "link": "https://www.zdnet.fr/actualites/la-galere-de-shadow-vise-par-une-attaque-coordonnee-dagents-ia-509152.htm#xtor=RSS-1",
+   "summary": "Le spécialiste français du cloud gaming vient de traverser trois journées dantesques après avoir identifié, dimanche soir, une attaque malveillante visant à exploiter ses capacités de calcul.",
+   "date": "2026-12-03T09:12:11Z",
+   "local": false
+  },
+  {
+   "id": "dae9fc829bdfd67f",
+   "source": "ZDNet",
+   "title": "La meilleure fonctionnalité de sécurité de votre Android vient de bénéficier d'une mise à jour majeure, voici comment en profiter",
+   "link": "https://www.zdnet.fr/actualites/la-meilleure-fonctionnalite-de-securite-de-votre-android-vient-de-beneficier-dune-mise-a-jour-majeure-voici-comment-en-profiter-509171.htm#xtor=RSS-1",
+   "summary": "Avec la mise à jour Android 17 de décembre, Google a amélioré sa fonctionnalité « Protection avancée » afin de mieux protéger votre appareil contre les escrocs et autres menaces. Voici les nouveautés.",
+   "date": "2026-12-03T02:12:49Z",
+   "local": false
+  },
   {
    "id": "28182abf0596d5e1",
    "source": "IT-Connect",
@@ -29,42 +110,6 @@
    "local": false
   },
   {
-   "id": "5995c0e7c3b24c61",
-   "source": "ZDNet",
-   "title": "Capacités offensives de l’IA : une « augmentation significative » en cours, avertit l’homologue britannique de l’Anssi",
-   "link": "https://www.zdnet.fr/actualites/capacites-offensives-de-lia-une-augmentation-significative-en-cours-avertit-lhomologue-britannique-de-lanssi-509100.htm#xtor=RSS-1",
-   "summary": "Le National Cyber Security Centre alerte sur un « changement majeur ». Pour les défenseurs, la réponse passe notamment par la chasse aux services exposés inutilement sur Internet.",
-   "date": "2026-12-02T12:12:35Z",
-   "local": false
-  },
-  {
-   "id": "62950c1890f08e11",
-   "source": "ZDNet",
-   "title": "Sécurité pratique : peut-on mettre des AirTags dans ses bagages en toute sécurité ?",
-   "link": "https://www.zdnet.fr/pratique/securite-pratique-peut-on-mettre-des-airtags-dans-ses-bagages-en-toute-securite-509062.htm#xtor=RSS-1",
-   "summary": "Le traqueur d’Apple peut vous apporter une tranquillité d'esprit pendant la période de forte affluence touristique, et surtout si vous prenez l’avion, mais lui et d’autres produits de même type peuvent également affecter votre vie privée.…",
-   "date": "2026-12-02T11:12:25Z",
-   "local": false
-  },
-  {
-   "id": "1e9d51036c4037d8",
-   "source": "ZDNet",
-   "title": "eSIM États-Unis : GoMoWorld ajoute 4 Go sans augmenter le prix",
-   "link": "https://www.zdnet.fr/publicite/esim-etats-unis-gomoworld-ajoute-4-go-sans-augmenter-le-prix-508845.htm#xtor=RSS-1",
-   "summary": "Pour les voyages aux États-Unis, GoMoWorld ajoute 4 Go à son forfait eSIM de 30 jours. L’enveloppe passe à 34 Go, sans hausse du prix affiché de 29,99 €.",
-   "date": "2026-12-02T10:12:56Z",
-   "local": false
-  },
-  {
-   "id": "3b6ed4f4a72975c9",
-   "source": "ZDNet",
-   "title": "re:Invent 2026 : AWS repense son cloud pour l'ère des agents IA",
-   "link": "https://www.zdnet.fr/actualites/reinvent-2026-aws-repense-son-cloud-pour-lere-des-agents-ia-509092.htm#xtor=RSS-1",
-   "summary": "Les logiciels ont un nouvel utilisateur intensif : l'agent IA, déjà à l'origine de l'essentiel du trafic sur Internet, selon le patron d'AWS. Le cloud doit être repensé, des puces à la sécurité, alors que les pénuries de composants…",
-   "date": "2026-12-02T09:12:21Z",
-   "local": false
-  },
-  {
    "id": "10db37549779674f",
    "source": "IT-Connect",
    "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
@@ -83,15 +128,6 @@
    "local": false
   },
   {
-   "id": "d13bddff1ed2bed1",
-   "source": "ZDNet",
-   "title": "Test Thermal Master P3 Lite : une petite caméra thermique efficace pour votre smartphone",
-   "link": "https://www.zdnet.fr/guide-achat/test-thermal-master-p3-lite-une-petite-camera-thermique-efficace-pour-votre-smartphone-509006.htm#xtor=RSS-1",
-   "summary": "Sous la forme d’un module à brancher sur son mobile, cet appareil permet entre autres de détecter des points de déperdition de chaleur. L’exemple avec la recherche de fuites d’une cabane avant l’hiver.",
-   "date": "2026-12-02T07:12:50Z",
-   "local": false
-  },
-  {
    "id": "63e6fa7b68e0d73e",
    "source": "IT-Connect",
    "title": "NFS2ROOT (CVE-2026-99362) : cette faille du noyau Linux vieille de 12 ans offre un accès root à distance",
@@ -107,15 +143,6 @@
    "link": "https://www.lemagit.fr/actualites/366655483/Harnais-IA-chez-AWS-Kiro-passe-en-mode-collaboratif",
    "summary": "AWS veut prouver que son harnais IA est aussi bon, voire meilleur que ceux d’OpenAI, d’Anthropic et de GitHub. À l’instar des solutions concurrentes, le fournisseur cloud mise sur l’aspect collaboratif, entre agents IA, entre développeurs…",
    "date": "2026-12-02T06:37:00Z",
-   "local": false
-  },
-  {
-   "id": "230ff89c72807d96",
-   "source": "ZDNet",
-   "title": "Pourquoi j'ai abandonné mon gestionnaire de mots de passe dans le cloud au profit d'une application locale",
-   "link": "https://www.zdnet.fr/pratique/pourquoi-jai-abandonne-mon-gestionnaire-de-mots-de-passe-dans-le-cloud-au-profit-dune-application-locale-509074.htm#xtor=RSS-1",
-   "summary": "Pendant des années, j'ai utilisé des gestionnaires de mots de passe basés sur le cloud, comme Bitwarden, 1Password et LastPass. Grâce à ma nouvelle solution sur réseau local, je me sens plus en sécurité et j'ai davantage le contrôle.",
-   "date": "2026-12-02T01:12:06Z",
    "local": false
   },
   {
@@ -200,24 +227,6 @@
    "local": false
   },
   {
-   "id": "7c93db7035e663fe",
-   "source": "Le Monde Informatique",
-   "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
-   "summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que…",
-   "date": "2026-11-30T14:28:18Z",
-   "local": false
-  },
-  {
-   "id": "f1773ac28c229fe7",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaque au CHU de Bordeaux : 30 Go de données volés",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-au-chu-de-bordeaux-30-go-de-donnees-voles",
-   "summary": "Le CHU de Bordeaux a été victime d'une intrusion informatique détectée le 23 novembre. Selon les premières investigations, près de 30 Go de données ont été consultés et exfiltrés, dont une partie provient du dossier patient informatisé.",
-   "date": "2026-11-30T14:09:17Z",
-   "local": false
-  },
-  {
    "id": "9fe23cca0fddef4a",
    "source": "CNIL",
    "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
@@ -259,15 +268,6 @@
    "title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
    "link": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
    "summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des « Trophées des classes », un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
-   "date": "2026-11-23T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "0e0c2dd30403fc27",
-   "source": "CNIL",
-   "title": "Contrôles de la CNIL : une charte pour tout comprendre",
-   "link": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-   "summary": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des investigations, la CNIL…",
    "date": "2026-11-23T12:00:00Z",
    "local": false
   },
