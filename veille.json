@@ -1,6 +1,69 @@
 {
- "updatedAt": "2026-12-04T01:12:38Z",
+ "updatedAt": "2026-12-04T13:54:30Z",
  "articles": [
+  {
+   "id": "3d9e142dd923bb45",
+   "source": "Le Monde Informatique",
+   "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+   "summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés…",
+   "date": "2026-12-04T13:44:00Z",
+   "local": false
+  },
+  {
+   "id": "1cec3f2244a40610",
+   "source": "CNIL",
+   "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+   "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+   "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi…",
+   "date": "2026-12-04T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "2e04552acf524134",
+   "source": "ZDNet",
+   "title": "Chiffrement post-quantique : les 6 actions recommandées par la NSA et l'alerte de Werner Vogels (Amazon) sur vos données",
+   "link": "https://www.zdnet.fr/actualites/chiffrement-post-quantique-les-6-actions-recommandees-par-la-nsa-et-lalerte-de-werner-vogels-amazon-sur-vos-donnees-509257.htm#xtor=RSS-1",
+   "summary": "La NSA publie une feuille de route en 6 étapes pour préparer les entreprises au chiffrement post-quantique. Alors que les modèles d'IA accélèrent la recherche de failles, le directeur technique d'Amazon alerte sur le vol µde données…",
+   "date": "2026-12-04T11:12:45Z",
+   "local": false
+  },
+  {
+   "id": "3dc60f9134d790cd",
+   "source": "IT-Connect",
+   "title": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
+   "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
+   "summary": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir. Le post CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de…",
+   "date": "2026-12-04T10:31:45Z",
+   "local": false
+  },
+  {
+   "id": "69625c425cecd9ec",
+   "source": "Le Monde Informatique",
+   "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+   "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à…",
+   "date": "2026-12-04T09:43:39Z",
+   "local": false
+  },
+  {
+   "id": "28ecac7e2769b703",
+   "source": "ZDNet",
+   "title": "Audition de Jensen Huang : démocrates et républicains mettent en doute sa crédibilité",
+   "link": "https://www.zdnet.fr/actualites/audition-de-jensen-huang-democrates-et-republicains-mettent-en-doute-sa-credibilite-509283.htm#xtor=RSS-1",
+   "summary": "Pendant plus de trois heures, le patron de Nvidia a été interrogé par des sénateurs des deux camps. Les démocrates ont mis en cause la fiabilité de ses propos et ses liens avec une ex-dirigeante de Megaspeed, les républicains la fuite de…",
+   "date": "2026-12-04T09:12:32Z",
+   "local": false
+  },
+  {
+   "id": "67a9934cc5364360",
+   "source": "LeMagIT",
+   "title": "Le stockage objet évolue au service de l'IA",
+   "link": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
+   "summary": "Dans cet article, l’analyste Scott Sinclair du cabinet Omdia constate un besoin généralisé dans le secteur de moderniser le stockage des données face à la demande croissante en matière d'IA, comme le prouve les récentes améliorations…",
+   "date": "2026-12-04T05:30:00Z",
+   "local": false
+  },
   {
    "id": "1325a015ae06b6dd",
    "source": "Le Monde Informatique",
@@ -29,6 +92,15 @@
    "local": false
   },
   {
+   "id": "7d24d09657d5db1a",
+   "source": "CNIL",
+   "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+   "date": "2026-12-03T12:00:00Z",
+   "local": false
+  },
+  {
    "id": "1886f2603693438f",
    "source": "CNIL",
    "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
@@ -53,24 +125,6 @@
    "link": "https://www.zdnet.fr/actualites/cybersecurite-face-aux-attaques-dopees-a-lia-aws-veut-automatiser-la-riposte-509186.htm#xtor=RSS-1",
    "summary": "AWS alerte sur l’accélération des cyberattaques sous l’effet de l’intelligence artificielle. Le géant du cloud préconise d’automatiser la gestion des vulnérabilités, tout en renforçant le contrôle des agents IA en entreprise.",
    "date": "2026-12-03T11:12:19Z",
-   "local": false
-  },
-  {
-   "id": "0ed0bc0185422dcf",
-   "source": "ZDNet",
-   "title": "ZDNET Morning 03/12/2026 : Attaque contre Shadow, Tesla négocie avec Intel, Usages fragmentés de l'IA en entreprise,...",
-   "link": "https://www.zdnet.fr/actualites/zdnet-morning-03-12-2026-attaque-contre-shadow-tesla-negocie-avec-intel-usages-fragmentes-de-lia-en-entreprise-509195.htm#xtor=RSS-1",
-   "summary": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-   "date": "2026-12-03T10:12:18Z",
-   "local": false
-  },
-  {
-   "id": "31505a2fea6155b8",
-   "source": "ZDNet",
-   "title": "La galère de Shadow, visé par une « attaque coordonnée » d’agents IA",
-   "link": "https://www.zdnet.fr/actualites/la-galere-de-shadow-vise-par-une-attaque-coordonnee-dagents-ia-509152.htm#xtor=RSS-1",
-   "summary": "Le spécialiste français du cloud gaming vient de traverser trois journées dantesques après avoir identifié, dimanche soir, une attaque malveillante visant à exploiter ses capacités de calcul.",
-   "date": "2026-12-03T09:12:11Z",
    "local": false
   },
   {
@@ -146,15 +200,6 @@
    "local": false
   },
   {
-   "id": "904a2f50e7672996",
-   "source": "IT-Connect",
-   "title": "Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en un clic",
-   "link": "https://www.it-connect.fr/tor-browser-faille-adresse-ip-cve-2026-92027/",
-   "summary": "Deux failles enchaînées dans Tor Browser permettaient à un site piégé de révéler votre adresse IP en un seul clic. Voici l'essentiel à retenir. Le post Tor Browser : deux failles enchaînées pouvaient révéler votre véritable adresse IP en…",
-   "date": "2026-12-01T14:40:24Z",
-   "local": false
-  },
-  {
    "id": "f0e8ecee2a11cef1",
    "source": "LeMagIT",
    "title": "Le cloud privé de Free Pro obtient la qualification SecNumCloud 3.2",
@@ -191,39 +236,12 @@
    "local": false
   },
   {
-   "id": "ab8ee8b18d532c4e",
-   "source": "Le Monde Informatique",
-   "title": "Anthropic ralentit le développement de ses IA et prépare une annonce sur la cryptographie",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-ralentit-le-developpement-de-ses-ia-et-prepare-une-annonce-sur-la-cryptographie",
-   "summary": "Anthropic reporte d'au moins six semaines le préentraînement de son prochain modèle d'intelligence artificielle et instaure un délai de sécurité pour encadrer l'utilisation de ses systèmes les plus avancés dans le développement de leurs…",
-   "date": "2026-12-01T07:30:00Z",
-   "local": false
-  },
-  {
    "id": "514aedf5a74dcf00",
    "source": "LeMagIT",
    "title": "La vague de l’IA agentique offensive s’étend",
    "link": "https://www.lemagit.fr/actualites/366655605/La-vague-de-lAI-agentique-offensive-setend",
    "summary": "Apparue en Asie courant septembre, la vague de cyberattaques impliquant des frameworks offensifs agentiques comme Artex s’étend inexorablement. Mais la situation n’est pas désespérée.",
    "date": "2026-12-01T05:51:00Z",
-   "local": false
-  },
-  {
-   "id": "a890767fa73de8ec",
-   "source": "LeMagIT",
-   "title": "Datacenters IA en France : The Shift Project alerte sur le manque d’électricité",
-   "link": "https://www.lemagit.fr/actualites/366655477/Datacenters-IA-en-France-The-Shift-Project-alerte-sur-le-manque-delectricite",
-   "summary": "Les projets de datacenters pour l’IA déferlent sur le territoire français, avec à la clé des réservations de puissance électrique qui finissent par concurrencer d’autres projets de décarbonation industrielle, prévient le think tank.",
-   "date": "2026-12-01T02:00:00Z",
-   "local": false
-  },
-  {
-   "id": "ea9bf7b90686fa99",
-   "source": "Le Monde Informatique",
-   "title": "Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne",
-   "summary": "Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements…",
-   "date": "2026-11-30T16:06:08Z",
    "local": false
   },
   {
@@ -251,24 +269,6 @@
    "link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
    "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas…",
    "date": "2026-11-24T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "d4bb98af80b2cba8",
-   "source": "CNIL",
-   "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-   "link": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-   "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est : « Comment je sécurise mes données personnelles en ligne ? ».",
-   "date": "2026-11-23T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "13c74830be8d6857",
-   "source": "CNIL",
-   "title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-   "link": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-   "summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des « Trophées des classes », un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
-   "date": "2026-11-23T12:00:00Z",
    "local": false
   },
   {
