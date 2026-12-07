@@ -1,58 +1,67 @@
 {
- "updatedAt": "2026-12-04T23:19:55Z",
+ "updatedAt": "2026-12-07T08:31:18Z",
  "articles": [
   {
-   "id": "20031fd0211e33bb",
-   "source": "Le Monde Informatique",
-   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
-   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins…",
-   "date": "2026-12-04T18:04:33Z",
+   "id": "317c5bc42a3224ef",
+   "source": "ZDNet",
+   "title": "Finance : peut-on vraiment confier son compte bancaire à une IA ?",
+   "link": "https://www.zdnet.fr/actualites/finance-peut-on-vraiment-confier-son-compte-bancaire-a-une-ia-509363.htm#xtor=RSS-1",
+   "summary": "Les transactions bancaires seront bientôt réalisées par des agents IA. Mais entre risques de fuite de données, hallucinations et détournement des autorisations, cette nouvelle forme d’automatisation soulève d’importants enjeux de…",
+   "date": "2026-12-07T10:12:55Z",
    "local": false
   },
   {
-   "id": "ad3d93a91fce7888",
+   "id": "4a2a9a66590b206e",
    "source": "Le Monde Informatique",
-   "title": "Cyberattaques en série, les systèmes IT sous pression",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
-   "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la…",
-   "date": "2026-12-04T16:31:15Z",
+   "title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+   "summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant…",
+   "date": "2026-12-07T08:15:00Z",
    "local": false
   },
   {
-   "id": "c2b397d7f101ba9d",
+   "id": "ad298c34a650bc96",
    "source": "Le Monde Informatique",
-   "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
-   "summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par…",
-   "date": "2026-12-04T16:17:56Z",
+   "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+   "summary": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les…",
+   "date": "2026-12-07T08:00:00Z",
    "local": false
   },
   {
-   "id": "7eee6410dd9b422d",
+   "id": "dd9531ad2d5cfbe3",
    "source": "Le Monde Informatique",
-   "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
-   "summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région. L'initiative vise à accompagner les quelque 1 700 établissements…",
-   "date": "2026-12-04T15:05:04Z",
-   "local": true
-  },
-  {
-   "id": "89f0fedf826e8b38",
-   "source": "Le Monde Informatique",
-   "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
-   "summary": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels. Les pirates menacent de divulguer ces…",
-   "date": "2026-12-04T14:53:52Z",
+   "title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+   "summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement…",
+   "date": "2026-12-07T07:45:00Z",
    "local": false
   },
   {
-   "id": "3d9e142dd923bb45",
+   "id": "4db34a6fbcfcfd1f",
    "source": "Le Monde Informatique",
-   "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
-   "summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés…",
-   "date": "2026-12-04T13:44:00Z",
+   "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+   "summary": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305…",
+   "date": "2026-12-07T07:30:00Z",
+   "local": false
+  },
+  {
+   "id": "76a07d1dce92d0fe",
+   "source": "Le Monde Informatique",
+   "title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+   "summary": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de…",
+   "date": "2026-12-07T07:20:00Z",
+   "local": false
+  },
+  {
+   "id": "6a77d523659b3097",
+   "source": "Le Monde Informatique",
+   "title": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+   "summary": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses…",
+   "date": "2026-12-07T07:00:01Z",
    "local": false
   },
   {
@@ -164,15 +173,6 @@
    "local": false
   },
   {
-   "id": "dae9fc829bdfd67f",
-   "source": "ZDNet",
-   "title": "La meilleure fonctionnalité de sécurité de votre Android vient de bénéficier d'une mise à jour majeure, voici comment en profiter",
-   "link": "https://www.zdnet.fr/actualites/la-meilleure-fonctionnalite-de-securite-de-votre-android-vient-de-beneficier-dune-mise-a-jour-majeure-voici-comment-en-profiter-509171.htm#xtor=RSS-1",
-   "summary": "Avec la mise à jour Android 17 de décembre, Google a amélioré sa fonctionnalité « Protection avancée » afin de mieux protéger votre appareil contre les escrocs et autres menaces. Voici les nouveautés.",
-   "date": "2026-12-03T02:12:49Z",
-   "local": false
-  },
-  {
    "id": "28182abf0596d5e1",
    "source": "IT-Connect",
    "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
@@ -206,15 +206,6 @@
    "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
    "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous…",
    "date": "2026-12-02T08:54:00Z",
-   "local": false
-  },
-  {
-   "id": "c2695578b815d6f9",
-   "source": "IT-Connect",
-   "title": "Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers derrière un reverse proxy ou Cloudflare",
-   "link": "https://www.it-connect.fr/sync-in-2-7-envoi-par-blocs/",
-   "summary": "Sync-in 2.7 découpe les gros fichiers en blocs pour passer sous la limite des reverse proxy et de Cloudflare, et corrige trois failles : voici l'essentiel. Le post Sync-in 2.7 : l’envoi par blocs règle le problème des gros fichiers…",
-   "date": "2026-12-02T08:23:20Z",
    "local": false
   },
   {
