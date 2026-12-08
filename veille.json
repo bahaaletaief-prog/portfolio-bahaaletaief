@@ -1,13 +1,67 @@
 {
- "updatedAt": "2026-12-07T08:31:18Z",
+ "updatedAt": "2026-12-08T02:34:07Z",
  "articles": [
   {
-   "id": "317c5bc42a3224ef",
-   "source": "ZDNet",
-   "title": "Finance : peut-on vraiment confier son compte bancaire à une IA ?",
-   "link": "https://www.zdnet.fr/actualites/finance-peut-on-vraiment-confier-son-compte-bancaire-a-une-ia-509363.htm#xtor=RSS-1",
-   "summary": "Les transactions bancaires seront bientôt réalisées par des agents IA. Mais entre risques de fuite de données, hallucinations et détournement des autorisations, cette nouvelle forme d’automatisation soulève d’importants enjeux de…",
-   "date": "2026-12-07T10:12:55Z",
+   "id": "33035ede9becaefa",
+   "source": "IT-Connect",
+   "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
+   "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
+   "summary": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans Outlook Web Access…",
+   "date": "2026-12-07T20:45:00Z",
+   "local": false
+  },
+  {
+   "id": "c814c4c9e3c1d26e",
+   "source": "IT-Connect",
+   "title": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
+   "link": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
+   "summary": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le post Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à…",
+   "date": "2026-12-07T17:00:00Z",
+   "local": false
+  },
+  {
+   "id": "9554d05877776017",
+   "source": "IT-Connect",
+   "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
+   "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
+   "summary": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution. Le post TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille…",
+   "date": "2026-12-07T15:49:26Z",
+   "local": false
+  },
+  {
+   "id": "fb6894c29aa39b46",
+   "source": "Le Monde Informatique",
+   "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+   "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten…",
+   "date": "2026-12-07T13:18:58Z",
+   "local": false
+  },
+  {
+   "id": "707feb16f1b02eb6",
+   "source": "IT-Connect",
+   "title": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
+   "link": "https://www.it-connect.fr/outsidein-windows-11-protection-processus/",
+   "summary": "OutsideIn, une protection non documentée de Windows 11, empêche même les administrateurs de lire la mémoire d'un processus. Un chercheur l'a déjà contournée. Le post OutsideIn : la protection cachée de Windows 11 qui bloque même les…",
+   "date": "2026-12-07T12:36:00Z",
+   "local": false
+  },
+  {
+   "id": "579d57ace85e6dc4",
+   "source": "IT-Connect",
+   "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
+   "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
+   "summary": "ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir. Le post ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent ! a été publié sur…",
+   "date": "2026-12-07T10:20:00Z",
+   "local": false
+  },
+  {
+   "id": "b234866ad17379e4",
+   "source": "Le Monde Informatique",
+   "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+   "summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant…",
+   "date": "2026-12-07T09:12:29Z",
    "local": false
   },
   {
@@ -47,21 +101,66 @@
    "local": false
   },
   {
-   "id": "76a07d1dce92d0fe",
-   "source": "Le Monde Informatique",
-   "title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
-   "summary": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de…",
-   "date": "2026-12-07T07:20:00Z",
+   "id": "8af45e8d7a454277",
+   "source": "ZDNet",
+   "title": "Modèle en diamant, fin du « tout junior » et compagnonnage : comment l'IA redéfinit le modèle des ESN",
+   "link": "https://www.zdnet.fr/actualites/modele-en-diamant-fin-du-tout-junior-et-compagnonnage-comment-lia-redefinit-le-modele-des-esn-509434.htm#xtor=RSS-1",
+   "summary": "Longtemps bâti sur la facturation au temps passé et le recrutement massif de jeunes diplômés, le modèle économique des entreprises de services du numérique vacille sous l'effet de l'IA générative. Stanislas de Bentzmann, de Devoteam,…",
+   "date": "2026-12-07T07:12:06Z",
    "local": false
   },
   {
-   "id": "6a77d523659b3097",
-   "source": "Le Monde Informatique",
-   "title": "Binance engage 10 M$ pour préparer les cryptomonnaies au risque quantique",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
-   "summary": "Binance lance un programme d'au moins 10 M$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses…",
-   "date": "2026-12-07T07:00:01Z",
+   "id": "f1cd8e9104beed8c",
+   "source": "ZDNet",
+   "title": "Chris Bonavita, GTT Communications : A l’ère de l’IA, le temps de décision est le nouveau goulot d’étranglement en matière de sécurité",
+   "link": "https://www.zdnet.fr/tribune/chris-bonavita-gtt-communications-a-lere-de-lia-le-temps-de-decision-est-le-nouveau-goulot-detranglement-en-matiere-de-securite-509041.htm#xtor=RSS-1",
+   "summary": "L'IA accélère la détection des menaces à la vitesse des machines, mais la décision reste humaine, et c'est là que tout se joue. Chris Bonavita, Vice President of Strategy & Technology chez GTT Communications, explique pourquoi rapprocher…",
+   "date": "2026-12-07T05:12:03Z",
+   "local": false
+  },
+  {
+   "id": "ba78e88cb9beb3f0",
+   "source": "LeMagIT",
+   "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
+   "link": "https://www.lemagit.fr/dessin/Au-Royaume-Uni-certaines-organisations-nauront-plus-le-droit-de-ceder-aux-rancongiciels",
+   "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
+   "date": "2026-12-07T04:21:00Z",
+   "local": true
+  },
+  {
+   "id": "8b63075fb4318508",
+   "source": "ZDNet",
+   "title": "Le bug permettant d'obtenir de l'argent à l'infini dans GTA VI existe bel et bien, mais probablement plus pour longtemps",
+   "link": "https://www.zdnet.fr/actualites/le-bug-permettant-dobtenir-de-largent-a-linfini-dans-gta-vi-existe-bel-et-bien-mais-probablement-plus-pour-longtemps-509422.htm#xtor=RSS-1",
+   "summary": "Les joueurs ont déjà découvert plusieurs failles et bugs depuis le lancement, mais celle-ci est la plus lucrative. Voici comment ça marche.",
+   "date": "2026-12-07T04:12:56Z",
+   "local": false
+  },
+  {
+   "id": "2932e8781b882bd2",
+   "source": "ZDNet",
+   "title": "6 paramètres de sécurité de l'iPhone à activer dès que possible sous iOS 27, surtout si vous partez en voyage",
+   "link": "https://www.zdnet.fr/actualites/6-parametres-de-securite-de-liphone-a-activer-des-que-possible-sous-ios-27-surtout-si-vous-partez-en-voyage-509416.htm#xtor=RSS-1",
+   "summary": "La mise à jour iOS 27 d'Apple propose de nouvelles fonctionnalités pour protéger vos données personnelles, éviter les arnaques et vous prémunir contre le vol de votre appareil. Voici comment j'en tire le meilleur parti.",
+   "date": "2026-12-07T04:12:51Z",
+   "local": false
+  },
+  {
+   "id": "be76ac0343f8c45f",
+   "source": "ZDNet",
+   "title": "Cyberattaque des frigos : la France aurait riposté contre l'Iran, Paris dément",
+   "link": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1",
+   "summary": "La France aurait mené une opération cyber secrète contre des infrastructures télécoms et énergétiques iraniennes sur l'île de Qeshm, trois semaines après le sabotage des réfrigérateurs de supermarchés. Le ministère des Armées dément.",
+   "date": "2026-12-07T03:12:40Z",
+   "local": false
+  },
+  {
+   "id": "553223ed2916f339",
+   "source": "ZDNet",
+   "title": "Cette nouvelle fonctionnalité de l'application Photos de l'iPhone va résoudre votre plus gros problème avec les « Favoris »",
+   "link": "https://www.zdnet.fr/actualites/cette-nouvelle-fonctionnalite-de-lapplication-photos-de-liphone-va-resoudre-votre-plus-gros-probleme-avec-les-favoris-509398.htm#xtor=RSS-1",
+   "summary": "Vous cherchez un moyen plus efficace d'organiser vos milliers de photos et de vidéos ? Essayez cette nouvelle fonctionnalité d'iOS 27.",
+   "date": "2026-12-07T02:12:28Z",
    "local": false
   },
   {
@@ -92,66 +191,12 @@
    "local": false
   },
   {
-   "id": "2e04552acf524134",
-   "source": "ZDNet",
-   "title": "Chiffrement post-quantique : les 6 actions recommandées par la NSA et l'alerte de Werner Vogels (Amazon) sur vos données",
-   "link": "https://www.zdnet.fr/actualites/chiffrement-post-quantique-les-6-actions-recommandees-par-la-nsa-et-lalerte-de-werner-vogels-amazon-sur-vos-donnees-509257.htm#xtor=RSS-1",
-   "summary": "La NSA publie une feuille de route en 6 étapes pour préparer les entreprises au chiffrement post-quantique. Alors que les modèles d'IA accélèrent la recherche de failles, le directeur technique d'Amazon alerte sur le vol µde données…",
-   "date": "2026-12-04T11:12:45Z",
-   "local": false
-  },
-  {
-   "id": "3dc60f9134d790cd",
-   "source": "IT-Connect",
-   "title": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
-   "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
-   "summary": "CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir. Le post CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de…",
-   "date": "2026-12-04T10:31:45Z",
-   "local": false
-  },
-  {
-   "id": "28ecac7e2769b703",
-   "source": "ZDNet",
-   "title": "Audition de Jensen Huang : démocrates et républicains mettent en doute sa crédibilité",
-   "link": "https://www.zdnet.fr/actualites/audition-de-jensen-huang-democrates-et-republicains-mettent-en-doute-sa-credibilite-509283.htm#xtor=RSS-1",
-   "summary": "Pendant plus de trois heures, le patron de Nvidia a été interrogé par des sénateurs des deux camps. Les démocrates ont mis en cause la fiabilité de ses propos et ses liens avec une ex-dirigeante de Megaspeed, les républicains la fuite de…",
-   "date": "2026-12-04T09:12:32Z",
-   "local": false
-  },
-  {
-   "id": "1c6c595a218ed146",
-   "source": "ZDNet",
-   "title": "Menace IA sur le chiffrement : l’Anssi veut du post-quantique dès 2027 pour les produits critiques",
-   "link": "https://www.zdnet.fr/actualites/menace-ia-sur-le-chiffrement-lanssi-veut-du-post-quantique-des-2027-pour-les-produits-critiques-509300.htm#xtor=RSS-1",
-   "summary": "L’Anssi écarte tout risque immédiat lié aux récentes attaques théoriques découvertes par l’IA d’Anthropic. L’agence confirme toutefois un calendrier de transition post-quantique, avec des exigences de qualification dès 2027 et une…",
-   "date": "2026-12-04T06:12:12Z",
-   "local": false
-  },
-  {
-   "id": "d962398850a3f4df",
-   "source": "ZDNet",
-   "title": "Microsoft 365 : l'enregistrement cloud par défaut s'étend à Excel et PowerPoint",
-   "link": "https://www.zdnet.fr/actualites/microsoft-365-lenregistrement-cloud-par-defaut-setend-a-excel-et-powerpoint-509302.htm#xtor=RSS-1",
-   "summary": "Microsoft bascule la création de documents Word, Excel et PowerPoint sur Windows vers le cloud par défaut. Mais les administrateurs IT conservent le contrôle pour imposer, bloquer ou déléguer ce comportement sur leur parc.",
-   "date": "2026-12-04T06:12:11Z",
-   "local": false
-  },
-  {
    "id": "67a9934cc5364360",
    "source": "LeMagIT",
    "title": "Le stockage objet évolue au service de l’IA",
    "link": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
    "summary": "Dans cet article, l’analyste Scott Sinclair du cabinet Omdia constate un besoin généralisé dans le secteur de moderniser le stockage des données face à la demande croissante en matière d’IA, comme le prouvent les récentes améliorations…",
    "date": "2026-12-04T05:30:00Z",
-   "local": false
-  },
-  {
-   "id": "90537fcb27224a9f",
-   "source": "ZDNet",
-   "title": "Alois Wolff, Watt & Well : Cyber Resilience Act : la cybersécurité, de la surcouche à la clé de voûte",
-   "link": "https://www.zdnet.fr/tribune/alois-wolff-watt-well-cyber-resilience-act-la-cybersecurite-de-la-surcouche-a-la-cle-de-voute-508839.htm#xtor=RSS-1",
-   "summary": "Après la cyberattaque ayant visé les systèmes de réfrigération de plusieurs centaines de supermarchés français, le Cyber Resilience Act impose de repenser la conception même des équipements connectés. Alois Wolff, architecte logiciels…",
-   "date": "2026-12-04T05:12:48Z",
    "local": false
   },
   {
@@ -173,15 +218,6 @@
    "local": false
   },
   {
-   "id": "28182abf0596d5e1",
-   "source": "IT-Connect",
-   "title": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-   "link": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
-   "summary": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses…",
-   "date": "2026-12-02T20:27:58Z",
-   "local": false
-  },
-  {
    "id": "c272feeffa908e68",
    "source": "LeMagIT",
    "title": "Ransomware : n0n, cette nouvelle enseigne prolifique à qui très peu disent oui",
@@ -189,42 +225,6 @@
    "summary": "L’enseigne de rançongiciel « n0n » est suivie depuis le mois de septembre. Depuis son apparition, elle a déjà revendiqué quelque 340 victimes, avec une pointe à rien de moins que 180 en novembre.",
    "date": "2026-12-02T12:58:00Z",
    "local": true
-  },
-  {
-   "id": "6813a316fff364a5",
-   "source": "IT-Connect",
-   "title": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
-   "link": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
-   "summary": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le post USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur…",
-   "date": "2026-12-02T12:26:47Z",
-   "local": false
-  },
-  {
-   "id": "10db37549779674f",
-   "source": "IT-Connect",
-   "title": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
-   "link": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
-   "summary": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous…",
-   "date": "2026-12-02T08:54:00Z",
-   "local": false
-  },
-  {
-   "id": "d33b6b2c0e059067",
-   "source": "LeMagIT",
-   "title": "Harnais IA : chez AWS, Kiro passe en mode collaboratif",
-   "link": "https://www.lemagit.fr/actualites/366655483/Harnais-IA-chez-AWS-Kiro-passe-en-mode-collaboratif",
-   "summary": "AWS veut prouver que son harnais IA est aussi bon, voire meilleur que ceux d’OpenAI, d’Anthropic et de GitHub. À l’instar des solutions concurrentes, le fournisseur cloud mise sur l’aspect collaboratif, entre agents IA, entre développeurs…",
-   "date": "2026-12-02T06:37:00Z",
-   "local": false
-  },
-  {
-   "id": "f0e8ecee2a11cef1",
-   "source": "LeMagIT",
-   "title": "Le cloud privé de Free Pro obtient la qualification SecNumCloud 3.2",
-   "link": "https://www.lemagit.fr/actualites/366655431/Le-cloud-prive-de-Free-Pro-obtient-la-qualification-SecNumCloud-32",
-   "summary": "La filiale B2B d’iliad décroche le visa de l’ANSSI pour Dedicated Secure Cloud. Elle vise notamment les administrations, la santé et les grandes entreprises.",
-   "date": "2026-12-01T11:46:00Z",
-   "local": false
   },
   {
    "id": "9fe23cca0fddef4a",
@@ -263,6 +263,15 @@
    "local": false
   },
   {
+   "id": "5461b7aa16784947",
+   "source": "CERT-FR · actualités",
+   "title": "Vulnérabilités et risques des produits d’automatisation par IA agentique sur les postes de travail (13 avril 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-016/",
+   "summary": "Depuis le début d’année 2026, les assistants personnels autonomes de type OpenClaw, Claude Cowork et d’autres solutions en sources ouvertes connaissent une adoption particulièrement soutenue. Contrairement aux assistants conversationnels…",
+   "date": "2026-04-13T00:00:00Z",
+   "local": false
+  },
+  {
    "id": "2f1590c92fc71b4b",
    "source": "CERT-FR · actualités",
    "title": "Bulletin d'actualité CERTFR-2026-ACT-015 (07 avril 2026)",
@@ -272,21 +281,21 @@
    "local": false
   },
   {
-   "id": "538698ff5f7aa72b",
-   "source": "CERT-FR · actualités",
-   "title": "Expiration de certificats Secure Boot en juin 2026 (02 avril 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-014/",
-   "summary": "Le démarrage sécurisé (UEFI Secure Boot) est une fonctionnalité de sécurité disponible sur les ordinateurs PC clients et serveurs depuis 2011. Son rôle est de sécuriser la séquence de démarrage de l’appareil, en vérifiant l’intégrité du…",
-   "date": "2026-04-02T00:00:00Z",
-   "local": false
-  },
-  {
    "id": "af04d271d2bf5a99",
    "source": "CERT-FR · actualités",
    "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
    "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que…",
    "date": "2026-01-21T00:00:00Z",
+   "local": false
+  },
+  {
+   "id": "8a246c1cd636238f",
+   "source": "CERT-FR · alertes",
+   "title": "[MàJ] Multiples vulnérabilités dans Fortinet FortiManager (23 octobre 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
+   "summary": "**[Mise à jour du 14 janvier 2025]** **Publication des correctifs** Le 14 janvier 2025, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2024-50566 qui correspond à la vulnérabilité de type jour-zéro pour laquelle une…",
+   "date": "2024-10-23T00:00:00Z",
    "local": false
   },
   {
@@ -323,15 +332,6 @@
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-010/",
    "summary": "Le 4 août 2024, Roundcube a publié des correctifs concernant les vulnérabilités critiques CVE-2024-42008 et CVE-2024-42009 affectant son serveur de courriel. Ces vulnérabilités permettent des injections de code indirectes à distance (XSS)…",
    "date": "2024-08-09T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "9e61c45d9f7c7008",
-   "source": "CERT-FR · alertes",
-   "title": "Vulnérabilité dans OpenSSH (01 juillet 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-009/",
-   "summary": "Le 1 juillet 2024, OpenSSH a publié un avis de sécurité concernant la vulnérabilité critique CVE-2024-6387. Cette vulnérabilité permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les privilèges *root*.…",
-   "date": "2024-07-01T00:00:00Z",
    "local": false
   },
   {
