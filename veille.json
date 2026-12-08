@@ -1,6 +1,78 @@
 {
- "updatedAt": "2026-12-08T02:34:07Z",
+ "updatedAt": "2026-12-08T15:39:44Z",
  "articles": [
+  {
+   "id": "d25ccefec1797ea6",
+   "source": "Le Monde Informatique",
+   "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+   "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait…",
+   "date": "2026-12-08T14:47:50Z",
+   "local": false
+  },
+  {
+   "id": "4f3d19dfb1e2181e",
+   "source": "IT-Connect",
+   "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
+   "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
+   "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs a…",
+   "date": "2026-12-08T12:26:00Z",
+   "local": false
+  },
+  {
+   "id": "18f6393a6102b781",
+   "source": "CNIL",
+   "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "link": "https://www.cnil.fr/fr/paname",
+   "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de…",
+   "date": "2026-12-08T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "8cfc4811356a9789",
+   "source": "Le Monde Informatique",
+   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux…",
+   "date": "2026-12-08T10:09:28Z",
+   "local": false
+  },
+  {
+   "id": "7654e536fa5abf5e",
+   "source": "Le Monde Informatique",
+   "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+   "summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le…",
+   "date": "2026-12-08T09:43:14Z",
+   "local": false
+  },
+  {
+   "id": "a35b03a892082f56",
+   "source": "ZDNet",
+   "title": "Meta étend Muse à l'UE, avec des lunettes IA prévues dans les prochains mois",
+   "link": "https://www.zdnet.fr/actualites/meta-etend-muse-a-lue-avec-des-lunettes-ia-prevues-dans-les-prochains-mois-509465.htm#xtor=RSS-1",
+   "summary": "Après les États-Unis et le Royaume-Uni, l'agent personnel de Meta, capable d'agir en ligne à la place de son utilisateur, s'ouvre aux adultes de l'Union européenne.",
+   "date": "2026-12-08T09:12:50Z",
+   "local": false
+  },
+  {
+   "id": "a3dc18f73dd0813e",
+   "source": "IT-Connect",
+   "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
+   "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
+   "summary": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware…",
+   "date": "2026-12-08T08:58:00Z",
+   "local": false
+  },
+  {
+   "id": "9e41c74a1caf0f2b",
+   "source": "IT-Connect",
+   "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
+   "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
+   "summary": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette…",
+   "date": "2026-12-08T05:20:00Z",
+   "local": false
+  },
   {
    "id": "33035ede9becaefa",
    "source": "IT-Connect",
@@ -38,24 +110,6 @@
    "local": false
   },
   {
-   "id": "707feb16f1b02eb6",
-   "source": "IT-Connect",
-   "title": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
-   "link": "https://www.it-connect.fr/outsidein-windows-11-protection-processus/",
-   "summary": "OutsideIn, une protection non documentée de Windows 11, empêche même les administrateurs de lire la mémoire d'un processus. Un chercheur l'a déjà contournée. Le post OutsideIn : la protection cachée de Windows 11 qui bloque même les…",
-   "date": "2026-12-07T12:36:00Z",
-   "local": false
-  },
-  {
-   "id": "579d57ace85e6dc4",
-   "source": "IT-Connect",
-   "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
-   "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
-   "summary": "ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir. Le post ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent ! a été publié sur…",
-   "date": "2026-12-07T10:20:00Z",
-   "local": false
-  },
-  {
    "id": "b234866ad17379e4",
    "source": "Le Monde Informatique",
    "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
@@ -71,33 +125,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
    "summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant…",
    "date": "2026-12-07T08:15:00Z",
-   "local": false
-  },
-  {
-   "id": "ad298c34a650bc96",
-   "source": "Le Monde Informatique",
-   "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
-   "summary": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les…",
-   "date": "2026-12-07T08:00:00Z",
-   "local": false
-  },
-  {
-   "id": "dd9531ad2d5cfbe3",
-   "source": "Le Monde Informatique",
-   "title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
-   "summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement…",
-   "date": "2026-12-07T07:45:00Z",
-   "local": false
-  },
-  {
-   "id": "4db34a6fbcfcfd1f",
-   "source": "Le Monde Informatique",
-   "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
-   "summary": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305…",
-   "date": "2026-12-07T07:30:00Z",
    "local": false
   },
   {
@@ -152,15 +179,6 @@
    "link": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1",
    "summary": "La France aurait mené une opération cyber secrète contre des infrastructures télécoms et énergétiques iraniennes sur l'île de Qeshm, trois semaines après le sabotage des réfrigérateurs de supermarchés. Le ministère des Armées dément.",
    "date": "2026-12-07T03:12:40Z",
-   "local": false
-  },
-  {
-   "id": "553223ed2916f339",
-   "source": "ZDNet",
-   "title": "Cette nouvelle fonctionnalité de l'application Photos de l'iPhone va résoudre votre plus gros problème avec les « Favoris »",
-   "link": "https://www.zdnet.fr/actualites/cette-nouvelle-fonctionnalite-de-lapplication-photos-de-liphone-va-resoudre-votre-plus-gros-probleme-avec-les-favoris-509398.htm#xtor=RSS-1",
-   "summary": "Vous cherchez un moyen plus efficace d'organiser vos milliers de photos et de vidéos ? Essayez cette nouvelle fonctionnalité d'iOS 27.",
-   "date": "2026-12-07T02:12:28Z",
    "local": false
   },
   {
@@ -242,15 +260,6 @@
    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
    "date": "2026-11-26T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "f8c1236b452bad3f",
-   "source": "CNIL",
-   "title": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-   "link": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-   "summary": "Dans le cadre de leurs activités, les professionnels de la livraison sont amenés à traiter des données personnelles. Dans la plupart des cas, la CNIL considère que le transporteur est responsable de traitement, mais ce n’est pas…",
-   "date": "2026-11-24T12:00:00Z",
    "local": false
   },
   {
