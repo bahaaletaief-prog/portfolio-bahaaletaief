@@ -1,6 +1,114 @@
 {
- "updatedAt": "2026-12-09T01:55:46Z",
+ "updatedAt": "2026-12-09T17:59:59Z",
  "articles": [
+  {
+   "id": "52e8131aec0e7ad9",
+   "source": "Le Monde Informatique",
+   "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
+   "summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives…",
+   "date": "2026-12-09T17:38:45Z",
+   "local": false
+  },
+  {
+   "id": "80ee4ea0a3a7691c",
+   "source": "IT-Connect",
+   "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
+   "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
+   "summary": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise…",
+   "date": "2026-12-09T16:00:00Z",
+   "local": false
+  },
+  {
+   "id": "368e80c2634f1e53",
+   "source": "Le Monde Informatique",
+   "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
+   "summary": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur…",
+   "date": "2026-12-09T14:33:38Z",
+   "local": false
+  },
+  {
+   "id": "33903d72056cff36",
+   "source": "ZDNet",
+   "title": "« 10% du budget informatique à la cyber » : cet objectif que les pouvoirs publics peinent à concrétiser",
+   "link": "https://www.zdnet.fr/actualites/10-du-budget-informatique-a-la-cyber-cet-objectif-que-les-pouvoirs-publics-peinent-a-concretiser-509531.htm#xtor=RSS-1",
+   "summary": "Après Sébastien Lecornu, qui en a fait un objectif budgétaire à atteindre, le forum Incyber et l’association Hexatrust poussent également à une hausse des budgets.",
+   "date": "2026-12-09T11:12:10Z",
+   "local": false
+  },
+  {
+   "id": "a7b5652707d49924",
+   "source": "ZDNet",
+   "title": "NextCloud fait une place pour Tchap et Visio",
+   "link": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1",
+   "summary": "NextCloud commence l'intégration des solutions Tchap et Visio au sein de son offre NextCloud Hub. Le support de ces solutions proposées par le gouvernement aux administrations vise à poursuivre les efforts de NextCloud pour s'imposer…",
+   "date": "2026-12-09T10:12:31Z",
+   "local": false
+  },
+  {
+   "id": "743e286dec6a293e",
+   "source": "ZDNet",
+   "title": "L'IA et le Bitcoin : Anthropic interdit l'usage de Claude pour casser la cryptographie",
+   "link": "https://www.zdnet.fr/actualites/lia-et-le-bitcoin-anthropic-interdit-lusage-de-claude-pour-casser-la-cryptographie-509545.htm#xtor=RSS-1",
+   "summary": "Après les craintes autour de l’IA et du chiffrement, qui ont pesé sur le bitcoin, Anthropic interdit d'utiliser ses modèles pour casser la cryptographie répandue, y compris aux chercheurs en sécurité vérifiés.",
+   "date": "2026-12-09T09:12:00Z",
+   "local": false
+  },
+  {
+   "id": "3752038eb4a20fcc",
+   "source": "IT-Connect",
+   "title": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
+   "link": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
+   "summary": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont…",
+   "date": "2026-12-09T08:07:35Z",
+   "local": false
+  },
+  {
+   "id": "1a2c99c082b2ee1a",
+   "source": "IT-Connect",
+   "title": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
+   "link": "https://www.it-connect.fr/bunkerweb-proteger-serveur-nextcloud-waf-open-source/",
+   "summary": "Protégez Nextcloud avec le WAF open source BunkerWeb : template dédié, mode detect, faux positifs, mode block et bannissement automatique des IP suspectes. Le post BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open…",
+   "date": "2026-12-09T08:00:00Z",
+   "local": false
+  },
+  {
+   "id": "97be1da1f0085179",
+   "source": "Le Monde Informatique",
+   "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+   "summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+   "date": "2026-12-09T07:44:36Z",
+   "local": false
+  },
+  {
+   "id": "8536de23783ed9fe",
+   "source": "IT-Connect",
+   "title": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
+   "link": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
+   "summary": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre…",
+   "date": "2026-12-09T06:13:08Z",
+   "local": false
+  },
+  {
+   "id": "25d0ee563339fe92",
+   "source": "ZDNet",
+   "title": "Contrebande de puces Nvidia vers la Chine : un intermédiaire de Megaspeed inculpé aux États-Unis",
+   "link": "https://www.zdnet.fr/actualites/contrebande-de-puces-nvidia-vers-la-chine-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-509731.htm#xtor=RSS-1",
+   "summary": "La justice américaine inculpe l'entrepreneur chinois Shuwei Shao pour avoir détourné des serveurs équipés de GPU Nvidia vers la Chine pour le compte de Megaspeed. Cette mise en accusation fragilise la ligne de défense de Jensen Huang.",
+   "date": "2026-12-09T03:12:14Z",
+   "local": false
+  },
+  {
+   "id": "a8ab9f69ff65937e",
+   "source": "ZDNet",
+   "title": "Microsoft corrige 1 329 failles de Windows, dont 2 font actuellement l'objet d'attaques",
+   "link": "https://www.zdnet.fr/actualites/microsoft-corrige-1-329-failles-de-windows-dont-2-font-actuellement-lobjet-dattaques-509595.htm#xtor=RSS-1",
+   "summary": "Le « Patch Tuesday » de décembre de Microsoft apporte plusieurs nouvelles fonctionnalités pour Windows 11, telles qu'une fonction de recherche améliorée, ainsi que des correctifs de sécurité.",
+   "date": "2026-12-09T02:12:47Z",
+   "local": false
+  },
   {
    "id": "bf4f8df9245bb4fb",
    "source": "IT-Connect",
@@ -24,16 +132,16 @@
    "source": "LeMagIT",
    "title": "IA et sécurité : des risques qui transcendent les frontières",
    "link": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
-   "summary": "L'Inesia structure l'analyse des risques de l'IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
+   "summary": "L’Inesia structure l’analyse des risques de l’IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
    "date": "2026-12-08T13:46:00Z",
    "local": false
   },
   {
    "id": "1356152ef74180b6",
    "source": "LeMagIT",
-   "title": "Cyberattaques : comment l'agentique affecte la réponse à incident",
+   "title": "Cyberattaques : comment l’agentique affecte la réponse à incident",
    "link": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
-   "summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n'est pas épargnée.",
+   "summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n’est pas épargnée.",
    "date": "2026-12-08T13:13:00Z",
    "local": false
   },
@@ -83,87 +191,6 @@
    "local": false
   },
   {
-   "id": "a3dc18f73dd0813e",
-   "source": "IT-Connect",
-   "title": "G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware",
-   "link": "https://www.it-connect.fr/gskill-site-pirate-trident-z-lighting-control-porte-derobee/",
-   "summary": "Le site officiel de G.SKILL a distribué une version piégée de Trident Z Lighting Control, avec une porte dérobée pour Windows. Voici ce qu'il faut savoir. Le post G.SKILL piraté : le logiciel RGB de ses barrettes de RAM cachait un malware…",
-   "date": "2026-12-08T08:58:00Z",
-   "local": false
-  },
-  {
-   "id": "9e41c74a1caf0f2b",
-   "source": "IT-Connect",
-   "title": "Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette faille",
-   "link": "https://www.it-connect.fr/telegram-faille-rce-message-vocal-ffmpeg/",
-   "summary": "Écouter un message vocal Telegram piégé suffisait pour exécuter du code sur votre appareil. Pavel Durov évoque une faille déjà patchée dans FFmpeg. Le post Telegram : un simple message vocal pouvait pirater votre appareil à cause de cette…",
-   "date": "2026-12-08T05:20:00Z",
-   "local": false
-  },
-  {
-   "id": "33035ede9becaefa",
-   "source": "IT-Connect",
-   "title": "Exchange Server : cette faille zero-day dans Outlook Web Access permet de lire vos e-mails",
-   "link": "https://www.it-connect.fr/cve-2026-145693-exchange-zero-day-owa/",
-   "summary": "La faille CVE-2026-145693 dans OWA d'Exchange Server SE est déjà exploitée et toujours sans correctif. Voici comment activer la mesure d'atténuation officielle. Le post Exchange Server : cette faille zero-day dans Outlook Web Access…",
-   "date": "2026-12-07T20:45:00Z",
-   "local": false
-  },
-  {
-   "id": "c814c4c9e3c1d26e",
-   "source": "IT-Connect",
-   "title": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
-   "link": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
-   "summary": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le post Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à…",
-   "date": "2026-12-07T17:00:00Z",
-   "local": false
-  },
-  {
-   "id": "fb6894c29aa39b46",
-   "source": "Le Monde Informatique",
-   "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
-   "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten…",
-   "date": "2026-12-07T13:18:58Z",
-   "local": false
-  },
-  {
-   "id": "b234866ad17379e4",
-   "source": "Le Monde Informatique",
-   "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
-   "summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant…",
-   "date": "2026-12-07T09:12:29Z",
-   "local": false
-  },
-  {
-   "id": "4a2a9a66590b206e",
-   "source": "Le Monde Informatique",
-   "title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
-   "summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant…",
-   "date": "2026-12-07T08:15:00Z",
-   "local": false
-  },
-  {
-   "id": "8af45e8d7a454277",
-   "source": "ZDNet",
-   "title": "Modèle en diamant, fin du « tout junior » et compagnonnage : comment l'IA redéfinit le modèle des ESN",
-   "link": "https://www.zdnet.fr/actualites/modele-en-diamant-fin-du-tout-junior-et-compagnonnage-comment-lia-redefinit-le-modele-des-esn-509434.htm#xtor=RSS-1",
-   "summary": "Longtemps bâti sur la facturation au temps passé et le recrutement massif de jeunes diplômés, le modèle économique des entreprises de services du numérique vacille sous l'effet de l'IA générative. Stanislas de Bentzmann, de Devoteam,…",
-   "date": "2026-12-07T07:12:06Z",
-   "local": false
-  },
-  {
-   "id": "f1cd8e9104beed8c",
-   "source": "ZDNet",
-   "title": "Chris Bonavita, GTT Communications : A l’ère de l’IA, le temps de décision est le nouveau goulot d’étranglement en matière de sécurité",
-   "link": "https://www.zdnet.fr/tribune/chris-bonavita-gtt-communications-a-lere-de-lia-le-temps-de-decision-est-le-nouveau-goulot-detranglement-en-matiere-de-securite-509041.htm#xtor=RSS-1",
-   "summary": "L'IA accélère la détection des menaces à la vitesse des machines, mais la décision reste humaine, et c'est là que tout se joue. Chris Bonavita, Vice President of Strategy & Technology chez GTT Communications, explique pourquoi rapprocher…",
-   "date": "2026-12-07T05:12:03Z",
-   "local": false
-  },
-  {
    "id": "ba78e88cb9beb3f0",
    "source": "LeMagIT",
    "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
@@ -171,33 +198,6 @@
    "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
    "date": "2026-12-07T04:21:00Z",
    "local": true
-  },
-  {
-   "id": "8b63075fb4318508",
-   "source": "ZDNet",
-   "title": "Le bug permettant d'obtenir de l'argent à l'infini dans GTA VI existe bel et bien, mais probablement plus pour longtemps",
-   "link": "https://www.zdnet.fr/actualites/le-bug-permettant-dobtenir-de-largent-a-linfini-dans-gta-vi-existe-bel-et-bien-mais-probablement-plus-pour-longtemps-509422.htm#xtor=RSS-1",
-   "summary": "Les joueurs ont déjà découvert plusieurs failles et bugs depuis le lancement, mais celle-ci est la plus lucrative. Voici comment ça marche.",
-   "date": "2026-12-07T04:12:56Z",
-   "local": false
-  },
-  {
-   "id": "2932e8781b882bd2",
-   "source": "ZDNet",
-   "title": "6 paramètres de sécurité de l'iPhone à activer dès que possible sous iOS 27, surtout si vous partez en voyage",
-   "link": "https://www.zdnet.fr/actualites/6-parametres-de-securite-de-liphone-a-activer-des-que-possible-sous-ios-27-surtout-si-vous-partez-en-voyage-509416.htm#xtor=RSS-1",
-   "summary": "La mise à jour iOS 27 d'Apple propose de nouvelles fonctionnalités pour protéger vos données personnelles, éviter les arnaques et vous prémunir contre le vol de votre appareil. Voici comment j'en tire le meilleur parti.",
-   "date": "2026-12-07T04:12:51Z",
-   "local": false
-  },
-  {
-   "id": "be76ac0343f8c45f",
-   "source": "ZDNet",
-   "title": "Cyberattaque des frigos : la France aurait riposté contre l'Iran, Paris dément",
-   "link": "https://www.zdnet.fr/actualites/cyberattaque-des-frigos-la-france-aurait-riposte-contre-liran-paris-dement-509409.htm#xtor=RSS-1",
-   "summary": "La France aurait mené une opération cyber secrète contre des infrastructures télécoms et énergétiques iraniennes sur l'île de Qeshm, trois semaines après le sabotage des réfrigérateurs de supermarchés. Le ministère des Armées dément.",
-   "date": "2026-12-07T03:12:40Z",
-   "local": false
   },
   {
    "id": "0ca4eff3f62cfcc6",
@@ -224,15 +224,6 @@
    "link": "https://www.lemagit.fr/actualites/366655735/Cyberhebdo-du-4-decembre-2026-de-mal-en-pis",
    "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
    "date": "2026-12-04T11:16:00Z",
-   "local": false
-  },
-  {
-   "id": "67a9934cc5364360",
-   "source": "LeMagIT",
-   "title": "Le stockage objet évolue au service de l’IA",
-   "link": "https://www.lemagit.fr/tribune/Le-stockage-objet-evolue-au-service-de-lIA",
-   "summary": "Dans cet article, l’analyste Scott Sinclair du cabinet Omdia constate un besoin généralisé dans le secteur de moderniser le stockage des données face à la demande croissante en matière d’IA, comme le prouvent les récentes améliorations…",
-   "date": "2026-12-04T05:30:00Z",
    "local": false
   },
   {
@@ -308,6 +299,15 @@
    "local": false
   },
   {
+   "id": "25f94660374dff7d",
+   "source": "CERT-FR · alertes",
+   "title": "[MàJ] Multiples vulnérabilités sur l'interface d'administration des équipements Palo Alto Networks (15 novembre 2024)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-015/",
+   "summary": "Le 8 novembre 2024, Palo Alto Networks a publié un avis de sécurité relatif à une vulnérabilité critique dans certains pare-feux Palo Alto Networks. Elle permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur…",
+   "date": "2024-11-15T00:00:00Z",
+   "local": false
+  },
+  {
    "id": "8a246c1cd636238f",
    "source": "CERT-FR · alertes",
    "title": "[MàJ] Multiples vulnérabilités dans Fortinet FortiManager (23 octobre 2024)",
@@ -341,15 +341,6 @@
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/",
    "summary": "Le 22 août 2024, Sonicwall a publié un correctif concernant la vulnérabilité critique CVE-2024-40766 affectant les pare-feux Sonicwall génération 5, 6 et 7. Cette vulnérabilité, de type contrôle d'accès défaillant, permet à un attaquant…",
    "date": "2024-09-10T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "467b24ba11015920",
-   "source": "CERT-FR · alertes",
-   "title": "Multiples vulnérabilités dans Roundcube (09 août 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-010/",
-   "summary": "Le 4 août 2024, Roundcube a publié des correctifs concernant les vulnérabilités critiques CVE-2024-42008 et CVE-2024-42009 affectant son serveur de courriel. Ces vulnérabilités permettent des injections de code indirectes à distance (XSS)…",
-   "date": "2024-08-09T00:00:00Z",
    "local": false
   },
   {
