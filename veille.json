@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-08T15:39:44Z",
+ "updatedAt": "2026-12-09T01:55:46Z",
  "articles": [
+  {
+   "id": "bf4f8df9245bb4fb",
+   "source": "IT-Connect",
+   "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
+   "link": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
+   "summary": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la…",
+   "date": "2026-12-08T21:23:11Z",
+   "local": false
+  },
   {
    "id": "d25ccefec1797ea6",
    "source": "Le Monde Informatique",
@@ -8,6 +17,24 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
    "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait…",
    "date": "2026-12-08T14:47:50Z",
+   "local": false
+  },
+  {
+   "id": "52ab667dbd22717d",
+   "source": "LeMagIT",
+   "title": "IA et sécurité : des risques qui transcendent les frontières",
+   "link": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
+   "summary": "L'Inesia structure l'analyse des risques de l'IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
+   "date": "2026-12-08T13:46:00Z",
+   "local": false
+  },
+  {
+   "id": "1356152ef74180b6",
+   "source": "LeMagIT",
+   "title": "Cyberattaques : comment l'agentique affecte la réponse à incident",
+   "link": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
+   "summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n'est pas épargnée.",
+   "date": "2026-12-08T13:13:00Z",
    "local": false
   },
   {
@@ -89,15 +116,6 @@
    "link": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
    "summary": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le post Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à…",
    "date": "2026-12-07T17:00:00Z",
-   "local": false
-  },
-  {
-   "id": "9554d05877776017",
-   "source": "IT-Connect",
-   "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
-   "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
-   "summary": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution. Le post TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille…",
-   "date": "2026-12-07T15:49:26Z",
    "local": false
   },
   {
@@ -234,15 +252,6 @@
    "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
    "date": "2026-12-03T12:00:00Z",
    "local": false
-  },
-  {
-   "id": "c272feeffa908e68",
-   "source": "LeMagIT",
-   "title": "Ransomware : n0n, cette nouvelle enseigne prolifique à qui très peu disent oui",
-   "link": "https://www.lemagit.fr/actualites/366655639/Ransomware-n0n-cette-nouvelle-enseigne-prolifique-a-tres-peu-disent-oui",
-   "summary": "L’enseigne de rançongiciel « n0n » est suivie depuis le mois de septembre. Depuis son apparition, elle a déjà revendiqué quelque 340 victimes, avec une pointe à rien de moins que 180 en novembre.",
-   "date": "2026-12-02T12:58:00Z",
-   "local": true
   },
   {
    "id": "9fe23cca0fddef4a",
