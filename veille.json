@@ -1,6 +1,60 @@
 {
- "updatedAt": "2026-12-09T17:59:59Z",
+ "updatedAt": "2026-12-10T08:53:35Z",
  "articles": [
+  {
+   "id": "fc897af6d3281ea3",
+   "source": "CNIL",
+   "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+   "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+   "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+   "date": "2026-12-10T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "2f2856dbca57f82a",
+   "source": "ZDNet",
+   "title": "ZDNET Morning 10/12/2026 : Secteur public : 10 % des dépenses IT dans la cyber ? Jensen Huang payé 1$, Les jeunes se tournent vers l'IA pour investir,...",
+   "link": "https://www.zdnet.fr/actualites/zdnet-morning-10-12-2026-secteur-public-10-des-depenses-it-dans-la-cyber-jensen-huang-paye-1-les-jeunes-se-tournent-vers-lia-pour-investir-509798.htm#xtor=RSS-1",
+   "summary": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
+   "date": "2026-12-10T10:12:19Z",
+   "local": true
+  },
+  {
+   "id": "0eef9accc7003a9e",
+   "source": "ZDNet",
+   "title": "Nvidia : Jensen Huang réduit sa rémunération à un dollar alors que les enquêtes s'étendent",
+   "link": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1",
+   "summary": "Dans ses comptes déposés in extremis, Nvidia détaille les enquêtes visant son patron et ses clients, et reconnaît des failles dans ses contrôles internes. Jensen Huang, revenu à la tête du groupe, n'y est plus payé qu'un dollar par an et…",
+   "date": "2026-12-10T09:12:50Z",
+   "local": false
+  },
+  {
+   "id": "21e99e78428c5f9d",
+   "source": "IT-Connect",
+   "title": "Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire Entra ID",
+   "link": "https://www.it-connect.fr/nestle-cyberattaque-emperador-the-cabal/",
+   "summary": "Nestlé enquête sur une possible cyberattaque revendiquée par Emperador et The CABAL, qui affirment détenir près d'un million de comptes Entra ID. Le post Cyberattaque Nestlé : deux groupes de pirates revendiquent le vol de son annuaire…",
+   "date": "2026-12-10T07:58:00Z",
+   "local": false
+  },
+  {
+   "id": "65655ac55d0736b8",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+   "summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI…",
+   "date": "2026-12-10T06:42:44Z",
+   "local": false
+  },
+  {
+   "id": "06c25e1125b78c7c",
+   "source": "IT-Connect",
+   "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+   "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
+   "summary": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre…",
+   "date": "2026-12-10T06:00:37Z",
+   "local": false
+  },
   {
    "id": "52e8131aec0e7ad9",
    "source": "Le Monde Informatique",
@@ -29,6 +83,24 @@
    "local": false
   },
   {
+   "id": "376f56b826f79224",
+   "source": "LeMagIT",
+   "title": "NemesIIS : la faille pré-authentification d'IIS et ASP.NET déjà exploitée en masse",
+   "link": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse",
+   "summary": "Cette vulnérabilité critique affecte IIS et ASP.NET. Présente dans la configuration par défaut, exploitable via une seule requête HTTP non authentifiée, elle permet l'exécution de code à distance.",
+   "date": "2026-12-09T13:39:00Z",
+   "local": false
+  },
+  {
+   "id": "4914ad905c884afd",
+   "source": "LeMagIT",
+   "title": "Microsoft : un patch tuesday de décembre colossal",
+   "link": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
+   "summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1 329 vulnérabilités ont été corrigées ce mois-ci.",
+   "date": "2026-12-09T13:35:00Z",
+   "local": false
+  },
+  {
    "id": "33903d72056cff36",
    "source": "ZDNet",
    "title": "« 10% du budget informatique à la cyber » : cet objectif que les pouvoirs publics peinent à concrétiser",
@@ -44,15 +116,6 @@
    "link": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1",
    "summary": "NextCloud commence l'intégration des solutions Tchap et Visio au sein de son offre NextCloud Hub. Le support de ces solutions proposées par le gouvernement aux administrations vise à poursuivre les efforts de NextCloud pour s'imposer…",
    "date": "2026-12-09T10:12:31Z",
-   "local": false
-  },
-  {
-   "id": "743e286dec6a293e",
-   "source": "ZDNet",
-   "title": "L'IA et le Bitcoin : Anthropic interdit l'usage de Claude pour casser la cryptographie",
-   "link": "https://www.zdnet.fr/actualites/lia-et-le-bitcoin-anthropic-interdit-lusage-de-claude-pour-casser-la-cryptographie-509545.htm#xtor=RSS-1",
-   "summary": "Après les craintes autour de l’IA et du chiffrement, qui ont pesé sur le bitcoin, Anthropic interdit d'utiliser ses modèles pour casser la cryptographie répandue, y compris aux chercheurs en sécurité vérifiés.",
-   "date": "2026-12-09T09:12:00Z",
    "local": false
   },
   {
@@ -110,15 +173,6 @@
    "local": false
   },
   {
-   "id": "bf4f8df9245bb4fb",
-   "source": "IT-Connect",
-   "title": "Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la zero-day d’Exchange",
-   "link": "https://www.it-connect.fr/patch-tuesday-decembre-2026-recapitulatif/",
-   "summary": "Microsoft a corrigé 1 327 failles avec le Patch Tuesday de décembre 2026, dont 105 critiques. La zero-day d'Exchange reste sans correctif : voici le récap. Le post Patch Tuesday – Décembre 2026 : 1 327 failles corrigées, mais pas la…",
-   "date": "2026-12-08T21:23:11Z",
-   "local": false
-  },
-  {
    "id": "d25ccefec1797ea6",
    "source": "Le Monde Informatique",
    "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
@@ -146,15 +200,6 @@
    "local": false
   },
   {
-   "id": "4f3d19dfb1e2181e",
-   "source": "IT-Connect",
-   "title": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
-   "link": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
-   "summary": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs a…",
-   "date": "2026-12-08T12:26:00Z",
-   "local": false
-  },
-  {
    "id": "18f6393a6102b781",
    "source": "CNIL",
    "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
@@ -173,24 +218,6 @@
    "local": false
   },
   {
-   "id": "7654e536fa5abf5e",
-   "source": "Le Monde Informatique",
-   "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
-   "summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le…",
-   "date": "2026-12-08T09:43:14Z",
-   "local": false
-  },
-  {
-   "id": "a35b03a892082f56",
-   "source": "ZDNet",
-   "title": "Meta étend Muse à l'UE, avec des lunettes IA prévues dans les prochains mois",
-   "link": "https://www.zdnet.fr/actualites/meta-etend-muse-a-lue-avec-des-lunettes-ia-prevues-dans-les-prochains-mois-509465.htm#xtor=RSS-1",
-   "summary": "Après les États-Unis et le Royaume-Uni, l'agent personnel de Meta, capable d'agir en ligne à la place de son utilisateur, s'ouvre aux adultes de l'Union européenne.",
-   "date": "2026-12-08T09:12:50Z",
-   "local": false
-  },
-  {
    "id": "ba78e88cb9beb3f0",
    "source": "LeMagIT",
    "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
@@ -200,30 +227,12 @@
    "local": true
   },
   {
-   "id": "0ca4eff3f62cfcc6",
-   "source": "LeMagIT",
-   "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
-   "link": "https://www.lemagit.fr/actualites/366655716/Au-Royaume-Uni-certaines-organisations-nauront-plus-de-droit-de-ceder-aux-rancongiciels",
-   "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
-   "date": "2026-12-04T12:08:00Z",
-   "local": true
-  },
-  {
    "id": "1cec3f2244a40610",
    "source": "CNIL",
    "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
    "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
    "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à…",
    "date": "2026-12-04T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "7852a0f9fc89f006",
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 4 décembre 2026 : de mal en pis",
-   "link": "https://www.lemagit.fr/actualites/366655735/Cyberhebdo-du-4-decembre-2026-de-mal-en-pis",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "date": "2026-12-04T11:16:00Z",
    "local": false
   },
   {
@@ -251,15 +260,6 @@
    "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
    "summary": "Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les…",
    "date": "2026-11-27T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "6af9cdef6caeffb7",
-   "source": "CNIL",
-   "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
-   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-   "date": "2026-11-26T12:00:00Z",
    "local": false
   },
   {
