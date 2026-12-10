@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T08:53:35Z",
+ "updatedAt": "2026-12-10T14:12:20Z",
  "articles": [
   {
    "id": "fc897af6d3281ea3",
@@ -8,24 +8,24 @@
    "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
    "date": "2026-12-10T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "2f2856dbca57f82a",
-   "source": "ZDNet",
-   "title": "ZDNET Morning 10/12/2026 : Secteur public : 10 % des dépenses IT dans la cyber ? Jensen Huang payé 1$, Les jeunes se tournent vers l'IA pour investir,...",
-   "link": "https://www.zdnet.fr/actualites/zdnet-morning-10-12-2026-secteur-public-10-des-depenses-it-dans-la-cyber-jensen-huang-paye-1-les-jeunes-se-tournent-vers-lia-pour-investir-509798.htm#xtor=RSS-1",
-   "summary": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-   "date": "2026-12-10T10:12:19Z",
    "local": true
   },
   {
-   "id": "0eef9accc7003a9e",
+   "id": "d661ba84e8d4ab48",
    "source": "ZDNet",
-   "title": "Nvidia : Jensen Huang réduit sa rémunération à un dollar alors que les enquêtes s'étendent",
-   "link": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1",
-   "summary": "Dans ses comptes déposés in extremis, Nvidia détaille les enquêtes visant son patron et ses clients, et reconnaît des failles dans ses contrôles internes. Jensen Huang, revenu à la tête du groupe, n'y est plus payé qu'un dollar par an et…",
-   "date": "2026-12-10T09:12:50Z",
+   "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
+   "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
+   "summary": "Face aux dérives des agents autonomes en 2026, Microsoft juge l’autorégulation caduque. L’éditeur appelle a un cadre légal, s’inspirant de l’aviation civile, du secteur nucléaire et des contrôles bancaires anti-blanchiment pour encadrer…",
+   "date": "2026-12-10T11:12:13Z",
+   "local": false
+  },
+  {
+   "id": "59f9789f8d0fddc1",
+   "source": "IT-Connect",
+   "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
+   "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
+   "summary": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après…",
+   "date": "2026-12-10T08:54:00Z",
    "local": false
   },
   {
@@ -56,6 +56,15 @@
    "local": false
   },
   {
+   "id": "49f78ba78d19ebb3",
+   "source": "ZDNet",
+   "title": "Piratage de la DGFiP : ce que la Cnil reproche au fisc",
+   "link": "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm#xtor=RSS-1",
+   "summary": "Le gardien français des données personnelles vient de mettre en demeure le ministère de l’action et de comptes publics après les deux piratages retentissants de cet été.",
+   "date": "2026-12-10T02:12:16Z",
+   "local": true
+  },
+  {
    "id": "52e8131aec0e7ad9",
    "source": "Le Monde Informatique",
    "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
@@ -74,20 +83,11 @@
    "local": false
   },
   {
-   "id": "368e80c2634f1e53",
-   "source": "Le Monde Informatique",
-   "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
-   "summary": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur…",
-   "date": "2026-12-09T14:33:38Z",
-   "local": false
-  },
-  {
    "id": "376f56b826f79224",
    "source": "LeMagIT",
-   "title": "NemesIIS : la faille pré-authentification d'IIS et ASP.NET déjà exploitée en masse",
+   "title": "NemesIIS : la faille de pré-authentification d’IIS et ASP.NET déjà exploitée en masse",
    "link": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse",
-   "summary": "Cette vulnérabilité critique affecte IIS et ASP.NET. Présente dans la configuration par défaut, exploitable via une seule requête HTTP non authentifiée, elle permet l'exécution de code à distance.",
+   "summary": "Cette vulnérabilité critique affecte IIS et ASP.NET. Présente dans la configuration par défaut, exploitable via une seule requête HTTP non authentifiée, elle permet l’exécution de code à distance.",
    "date": "2026-12-09T13:39:00Z",
    "local": false
   },
@@ -96,7 +96,7 @@
    "source": "LeMagIT",
    "title": "Microsoft : un patch tuesday de décembre colossal",
    "link": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
-   "summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1 329 vulnérabilités ont été corrigées ce mois-ci.",
+   "summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1329 vulnérabilités ont été corrigées ce mois-ci.",
    "date": "2026-12-09T13:35:00Z",
    "local": false
   },
@@ -107,43 +107,7 @@
    "link": "https://www.zdnet.fr/actualites/10-du-budget-informatique-a-la-cyber-cet-objectif-que-les-pouvoirs-publics-peinent-a-concretiser-509531.htm#xtor=RSS-1",
    "summary": "Après Sébastien Lecornu, qui en a fait un objectif budgétaire à atteindre, le forum Incyber et l’association Hexatrust poussent également à une hausse des budgets.",
    "date": "2026-12-09T11:12:10Z",
-   "local": false
-  },
-  {
-   "id": "a7b5652707d49924",
-   "source": "ZDNet",
-   "title": "NextCloud fait une place pour Tchap et Visio",
-   "link": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1",
-   "summary": "NextCloud commence l'intégration des solutions Tchap et Visio au sein de son offre NextCloud Hub. Le support de ces solutions proposées par le gouvernement aux administrations vise à poursuivre les efforts de NextCloud pour s'imposer…",
-   "date": "2026-12-09T10:12:31Z",
-   "local": false
-  },
-  {
-   "id": "3752038eb4a20fcc",
-   "source": "IT-Connect",
-   "title": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
-   "link": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
-   "summary": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont…",
-   "date": "2026-12-09T08:07:35Z",
-   "local": false
-  },
-  {
-   "id": "1a2c99c082b2ee1a",
-   "source": "IT-Connect",
-   "title": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
-   "link": "https://www.it-connect.fr/bunkerweb-proteger-serveur-nextcloud-waf-open-source/",
-   "summary": "Protégez Nextcloud avec le WAF open source BunkerWeb : template dédié, mode detect, faux positifs, mode block et bannissement automatique des IP suspectes. Le post BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open…",
-   "date": "2026-12-09T08:00:00Z",
-   "local": false
-  },
-  {
-   "id": "97be1da1f0085179",
-   "source": "Le Monde Informatique",
-   "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
-   "summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
-   "date": "2026-12-09T07:44:36Z",
-   "local": false
+   "local": true
   },
   {
    "id": "8536de23783ed9fe",
@@ -152,15 +116,6 @@
    "link": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
    "summary": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre…",
    "date": "2026-12-09T06:13:08Z",
-   "local": false
-  },
-  {
-   "id": "25d0ee563339fe92",
-   "source": "ZDNet",
-   "title": "Contrebande de puces Nvidia vers la Chine : un intermédiaire de Megaspeed inculpé aux États-Unis",
-   "link": "https://www.zdnet.fr/actualites/contrebande-de-puces-nvidia-vers-la-chine-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-509731.htm#xtor=RSS-1",
-   "summary": "La justice américaine inculpe l'entrepreneur chinois Shuwei Shao pour avoir détourné des serveurs équipés de GPU Nvidia vers la Chine pour le compte de Megaspeed. Cette mise en accusation fragilise la ligne de défense de Jensen Huang.",
-   "date": "2026-12-09T03:12:14Z",
    "local": false
   },
   {
@@ -173,12 +128,12 @@
    "local": false
   },
   {
-   "id": "d25ccefec1797ea6",
-   "source": "Le Monde Informatique",
-   "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
-   "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait…",
-   "date": "2026-12-08T14:47:50Z",
+   "id": "760864be3d5bf865",
+   "source": "CERT-FR · alertes",
+   "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+   "summary": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur un serveur Windows…",
+   "date": "2026-12-09T00:00:00Z",
    "local": false
   },
   {
@@ -218,6 +173,33 @@
    "local": false
   },
   {
+   "id": "7654e536fa5abf5e",
+   "source": "Le Monde Informatique",
+   "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+   "summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le…",
+   "date": "2026-12-08T09:43:14Z",
+   "local": false
+  },
+  {
+   "id": "fb6894c29aa39b46",
+   "source": "Le Monde Informatique",
+   "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+   "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten…",
+   "date": "2026-12-07T13:18:58Z",
+   "local": false
+  },
+  {
+   "id": "b234866ad17379e4",
+   "source": "Le Monde Informatique",
+   "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+   "summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant…",
+   "date": "2026-12-07T09:12:29Z",
+   "local": false
+  },
+  {
    "id": "ba78e88cb9beb3f0",
    "source": "LeMagIT",
    "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
@@ -225,6 +207,24 @@
    "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
    "date": "2026-12-07T04:21:00Z",
    "local": true
+  },
+  {
+   "id": "47a640ae6b8ddb7c",
+   "source": "CERT-FR · alertes",
+   "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+   "summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code…",
+   "date": "2026-12-07T00:00:00Z",
+   "local": false
+  },
+  {
+   "id": "fac54ced4ba75faa",
+   "source": "CERT-FR · actualités",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
+   "date": "2026-12-07T00:00:00Z",
+   "local": false
   },
   {
    "id": "1cec3f2244a40610",
@@ -254,6 +254,24 @@
    "local": false
   },
   {
+   "id": "bfd50a168a4031ed",
+   "source": "CERT-FR · alertes",
+   "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+   "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business…",
+   "date": "2026-12-02T00:00:00Z",
+   "local": false
+  },
+  {
+   "id": "e12a9abea7bde5cb",
+   "source": "CERT-FR · actualités",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
+   "date": "2026-11-30T00:00:00Z",
+   "local": false
+  },
+  {
    "id": "9fe23cca0fddef4a",
    "source": "CNIL",
    "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
@@ -263,111 +281,66 @@
    "local": false
   },
   {
-   "id": "1700d681d34dc401",
+   "id": "ce79458098bca94c",
    "source": "CERT-FR · actualités",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-017 (13 avril 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-017/",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
-   "date": "2026-04-13T00:00:00Z",
+   "date": "2026-11-23T00:00:00Z",
    "local": false
   },
   {
-   "id": "5461b7aa16784947",
-   "source": "CERT-FR · actualités",
-   "title": "Vulnérabilités et risques des produits d’automatisation par IA agentique sur les postes de travail (13 avril 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-016/",
-   "summary": "Depuis le début d’année 2026, les assistants personnels autonomes de type OpenClaw, Claude Cowork et d’autres solutions en sources ouvertes connaissent une adoption particulièrement soutenue. Contrairement aux assistants conversationnels…",
-   "date": "2026-04-13T00:00:00Z",
+   "id": "1164ea4e3313fd62",
+   "source": "CERT-FR · alertes",
+   "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+   "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à…",
+   "date": "2026-11-18T00:00:00Z",
    "local": false
   },
   {
-   "id": "2f1590c92fc71b4b",
+   "id": "fc9998d403ed06f8",
+   "source": "CERT-FR · alertes",
+   "title": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
+   "summary": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source et NGINX Plus permettent à un attaquant non authentifié d'exécuter du code à…",
+   "date": "2026-11-18T00:00:00Z",
+   "local": false
+  },
+  {
+   "id": "7d8681a3bdbf7fde",
    "source": "CERT-FR · actualités",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-015 (07 avril 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-015/",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-048 (16 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-048/",
    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
-   "date": "2026-04-07T00:00:00Z",
+   "date": "2026-11-16T00:00:00Z",
    "local": false
   },
   {
-   "id": "af04d271d2bf5a99",
+   "id": "7e90778697767cdf",
    "source": "CERT-FR · actualités",
-   "title": "Vulnérabilité dans telnetd (21 janvier 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
-   "summary": "Le 20 janvier 2026, les détails de la vulnérabilité CVE-2026-24061, affectant *telnetd*, ont été publiés. Cette vulnérabilité permet à un attaquant de contourner l'authentification et de se connecter à une machine vulnérable en tant que…",
-   "date": "2026-01-21T00:00:00Z",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-047 (09 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-047/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
+   "date": "2026-11-09T00:00:00Z",
    "local": false
   },
   {
-   "id": "25f94660374dff7d",
+   "id": "790327c5c921d7b0",
    "source": "CERT-FR · alertes",
-   "title": "[MàJ] Multiples vulnérabilités sur l'interface d'administration des équipements Palo Alto Networks (15 novembre 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-015/",
-   "summary": "Le 8 novembre 2024, Palo Alto Networks a publié un avis de sécurité relatif à une vulnérabilité critique dans certains pare-feux Palo Alto Networks. Elle permet à un attaquant non authentifié d'exécuter du code arbitraire à distance sur…",
-   "date": "2024-11-15T00:00:00Z",
+   "title": "[MàJ] Vulnérabilité dans OpenSSH (05 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-015/",
+   "summary": "[Mise à jour du 6 novembre 2026] Cette vulnérabilité porte l'identifiant CVE-2026-123158. Alpine a publié un bulletin de sécurité (cf. section Documentation) concernant cette vulnérabilité. Le CERT-FR précise que toute installation de…",
+   "date": "2026-11-05T00:00:00Z",
    "local": false
   },
   {
-   "id": "8a246c1cd636238f",
-   "source": "CERT-FR · alertes",
-   "title": "[MàJ] Multiples vulnérabilités dans Fortinet FortiManager (23 octobre 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-014/",
-   "summary": "**[Mise à jour du 14 janvier 2025]** **Publication des correctifs** Le 14 janvier 2025, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2024-50566 qui correspond à la vulnérabilité de type jour-zéro pour laquelle une…",
-   "date": "2024-10-23T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "94bc0f8b2ba18e2f",
-   "source": "CERT-FR · alertes",
-   "title": "Exploitations de vulnérabilités dans Ivanti Cloud Services Appliance (CSA) (22 octobre 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-013/",
-   "summary": "Ivanti a publié plusieurs avis de sécurité sur des vulnérabilités affectant CSA qui sont activement exploitées : * le 10 septembre 2024, Ivanti a publié un avis de sécurité concernant la vulnérabilité CVE-2024-8190 qui permet à un…",
-   "date": "2024-10-22T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "0e0adda75a11b84a",
-   "source": "CERT-FR · alertes",
-   "title": "[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-012/",
-   "summary": "**[Mise à jour du 10 octobre 2024]** Le 28 septembre 2024, Elastic Security Labs a publié des règles de détection au format propriétaire de l'éditeur (cf. section Documentation), qui sont confirmées par les analyses du CERT-FR pour la…",
-   "date": "2024-09-27T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "00ab4fd83498bf66",
-   "source": "CERT-FR · alertes",
-   "title": "Vulnérabilité dans SonicWall (10 septembre 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/",
-   "summary": "Le 22 août 2024, Sonicwall a publié un correctif concernant la vulnérabilité critique CVE-2024-40766 affectant les pare-feux Sonicwall génération 5, 6 et 7. Cette vulnérabilité, de type contrôle d'accès défaillant, permet à un attaquant…",
-   "date": "2024-09-10T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "97a33e5440915151",
-   "source": "CERT-FR · alertes",
-   "title": "Vulnérabilité dans Apple Mac OS X (24 juillet 2015)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/",
-   "summary": "Une vulnérabilité a été découverte dans Apple Mac OS X. Elle permet à un attaquant de provoquer une élévation de privilèges.",
-   "date": "2015-07-24T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "59dda7bbb2f00f9f",
+   "id": "258b15ab8eb17dfb",
    "source": "CERT-FR · actualités",
-   "title": "Bulletin d'actualité CERTFR-2015-ACT-006 (09 février 2015)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2015-ACT-006/",
-   "summary": "1 - Rappel des vulnérabilités récentes dans Adobe Flash Player Adobe Flash Player est utilisé principalement par les navigateurs Internet pour afficher du contenu dynamique sur des pages web. Depuis le début de l'année, plusieurs…",
-   "date": "2015-02-09T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "031ac04586d3b6ed",
-   "source": "CERT-FR · actualités",
-   "title": "Bulletin d'actualité CERTFR-2014-ACT-004 (24 janvier 2014)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2014-ACT-004/",
-   "summary": "1 - Création du CERT-FR Le 21 janvier 2014, le CERTA a changé de nom pour devenir le CERT-FR (Computer Emergency Response Team - France). Le CERT-FR est le CERT gouvernemental français. Il apporte son soutien en matière de gestion…",
-   "date": "2014-01-24T00:00:00Z",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-046 (02 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-046/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
+   "date": "2026-11-02T00:00:00Z",
    "local": false
   }
  ],
