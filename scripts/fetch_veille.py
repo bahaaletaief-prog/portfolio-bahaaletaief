@@ -2,7 +2,7 @@
 """Lit les flux RSS de veille et écrit veille.json (liste d'articles triés du plus récent au plus ancien)."""
 import json, re, sys, hashlib, html, urllib.request
 from email.utils import parsedate_to_datetime
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import xml.etree.ElementTree as ET
 
 FEEDS = [
@@ -16,9 +16,13 @@ FEEDS = [
 ]
 PER_FEED = 6
 KEEP = 50
-# mots qui rattachent un article au sujet de veille (collectivités)
-LOCAL = re.compile(r"collectivit|mairie|commune|territori|h[oô]pital|service public|secteur public|ran[çc]ongiciel|ransomware|NIS ?2", re.I)
-CYBER = re.compile(r"s[ée]curit|cyber|vuln|faille|attaque|ran[çc]ongiciel|ransomware|phishing|hame[çc]onnage|piratage|fuite|CVE|malware|RGPD|NIS", re.I)
+MAX_AGE = timedelta(days=120)   # on ignore les articles plus anciens
+# sources généralistes : on ne garde que les articles dont le titre parle de sécurité
+GENERAL = ("ZDNet", "IT-Connect", "LeMagIT", "Le Monde Informatique")
+# mots entiers (\b) pour éviter les faux positifs, par exemple « nis » au milieu d'un mot
+LOCAL = re.compile(r"\b(collectivit|mairie|communes?\b|territori|h[oô]pita|services? publics?|secteur public|administrations? publiques?|pouvoirs publics|minist[eè]re|DGFi?P|ran[çc]ongiciel|ransomware|NIS ?2\b)", re.I)
+CYBER = re.compile(r"\b(s[ée]curit|cyber|vuln[ée]rab|failles?\b|attaques?\b|ran[çc]ongiciel|ransomware|phishing|hame[çc]onnage|pirat|fuites? de donn|CVE-|malware|logiciel malveillant|RGPD|NIS ?2\b|ANSSI|CERT-FR|patch tuesday|mises? à jour de sécurité)", re.I)
+SKIP = re.compile(r"^ZDNET Morning", re.I)   # revues de presse quotidiennes, hors sujet
 
 def text(s, n):
     s = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).replace("\xa0", " ")
@@ -56,28 +60,27 @@ def items_of(raw):
         out.append((it.findtext("a:title", namespaces=ns), link.get("href") if link is not None else None, it.findtext("a:updated", namespaces=ns) or it.findtext("a:published", namespaces=ns), it.findtext("a:summary", namespaces=ns)))
     return out
 
+now = datetime.now(timezone.utc)
 articles, failed = [], []
 for source, url in FEEDS:
     try:
-        n = 0
+        found = []
         for title, link, date, desc in items_of(fetch(url)):
             link = (link or "").strip()
-            if not title or not link.startswith("https://"):
-                continue
             d = parse_date(date)
-            t, s = text(title, 180), text(desc, 240)
-            # sources généralistes : ne garder que la sécurité
-            if source in ("ZDNet", "IT-Connect", "LeMagIT") and not CYBER.search(t + " " + s):
+            if not title or not link.startswith("https://") or d is None or now - d > MAX_AGE:
                 continue
-            articles.append({
+            t, s = text(title, 180), text(desc, 240)
+            if SKIP.search(t) or (source in GENERAL and not CYBER.search(t)):
+                continue
+            found.append({
                 "id": hashlib.sha1(link.encode()).hexdigest()[:16],
                 "source": source, "title": t, "link": link, "summary": s,
-                "date": d.strftime("%Y-%m-%dT%H:%M:%SZ") if d else None,
+                "date": d.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "local": bool(LOCAL.search(t + " " + s)),
             })
-            n += 1
-            if n >= PER_FEED:
-                break
+        # les flux ne sont pas toujours dans l'ordre : on garde les plus récents de chaque source
+        articles += sorted(found, key=lambda a: a["date"], reverse=True)[:PER_FEED]
     except Exception as e:
         failed.append(f"{source}: {type(e).__name__}")
 
