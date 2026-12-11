@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-10T08:53:35Z",
+ "updatedAt": "2026-12-11T05:57:53Z",
  "articles": [
+  {
+   "id": "9b96093f0dcc0348",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+   "summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
+   "date": "2026-12-10T15:18:32Z",
+   "local": false
+  },
+  {
+   "id": "e2e34349e868a319",
+   "source": "CNIL",
+   "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
+   "date": "2026-12-10T12:00:00Z",
+   "local": false
+  },
   {
    "id": "fc897af6d3281ea3",
    "source": "CNIL",
@@ -11,21 +29,30 @@
    "local": false
   },
   {
-   "id": "2f2856dbca57f82a",
+   "id": "d661ba84e8d4ab48",
    "source": "ZDNet",
-   "title": "ZDNET Morning 10/12/2026 : Secteur public : 10 % des dépenses IT dans la cyber ? Jensen Huang payé 1$, Les jeunes se tournent vers l'IA pour investir,...",
-   "link": "https://www.zdnet.fr/actualites/zdnet-morning-10-12-2026-secteur-public-10-des-depenses-it-dans-la-cyber-jensen-huang-paye-1-les-jeunes-se-tournent-vers-lia-pour-investir-509798.htm#xtor=RSS-1",
-   "summary": "Le ZDNET Morning le brief de l'actu tech pour les pros tous les matins à 9h00. Transformation numérique, IA, matériel, logiciels,... ne passez pas à côté de ce qui fait la Une du secteur.",
-   "date": "2026-12-10T10:12:19Z",
-   "local": true
+   "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
+   "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
+   "summary": "Face aux dérives des agents autonomes en 2026, Microsoft juge l’autorégulation caduque. L’éditeur appelle a un cadre légal, s’inspirant de l’aviation civile, du secteur nucléaire et des contrôles bancaires anti-blanchiment pour encadrer…",
+   "date": "2026-12-10T11:12:13Z",
+   "local": false
   },
   {
-   "id": "0eef9accc7003a9e",
+   "id": "bef7136c3edb3832",
    "source": "ZDNet",
-   "title": "Nvidia : Jensen Huang réduit sa rémunération à un dollar alors que les enquêtes s'étendent",
-   "link": "https://www.zdnet.fr/actualites/nvidia-jensen-huang-reduit-sa-remuneration-a-un-dollar-alors-que-les-enquetes-setendent-509787.htm#xtor=RSS-1",
-   "summary": "Dans ses comptes déposés in extremis, Nvidia détaille les enquêtes visant son patron et ses clients, et reconnaît des failles dans ses contrôles internes. Jensen Huang, revenu à la tête du groupe, n'y est plus payé qu'un dollar par an et…",
-   "date": "2026-12-10T09:12:50Z",
+   "title": "Empreinte énergétique de l'IA : une étude d'OpenAI révèle le poids des requêtes complexes sur l'inférence",
+   "link": "https://www.zdnet.fr/actualites/empreinte-energetique-de-lia-une-etude-dopenai-revele-le-poids-des-requetes-complexes-sur-linference-509800.htm#xtor=RSS-1",
+   "summary": "OpenAI chiffre pour la première fois la consommation de ChatGPT et Codex : 2,9 wattheures d'électricité et jusqu'à 12 millilitres d'eau par requête aux États-Unis. Si l'éditeur met en avant ses gains d'efficacité, l'exclusion des usages…",
+   "date": "2026-12-10T10:12:40Z",
+   "local": false
+  },
+  {
+   "id": "59f9789f8d0fddc1",
+   "source": "IT-Connect",
+   "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
+   "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
+   "summary": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après…",
+   "date": "2026-12-10T08:54:00Z",
    "local": false
   },
   {
@@ -53,6 +80,42 @@
    "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
    "summary": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre…",
    "date": "2026-12-10T06:00:37Z",
+   "local": false
+  },
+  {
+   "id": "253f579cbb291389",
+   "source": "ZDNet",
+   "title": "Arnaques, virus, faux sites : Avast Premium Security profite de 60 % de remise",
+   "link": "https://www.zdnet.fr/publicite/arnaques-virus-faux-sites-avast-premium-security-profite-de-60-de-remise-509406.htm#xtor=RSS-1",
+   "summary": "Avec jusqu’à 60 % de réduction la première année, Avast Premium Security renforce la protection des ordinateurs et des mobiles contre les virus, les sites frauduleux et les arnaques en ligne.",
+   "date": "2026-12-10T04:12:41Z",
+   "local": false
+  },
+  {
+   "id": "f337bd5a1eb21261",
+   "source": "ZDNet",
+   "title": "Avec HypAIRion, l’armée expérimente un premier vol d’IA embarquée sur un Mirage",
+   "link": "https://www.zdnet.fr/actualites/avec-hypairion-larmee-experimente-un-premier-vol-dia-embarquee-sur-un-mirage-509865.htm#xtor=RSS-1",
+   "summary": "Le projet HypAIRion de l’armée de l’Air et de l’Espace a été l’occasion d’une première expérimentation associant IA embarquée et chasseur Mirage 2000D. Qualifié de “réussite”, ce vol est une étape de la modernisation de l’aviation de…",
+   "date": "2026-12-10T03:12:38Z",
+   "local": false
+  },
+  {
+   "id": "cf73b957eec0d094",
+   "source": "ZDNet",
+   "title": "6G, IA, modernisation des réseaux… Les opérateurs à nouveau face au mur de l'investissement",
+   "link": "https://www.zdnet.fr/actualites/6g-ia-modernisation-des-reseaux-les-operateurs-a-nouveau-face-au-mur-de-linvestissement-509846.htm#xtor=RSS-1",
+   "summary": "Après avoir déployé la fibre et la 5G, les opérateurs télécoms devront financer l’arrivée de nouvelles technologies tout en renforçant la résilience de leurs réseaux. Soit de 10 à 13 milliards d’euros par an d’investissements à moyen terme.",
+   "date": "2026-12-10T02:12:57Z",
+   "local": false
+  },
+  {
+   "id": "49f78ba78d19ebb3",
+   "source": "ZDNet",
+   "title": "Piratage de la DGFiP : ce que la Cnil reproche au fisc",
+   "link": "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm#xtor=RSS-1",
+   "summary": "Le gardien français des données personnelles vient de mettre en demeure le ministère de l’action et de comptes publics après les deux piratages retentissants de cet été.",
+   "date": "2026-12-10T02:12:16Z",
    "local": false
   },
   {
@@ -85,9 +148,9 @@
   {
    "id": "376f56b826f79224",
    "source": "LeMagIT",
-   "title": "NemesIIS : la faille pré-authentification d'IIS et ASP.NET déjà exploitée en masse",
+   "title": "NemesIIS : la faille de pré-authentification d’IIS et ASP.NET déjà exploitée en masse",
    "link": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse",
-   "summary": "Cette vulnérabilité critique affecte IIS et ASP.NET. Présente dans la configuration par défaut, exploitable via une seule requête HTTP non authentifiée, elle permet l'exécution de code à distance.",
+   "summary": "Cette vulnérabilité critique affecte IIS et ASP.NET. Présente dans la configuration par défaut, exploitable via une seule requête HTTP non authentifiée, elle permet l’exécution de code à distance.",
    "date": "2026-12-09T13:39:00Z",
    "local": false
   },
@@ -96,26 +159,8 @@
    "source": "LeMagIT",
    "title": "Microsoft : un patch tuesday de décembre colossal",
    "link": "https://www.lemagit.fr/actualites/366655813/Microsoft-un-patch-tuesday-de-decembre-colossal",
-   "summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1 329 vulnérabilités ont été corrigées ce mois-ci.",
+   "summary": "La dernière vague de mises à jour de Microsoft impose un défi herculéen aux équipes de sécurité : 1329 vulnérabilités ont été corrigées ce mois-ci.",
    "date": "2026-12-09T13:35:00Z",
-   "local": false
-  },
-  {
-   "id": "33903d72056cff36",
-   "source": "ZDNet",
-   "title": "« 10% du budget informatique à la cyber » : cet objectif que les pouvoirs publics peinent à concrétiser",
-   "link": "https://www.zdnet.fr/actualites/10-du-budget-informatique-a-la-cyber-cet-objectif-que-les-pouvoirs-publics-peinent-a-concretiser-509531.htm#xtor=RSS-1",
-   "summary": "Après Sébastien Lecornu, qui en a fait un objectif budgétaire à atteindre, le forum Incyber et l’association Hexatrust poussent également à une hausse des budgets.",
-   "date": "2026-12-09T11:12:10Z",
-   "local": false
-  },
-  {
-   "id": "a7b5652707d49924",
-   "source": "ZDNet",
-   "title": "NextCloud fait une place pour Tchap et Visio",
-   "link": "https://www.zdnet.fr/actualites/nextcloud-fait-une-place-pour-tchap-et-visio-509517.htm#xtor=RSS-1",
-   "summary": "NextCloud commence l'intégration des solutions Tchap et Visio au sein de son offre NextCloud Hub. Le support de ces solutions proposées par le gouvernement aux administrations vise à poursuivre les efforts de NextCloud pour s'imposer…",
-   "date": "2026-12-09T10:12:31Z",
    "local": false
   },
   {
@@ -143,33 +188,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
    "summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
    "date": "2026-12-09T07:44:36Z",
-   "local": false
-  },
-  {
-   "id": "8536de23783ed9fe",
-   "source": "IT-Connect",
-   "title": "Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre 2026",
-   "link": "https://www.it-connect.fr/windows-10-kb5134642-mise-a-jour-esu/",
-   "summary": "KB5134642 pour Windows 10 : Secure Boot et impression corrigés, PowerShell durcit les sessions JEA. Voici l'essentiel de la mise à jour ESU de décembre 2026. Le post Windows 10 – KB5134642 : voici la mise à jour de sécurité de décembre…",
-   "date": "2026-12-09T06:13:08Z",
-   "local": false
-  },
-  {
-   "id": "25d0ee563339fe92",
-   "source": "ZDNet",
-   "title": "Contrebande de puces Nvidia vers la Chine : un intermédiaire de Megaspeed inculpé aux États-Unis",
-   "link": "https://www.zdnet.fr/actualites/contrebande-de-puces-nvidia-vers-la-chine-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-509731.htm#xtor=RSS-1",
-   "summary": "La justice américaine inculpe l'entrepreneur chinois Shuwei Shao pour avoir détourné des serveurs équipés de GPU Nvidia vers la Chine pour le compte de Megaspeed. Cette mise en accusation fragilise la ligne de défense de Jensen Huang.",
-   "date": "2026-12-09T03:12:14Z",
-   "local": false
-  },
-  {
-   "id": "a8ab9f69ff65937e",
-   "source": "ZDNet",
-   "title": "Microsoft corrige 1 329 failles de Windows, dont 2 font actuellement l'objet d'attaques",
-   "link": "https://www.zdnet.fr/actualites/microsoft-corrige-1-329-failles-de-windows-dont-2-font-actuellement-lobjet-dattaques-509595.htm#xtor=RSS-1",
-   "summary": "Le « Patch Tuesday » de décembre de Microsoft apporte plusieurs nouvelles fonctionnalités pour Windows 11, telles qu'une fonction de recherche améliorée, ainsi que des correctifs de sécurité.",
-   "date": "2026-12-09T02:12:47Z",
    "local": false
   },
   {
@@ -209,15 +227,6 @@
    "local": false
   },
   {
-   "id": "8cfc4811356a9789",
-   "source": "Le Monde Informatique",
-   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux…",
-   "date": "2026-12-08T10:09:28Z",
-   "local": false
-  },
-  {
    "id": "ba78e88cb9beb3f0",
    "source": "LeMagIT",
    "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
@@ -251,15 +260,6 @@
    "link": "https://www.cnil.fr/fr/air2026",
    "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
    "date": "2026-12-03T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "9fe23cca0fddef4a",
-   "source": "CNIL",
-   "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
-   "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
-   "summary": "Avec la publication du guide « IA en contexte de soins : accompagner le bon usage » qu’elles ont conjointement élaboré, la Haute Autorité de santé (HAS) et la CNIL se mobilisent pour accompagner les acteurs de la santé en clarifiant les…",
-   "date": "2026-11-27T12:00:00Z",
    "local": false
   },
   {
@@ -299,6 +299,24 @@
    "local": false
   },
   {
+   "id": "449347de24b29f08",
+   "source": "CERT-FR · alertes",
+   "title": "[MàJ] Vulnérabilité dans les produits Fortinet (14 janvier 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-002/",
+   "summary": "\\[Mise à jour du 28 janvier 2025\\] Une preuve de concept permettant l'exploitation de cette vulnérabilité est disponible publiquement. Le 14 janvier 2025, Fortinet a publié un avis de sécurité concernant la vulnérabilité critique…",
+   "date": "2025-01-14T00:00:00Z",
+   "local": false
+  },
+  {
+   "id": "3eeb47336b1aec3f",
+   "source": "CERT-FR · alertes",
+   "title": "[MàJ] Vulnérabilité dans les produits Ivanti (09 janvier 2025)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-001/",
+   "summary": "Une vulnérabilité jour-zéro de type débordement de pile a été découverte dans Ivanti Connect Secure (ICS), Policy Secure (IPS), Neurons for Zero Trust Access (ZTA) gateways. Cette vulnérabilité, d'identifiant CVE-2025-0282, permet à un…",
+   "date": "2025-01-09T00:00:00Z",
+   "local": false
+  },
+  {
    "id": "25f94660374dff7d",
    "source": "CERT-FR · alertes",
    "title": "[MàJ] Multiples vulnérabilités sur l'interface d'administration des équipements Palo Alto Networks (15 novembre 2024)",
@@ -323,24 +341,6 @@
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-013/",
    "summary": "Ivanti a publié plusieurs avis de sécurité sur des vulnérabilités affectant CSA qui sont activement exploitées : * le 10 septembre 2024, Ivanti a publié un avis de sécurité concernant la vulnérabilité CVE-2024-8190 qui permet à un…",
    "date": "2024-10-22T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "0e0adda75a11b84a",
-   "source": "CERT-FR · alertes",
-   "title": "[MàJ] Vulnérabilités affectant OpenPrinting CUPS (27 septembre 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-012/",
-   "summary": "**[Mise à jour du 10 octobre 2024]** Le 28 septembre 2024, Elastic Security Labs a publié des règles de détection au format propriétaire de l'éditeur (cf. section Documentation), qui sont confirmées par les analyses du CERT-FR pour la…",
-   "date": "2024-09-27T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "00ab4fd83498bf66",
-   "source": "CERT-FR · alertes",
-   "title": "Vulnérabilité dans SonicWall (10 septembre 2024)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-011/",
-   "summary": "Le 22 août 2024, Sonicwall a publié un correctif concernant la vulnérabilité critique CVE-2024-40766 affectant les pare-feux Sonicwall génération 5, 6 et 7. Cette vulnérabilité, de type contrôle d'accès défaillant, permet à un attaquant…",
-   "date": "2024-09-10T00:00:00Z",
    "local": false
   },
   {
