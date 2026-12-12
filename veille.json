@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T01:37:34Z",
+ "updatedAt": "2026-12-12T19:47:45Z",
  "articles": [
   {
    "id": "17a6132f412235ff",
@@ -128,6 +128,15 @@
    "local": false
   },
   {
+   "id": "9ca39ee86db590b7",
+   "source": "ZDNet",
+   "title": "PC portables professionnels : quel modèle choisir selon le profil du salarié ?",
+   "link": "https://www.zdnet.fr/publicite/pc-portables-professionnels-quel-modele-choisir-selon-le-profil-du-salarie-510020.htm#xtor=RSS-1",
+   "summary": "Le meilleur PC portable professionnel dépend des tâches du salarié, de ses déplacements et des exigences de sécurité de l’entreprise. Un poste de bureautique partagé entre bureau et domicile ne se choisit pas comme une machine destinée à…",
+   "date": "2026-12-11T07:12:00Z",
+   "local": false
+  },
+  {
    "id": "f8082ae8d97b492e",
    "source": "IT-Connect",
    "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
@@ -206,15 +215,6 @@
    "link": "https://www.zdnet.fr/publicite/arnaques-virus-faux-sites-avast-premium-security-profite-de-60-de-remise-509406.htm#xtor=RSS-1",
    "summary": "Avec jusqu’à 60 % de réduction la première année, Avast Premium Security renforce la protection des ordinateurs et des mobiles contre les virus, les sites frauduleux et les arnaques en ligne.",
    "date": "2026-12-10T04:12:41Z",
-   "local": false
-  },
-  {
-   "id": "f337bd5a1eb21261",
-   "source": "ZDNet",
-   "title": "Avec HypAIRion, l’armée expérimente un premier vol d’IA embarquée sur un Mirage",
-   "link": "https://www.zdnet.fr/actualites/avec-hypairion-larmee-experimente-un-premier-vol-dia-embarquee-sur-un-mirage-509865.htm#xtor=RSS-1",
-   "summary": "Le projet HypAIRion de l’armée de l’Air et de l’Espace a été l’occasion d’une première expérimentation associant IA embarquée et chasseur Mirage 2000D. Qualifié de “réussite”, ce vol est une étape de la modernisation de l’aviation de…",
-   "date": "2026-12-10T03:12:38Z",
    "local": false
   },
   {
