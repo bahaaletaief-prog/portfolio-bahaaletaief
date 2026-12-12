@@ -10,6 +10,7 @@ Le site est un seul fichier HTML, CSS et JavaScript, sans framework. Le sommaire
 
 ```
 index.html                    le site
+assets/                       icône du site et image d'aperçu du lien
 veille.json                   articles de veille affichés par le site
 scripts/fetch_veille.py       lit les flux RSS (CERT-FR, CNIL, LeMagIT, IT-Connect, ZDNet, Le Monde Informatique)
 .github/workflows/veille.yml  relance la lecture toutes les 4 heures et enregistre les nouveaux articles
