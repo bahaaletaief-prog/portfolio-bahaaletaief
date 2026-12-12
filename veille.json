@@ -1,6 +1,150 @@
 {
- "updatedAt": "2026-12-11T05:57:53Z",
+ "updatedAt": "2026-12-12T01:37:34Z",
  "articles": [
+  {
+   "id": "17a6132f412235ff",
+   "source": "Le Monde Informatique",
+   "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+   "summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont concernées par le…",
+   "date": "2026-12-11T14:58:19Z",
+   "local": true
+  },
+  {
+   "id": "28608558c795dc8b",
+   "source": "IT-Connect",
+   "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
+   "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
+   "summary": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des…",
+   "date": "2026-12-11T14:27:05Z",
+   "local": false
+  },
+  {
+   "id": "837fdc61dd60f6b2",
+   "source": "Le Monde Informatique",
+   "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+   "summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux applications sans…",
+   "date": "2026-12-11T13:52:02Z",
+   "local": false
+  },
+  {
+   "id": "40cd6712b88c1fa8",
+   "source": "LeMagIT",
+   "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+   "link": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
+   "summary": "Alors qu'elle fait l'objet d'une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
+   "date": "2026-12-11T12:35:00Z",
+   "local": false
+  },
+  {
+   "id": "3ce1f012efc767f9",
+   "source": "ZDNet",
+   "title": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
+   "link": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
+   "summary": "Bloqué depuis le printemps 2025, le projet de loi cybersécurité a franchi une étape décisive le 10 décembre 2026 avec un accord en commission mixte paritaire. Le compromis encadre les obligations de plus de 15 000 entités sous NIS 2 et…",
+   "date": "2026-12-11T12:12:25Z",
+   "local": true
+  },
+  {
+   "id": "00ae8070d0635707",
+   "source": "CNIL",
+   "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+   "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+   "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une…",
+   "date": "2026-12-11T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "90189a4105e73ad3",
+   "source": "LeMagIT",
+   "title": "Acronis joue la carte des régions",
+   "link": "https://www.lemagit.fr/actualites/366655728/Acronis-jour-la-carte-des-regions",
+   "summary": "L’éditeur y voit un relais de croissance, et le moyen d’accompagner ses partenaires qui passent de la revente de licences aux services managés. Acronis mise sur des événements plus près de son écosystème, et sur une plateforme qui dépasse…",
+   "date": "2026-12-11T10:34:00Z",
+   "local": false
+  },
+  {
+   "id": "e2cd11d22d2e6082",
+   "source": "LeMagIT",
+   "title": "Cyberhebdo du 11 décembre 2026 : encore une semaine redoutablement intense",
+   "link": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026",
+   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
+   "date": "2026-12-11T10:28:00Z",
+   "local": false
+  },
+  {
+   "id": "0e446c8fe1f5207e",
+   "source": "Le Monde Informatique",
+   "title": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
+   "summary": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision. Parmi les 2 677…",
+   "date": "2026-12-11T10:14:15Z",
+   "local": false
+  },
+  {
+   "id": "b25e3bdc911e6abe",
+   "source": "ZDNet",
+   "title": "Mission aux États-Unis : GoMoWorld propose 9 Go à prix réduit",
+   "link": "https://www.zdnet.fr/publicite/mission-aux-etats-unis-gomoworld-propose-9-go-a-prix-reduit-509842.htm#xtor=RSS-1",
+   "summary": "Pour une mission professionnelle aux États-Unis, GoMoWorld propose 9 Go de données pendant 30 jours à 10,99 €. Une eSIM prépayée pour maîtriser ses frais de connexion.",
+   "date": "2026-12-11T10:12:56Z",
+   "local": false
+  },
+  {
+   "id": "49a40d75b436c8a0",
+   "source": "IT-Connect",
+   "title": "Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement",
+   "link": "https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/",
+   "summary": "Anthropic interdit d'utiliser Claude pour développer de nouvelles attaques contre la cryptographie. Ce qui est bloqué, ce qui reste permis : voici la réponse. Le post Anthropic interdit d’utiliser Claude pour développer de nouvelles…",
+   "date": "2026-12-11T08:31:00Z",
+   "local": false
+  },
+  {
+   "id": "099a13afde84ad54",
+   "source": "Le Monde Informatique",
+   "title": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
+   "summary": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber révèle des…",
+   "date": "2026-12-11T08:12:30Z",
+   "local": false
+  },
+  {
+   "id": "5b7fea9b038e7f13",
+   "source": "IT-Connect",
+   "title": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
+   "link": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
+   "summary": "Le piratage du FBI par ShinyHunters a exposé les données d'au moins 100 000 personnes, dont des dossiers de la Maison-Blanche. En cause, un correctif oublié. Le post Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées,…",
+   "date": "2026-12-11T07:52:47Z",
+   "local": false
+  },
+  {
+   "id": "fdce0cb4ce6305ce",
+   "source": "ZDNet",
+   "title": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
+   "link": "https://www.zdnet.fr/pratique/navigateurs-5-habitudes-a-abandonner-des-maintenant-pour-ameliorer-leurs-performances-et-renforcer-la-securite-en-2027-510031.htm#xtor=RSS-1",
+   "summary": "Qu'il s'agisse de séparer les profils professionnels et personnels ou de désactiver les gestionnaires de mots de passe intégrés, ces cinq astuces simples permettent de rendre Chrome, Edge et Firefox plus rapides et plus sûrs.",
+   "date": "2026-12-11T07:12:28Z",
+   "local": false
+  },
+  {
+   "id": "f8082ae8d97b492e",
+   "source": "IT-Connect",
+   "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
+   "link": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
+   "summary": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs. Le post IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée…",
+   "date": "2026-12-11T07:10:05Z",
+   "local": false
+  },
+  {
+   "id": "4a6d7de3a550777d",
+   "source": "ZDNet",
+   "title": "Refroidissement : Samsung absorbe Modexus pour 14,5 milliards de dollars et muscle son offre pour les data centers",
+   "link": "https://www.zdnet.fr/actualites/refroidissement-samsung-absorbe-modexus-pour-145-milliards-de-dollars-et-muscle-son-offre-pour-les-data-centers-510022.htm#xtor=RSS-1",
+   "summary": "En absorbant ce spécialiste de la gestion thermique, le géant sud-coréen s'attaque au goulot d'étranglement physique des centres de données dédiés à l'intelligence artificielle : la dissipation de la chaleur.",
+   "date": "2026-12-11T06:12:18Z",
+   "local": false
+  },
   {
    "id": "9b96093f0dcc0348",
    "source": "Le Monde Informatique",
@@ -26,24 +170,6 @@
    "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
    "date": "2026-12-10T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "d661ba84e8d4ab48",
-   "source": "ZDNet",
-   "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
-   "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
-   "summary": "Face aux dérives des agents autonomes en 2026, Microsoft juge l’autorégulation caduque. L’éditeur appelle a un cadre légal, s’inspirant de l’aviation civile, du secteur nucléaire et des contrôles bancaires anti-blanchiment pour encadrer…",
-   "date": "2026-12-10T11:12:13Z",
-   "local": false
-  },
-  {
-   "id": "bef7136c3edb3832",
-   "source": "ZDNet",
-   "title": "Empreinte énergétique de l'IA : une étude d'OpenAI révèle le poids des requêtes complexes sur l'inférence",
-   "link": "https://www.zdnet.fr/actualites/empreinte-energetique-de-lia-une-etude-dopenai-revele-le-poids-des-requetes-complexes-sur-linference-509800.htm#xtor=RSS-1",
-   "summary": "OpenAI chiffre pour la première fois la consommation de ChatGPT et Codex : 2,9 wattheures d'électricité et jusqu'à 12 millilitres d'eau par requête aux États-Unis. Si l'éditeur met en avant ses gains d'efficacité, l'exclusion des usages…",
-   "date": "2026-12-10T10:12:40Z",
    "local": false
   },
   {
@@ -74,15 +200,6 @@
    "local": false
   },
   {
-   "id": "06c25e1125b78c7c",
-   "source": "IT-Connect",
-   "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
-   "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
-   "summary": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre…",
-   "date": "2026-12-10T06:00:37Z",
-   "local": false
-  },
-  {
    "id": "253f579cbb291389",
    "source": "ZDNet",
    "title": "Arnaques, virus, faux sites : Avast Premium Security profite de 60 % de remise",
@@ -98,51 +215,6 @@
    "link": "https://www.zdnet.fr/actualites/avec-hypairion-larmee-experimente-un-premier-vol-dia-embarquee-sur-un-mirage-509865.htm#xtor=RSS-1",
    "summary": "Le projet HypAIRion de l’armée de l’Air et de l’Espace a été l’occasion d’une première expérimentation associant IA embarquée et chasseur Mirage 2000D. Qualifié de “réussite”, ce vol est une étape de la modernisation de l’aviation de…",
    "date": "2026-12-10T03:12:38Z",
-   "local": false
-  },
-  {
-   "id": "cf73b957eec0d094",
-   "source": "ZDNet",
-   "title": "6G, IA, modernisation des réseaux… Les opérateurs à nouveau face au mur de l'investissement",
-   "link": "https://www.zdnet.fr/actualites/6g-ia-modernisation-des-reseaux-les-operateurs-a-nouveau-face-au-mur-de-linvestissement-509846.htm#xtor=RSS-1",
-   "summary": "Après avoir déployé la fibre et la 5G, les opérateurs télécoms devront financer l’arrivée de nouvelles technologies tout en renforçant la résilience de leurs réseaux. Soit de 10 à 13 milliards d’euros par an d’investissements à moyen terme.",
-   "date": "2026-12-10T02:12:57Z",
-   "local": false
-  },
-  {
-   "id": "49f78ba78d19ebb3",
-   "source": "ZDNet",
-   "title": "Piratage de la DGFiP : ce que la Cnil reproche au fisc",
-   "link": "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm#xtor=RSS-1",
-   "summary": "Le gardien français des données personnelles vient de mettre en demeure le ministère de l’action et de comptes publics après les deux piratages retentissants de cet été.",
-   "date": "2026-12-10T02:12:16Z",
-   "local": false
-  },
-  {
-   "id": "52e8131aec0e7ad9",
-   "source": "Le Monde Informatique",
-   "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
-   "summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives…",
-   "date": "2026-12-09T17:38:45Z",
-   "local": false
-  },
-  {
-   "id": "80ee4ea0a3a7691c",
-   "source": "IT-Connect",
-   "title": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-   "link": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
-   "summary": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise…",
-   "date": "2026-12-09T16:00:00Z",
-   "local": false
-  },
-  {
-   "id": "368e80c2634f1e53",
-   "source": "Le Monde Informatique",
-   "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
-   "summary": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur…",
-   "date": "2026-12-09T14:33:38Z",
    "local": false
   },
   {
@@ -164,57 +236,12 @@
    "local": false
   },
   {
-   "id": "3752038eb4a20fcc",
-   "source": "IT-Connect",
-   "title": "Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont prises en charge",
-   "link": "https://www.it-connect.fr/thunderbird-162-boites-partagees-microsoft-365/",
-   "summary": "Thunderbird 162 ouvre l'accès aux boîtes aux lettres partagées Microsoft 365 via Graph et corrige 121 failles de sécurité. Voici l'essentiel à retenir. Le post Thunderbird 162 : les boîtes partagées Microsoft 365 via Microsoft Graph sont…",
-   "date": "2026-12-09T08:07:35Z",
-   "local": false
-  },
-  {
-   "id": "1a2c99c082b2ee1a",
-   "source": "IT-Connect",
-   "title": "BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open source",
-   "link": "https://www.it-connect.fr/bunkerweb-proteger-serveur-nextcloud-waf-open-source/",
-   "summary": "Protégez Nextcloud avec le WAF open source BunkerWeb : template dédié, mode detect, faux positifs, mode block et bannissement automatique des IP suspectes. Le post BunkerWeb en production : protéger un serveur Nextcloud avec un WAF open…",
-   "date": "2026-12-09T08:00:00Z",
-   "local": false
-  },
-  {
-   "id": "97be1da1f0085179",
-   "source": "Le Monde Informatique",
-   "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
-   "summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
-   "date": "2026-12-09T07:44:36Z",
-   "local": false
-  },
-  {
-   "id": "d25ccefec1797ea6",
-   "source": "Le Monde Informatique",
-   "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
-   "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait…",
-   "date": "2026-12-08T14:47:50Z",
-   "local": false
-  },
-  {
    "id": "52ab667dbd22717d",
    "source": "LeMagIT",
    "title": "IA et sécurité : des risques qui transcendent les frontières",
    "link": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
    "summary": "L’Inesia structure l’analyse des risques de l’IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
    "date": "2026-12-08T13:46:00Z",
-   "local": false
-  },
-  {
-   "id": "1356152ef74180b6",
-   "source": "LeMagIT",
-   "title": "Cyberattaques : comment l’agentique affecte la réponse à incident",
-   "link": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
-   "summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n’est pas épargnée.",
-   "date": "2026-12-08T13:13:00Z",
    "local": false
   },
   {
@@ -225,15 +252,6 @@
    "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de…",
    "date": "2026-12-08T12:00:00Z",
    "local": false
-  },
-  {
-   "id": "ba78e88cb9beb3f0",
-   "source": "LeMagIT",
-   "title": "Au Royaume-Uni, certaines organisations n’auront plus le droit de céder aux rançongiciels",
-   "link": "https://www.lemagit.fr/dessin/Au-Royaume-Uni-certaines-organisations-nauront-plus-le-droit-de-ceder-aux-rancongiciels",
-   "summary": "Les opérateurs d’infrastructures critiques, les hôpitaux, les conseils municipaux et les écoles seront parmi ceux à qui il sera interdit de céder aux demandes des cybercriminels.",
-   "date": "2026-12-07T04:21:00Z",
-   "local": true
   },
   {
    "id": "1cec3f2244a40610",
@@ -250,15 +268,6 @@
    "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-   "date": "2026-12-03T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "1886f2603693438f",
-   "source": "CNIL",
-   "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
-   "link": "https://www.cnil.fr/fr/air2026",
-   "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
    "date": "2026-12-03T12:00:00Z",
    "local": false
   },
