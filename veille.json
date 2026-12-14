@@ -1,6 +1,132 @@
 {
- "updatedAt": "2026-12-12T23:10:26Z",
+ "updatedAt": "2026-12-14T21:07:03Z",
  "articles": [
+  {
+   "id": "2814f5df3832c6de",
+   "source": "IT-Connect",
+   "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
+   "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
+   "summary": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs…",
+   "date": "2026-12-14T18:13:32Z",
+   "local": false
+  },
+  {
+   "id": "8090a6673d302bf1",
+   "source": "IT-Connect",
+   "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
+   "link": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
+   "summary": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le post SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de…",
+   "date": "2026-12-14T17:18:08Z",
+   "local": false
+  },
+  {
+   "id": "1b5379eab33949bd",
+   "source": "Le Monde Informatique",
+   "title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
+   "summary": "Référencée CVE-2026-105519, elle permet notamment de contourner certaines restrictions d'accès aux applications et pourrait conduire à une exécution de code à distance. Les entreprises doivent prioriser les serveurs exposés à Internet.",
+   "date": "2026-12-14T14:44:55Z",
+   "local": false
+  },
+  {
+   "id": "46cf9920b68cf93e",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+   "summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
+   "date": "2026-12-14T14:04:29Z",
+   "local": false
+  },
+  {
+   "id": "0b2fa3dfb9f1e5a1",
+   "source": "CNIL",
+   "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+   "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+   "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8 conseils pratiques pour…",
+   "date": "2026-12-14T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "679e15b8b79a73b3",
+   "source": "LeMagIT",
+   "title": "Ransomware : Akira frappé par une opération judiciaire internationale",
+   "link": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale",
+   "summary": "Le 9 décembre 2026, une opération internationale coordonnée par Europol et Eurojust a permis de toucher une partie de l’infrastructure du groupe de rançongiciel Akira, l’un des plus actifs au monde.",
+   "date": "2026-12-14T10:25:00Z",
+   "local": true
+  },
+  {
+   "id": "077913266e6dfaf8",
+   "source": "IT-Connect",
+   "title": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
+   "link": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
+   "summary": "WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir. Le post WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez…",
+   "date": "2026-12-14T08:51:50Z",
+   "local": false
+  },
+  {
+   "id": "7609a80630e7d276",
+   "source": "Le Monde Informatique",
+   "title": "EY France mobilise 600 experts dans un pôle Défense et Sécurité",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite",
+   "summary": "EY France regroupe ses compétences en cybersécurité, cloud, intelligence artificielle et conseil stratégique au sein d'un pôle Défense et Sécurité. Dirigée par Dorothée Belle et implantée au Campus Cyber, cette structure pourra mobiliser…",
+   "date": "2026-12-14T08:15:01Z",
+   "local": false
+  },
+  {
+   "id": "c5bc7dd18201e16e",
+   "source": "IT-Connect",
+   "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
+   "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
+   "summary": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant. Le post Home Assistant : l’accès à distance coupé suite à des failles critiques…",
+   "date": "2026-12-14T08:05:03Z",
+   "local": false
+  },
+  {
+   "id": "8c2d0f5940f06da1",
+   "source": "Le Monde Informatique",
+   "title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
+   "summary": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense. Selon le Capgemini Research Institute, 85 % des organisations craignent d’être…",
+   "date": "2026-12-14T07:30:00Z",
+   "local": false
+  },
+  {
+   "id": "88e81e9cca2c3b72",
+   "source": "Le Monde Informatique",
+   "title": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
+   "summary": "La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé Microsoft 365, notamment Outlook, Word et Excel, au cours…",
+   "date": "2026-12-14T07:15:00Z",
+   "local": true
+  },
+  {
+   "id": "48992336f1223a4e",
+   "source": "ZDNet",
+   "title": "ESET Home Security Premium : la solution de sécurité est-elle à la hauteur de sa réputation ?",
+   "link": "https://www.zdnet.fr/publicite/eset-home-security-premium-la-solution-de-securite-est-elle-a-la-hauteur-de-sa-reputation-509382.htm#xtor=RSS-1",
+   "summary": "Antivirus, VPN illimité, protection contre le phishing, sécurisation des paiements en ligne et désormais des conversations avec l’intelligence artificielle… Avec ESET HOME Security Premium, l’éditeur slovaque entend aller bien au-delà de…",
+   "date": "2026-12-14T06:12:11Z",
+   "local": false
+  },
+  {
+   "id": "98f1346f6ff098ee",
+   "source": "ZDNet",
+   "title": "Microsoft publie un correctif de sécurité d'urgence pour les pros suite à une « exploitation active »",
+   "link": "https://www.zdnet.fr/actualites/microsoft-publie-un-correctif-de-securite-durgence-pour-les-pros-suite-a-une-exploitation-active-510079.htm#xtor=RSS-1",
+   "summary": "Une deuxième faille de sécurité a été découverte dans les Services Internet de Windows (IIS), pouvant permettre l'injection de code à distance",
+   "date": "2026-12-14T01:12:55Z",
+   "local": false
+  },
+  {
+   "id": "50dc8b349cbc8430",
+   "source": "CERT-FR · actualités",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le…",
+   "date": "2026-12-14T00:00:00Z",
+   "local": false
+  },
   {
    "id": "17a6132f412235ff",
    "source": "Le Monde Informatique",
@@ -20,20 +146,11 @@
    "local": false
   },
   {
-   "id": "837fdc61dd60f6b2",
-   "source": "Le Monde Informatique",
-   "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
-   "summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux applications sans…",
-   "date": "2026-12-11T13:52:02Z",
-   "local": false
-  },
-  {
    "id": "40cd6712b88c1fa8",
    "source": "LeMagIT",
    "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
    "link": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
-   "summary": "Alors qu'elle fait l'objet d'une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
+   "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
    "date": "2026-12-11T12:35:00Z",
    "local": false
   },
@@ -74,15 +191,6 @@
    "local": false
   },
   {
-   "id": "5b7fea9b038e7f13",
-   "source": "IT-Connect",
-   "title": "Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées, à cause d’un correctif oublié",
-   "link": "https://www.it-connect.fr/piratage-fbi-shinyhunters-100000-victimes/",
-   "summary": "Le piratage du FBI par ShinyHunters a exposé les données d'au moins 100 000 personnes, dont des dossiers de la Maison-Blanche. En cause, un correctif oublié. Le post Piratage du FBI par ShinyHunters : au moins 100 000 personnes touchées,…",
-   "date": "2026-12-11T07:52:47Z",
-   "local": false
-  },
-  {
    "id": "fdce0cb4ce6305ce",
    "source": "ZDNet",
    "title": "Navigateurs : 5 habitudes à abandonner dès maintenant pour améliorer leurs performances et renforcer la sécurité en 2027",
@@ -92,31 +200,13 @@
    "local": false
   },
   {
-   "id": "f8082ae8d97b492e",
-   "source": "IT-Connect",
-   "title": "IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée de NemesIIS",
-   "link": "https://www.it-connect.fr/cve-2026-105519-iis-faille-zero-day-correctif-urgence/",
-   "summary": "Microsoft a corrigé en urgence la faille zero-day CVE-2026-105519 dans IIS, déjà exploitée et liée à NemesIIS. Voici comment protéger vos serveurs. Le post IIS : Microsoft corrige en urgence une faille zero-day identifiée dans la foulée…",
-   "date": "2026-12-11T07:10:05Z",
+   "id": "5f94d80b9d6c0039",
+   "source": "ZDNet",
+   "title": "Renouveler ses PC professionnels : quels modèles choisir pour l’IA, la sécurité et la gestion du parc ?",
+   "link": "https://www.zdnet.fr/publicite/renouveler-ses-pc-professionnels-quels-modeles-choisir-pour-lia-la-securite-et-la-gestion-du-parc-510013.htm#xtor=RSS-1",
+   "summary": "Pour renouveler des PC professionnels, le bon choix dépend des applications utilisées, des besoins de sécurité et du temps consacré à la gestion des appareils. Les Dell Pro Essential, Dell Pro 3 et Dell Pro 5 répondent à des profils…",
+   "date": "2026-12-11T06:12:00Z",
    "local": false
-  },
-  {
-   "id": "8988b2594fb49388",
-   "source": "IT-Connect",
-   "title": "Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates",
-   "link": "https://www.it-connect.fr/cloudflare-dns-1-1-1-1-belgique-blocage/",
-   "summary": "Le 2 janvier 2027, Cloudflare coupera son DNS 1.1.1.1 en Belgique plutôt que de bloquer des sites pirates, à la suite d'une décision obtenue par DAZN. Le post Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que…",
-   "date": "2026-12-10T16:48:06Z",
-   "local": false
-  },
-  {
-   "id": "9b96093f0dcc0348",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
-   "summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
-   "date": "2026-12-10T15:18:32Z",
-   "local": true
   },
   {
    "id": "e2e34349e868a319",
@@ -130,38 +220,11 @@
   {
    "id": "fc897af6d3281ea3",
    "source": "CNIL",
-   "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+   "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
    "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
    "date": "2026-12-10T12:00:00Z",
    "local": true
-  },
-  {
-   "id": "d661ba84e8d4ab48",
-   "source": "ZDNet",
-   "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
-   "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
-   "summary": "Face aux dérives des agents autonomes en 2026, Microsoft juge l’autorégulation caduque. L’éditeur appelle a un cadre légal, s’inspirant de l’aviation civile, du secteur nucléaire et des contrôles bancaires anti-blanchiment pour encadrer…",
-   "date": "2026-12-10T11:12:13Z",
-   "local": false
-  },
-  {
-   "id": "59f9789f8d0fddc1",
-   "source": "IT-Connect",
-   "title": "HashiCorp suspend HCP Terraform après une intrusion, quatre jours après le piratage de sa CI",
-   "link": "https://www.it-connect.fr/hcp-terraform-suspendu-intrusion-hashicorp/",
-   "summary": "HashiCorp a suspendu HCP Terraform (ex-Terraform Cloud) le 9 décembre 2026 après une intrusion, sur fond de vol de secrets dans sa CI. Voici ce que l'on sait. Le post HashiCorp suspend HCP Terraform après une intrusion, quatre jours après…",
-   "date": "2026-12-10T08:54:00Z",
-   "local": false
-  },
-  {
-   "id": "65655ac55d0736b8",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
-   "summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI…",
-   "date": "2026-12-10T06:42:44Z",
-   "local": false
   },
   {
    "id": "253f579cbb291389",
@@ -173,30 +236,12 @@
    "local": false
   },
   {
-   "id": "49f78ba78d19ebb3",
-   "source": "ZDNet",
-   "title": "Piratage de la DGFiP : ce que la Cnil reproche au fisc",
-   "link": "https://www.zdnet.fr/actualites/piratage-de-la-dgfip-ce-que-la-cnil-reproche-au-fisc-509862.htm#xtor=RSS-1",
-   "summary": "Le gardien français des données personnelles vient de mettre en demeure le ministère de l’action et de comptes publics après les deux piratages retentissants de cet été.",
-   "date": "2026-12-10T02:12:16Z",
-   "local": true
-  },
-  {
    "id": "eda4ea016d9806f8",
    "source": "CERT-FR · alertes",
    "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
    "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits…",
    "date": "2026-12-10T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "52e8131aec0e7ad9",
-   "source": "Le Monde Informatique",
-   "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
-   "summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives…",
-   "date": "2026-12-09T17:38:45Z",
    "local": false
   },
   {
@@ -218,15 +263,6 @@
    "local": false
   },
   {
-   "id": "a8ab9f69ff65937e",
-   "source": "ZDNet",
-   "title": "Microsoft corrige 1 329 failles de Windows, dont 2 font actuellement l'objet d'attaques",
-   "link": "https://www.zdnet.fr/actualites/microsoft-corrige-1-329-failles-de-windows-dont-2-font-actuellement-lobjet-dattaques-509595.htm#xtor=RSS-1",
-   "summary": "Le « Patch Tuesday » de décembre de Microsoft apporte plusieurs nouvelles fonctionnalités pour Windows 11, telles qu'une fonction de recherche améliorée, ainsi que des correctifs de sécurité.",
-   "date": "2026-12-09T02:12:47Z",
-   "local": false
-  },
-  {
    "id": "b21369048237924c",
    "source": "CERT-FR · alertes",
    "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
@@ -240,26 +276,8 @@
    "source": "CERT-FR · alertes",
    "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-   "summary": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519 est activement exploitée. Celle-ci affecte le serveur IIS sur Windows et permet…",
+   "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du…",
    "date": "2026-12-09T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "52ab667dbd22717d",
-   "source": "LeMagIT",
-   "title": "IA et sécurité : des risques qui transcendent les frontières",
-   "link": "https://www.lemagit.fr/actualites/366655778/IA-et-securite-des-risques-qui-transcendent-les-frontieres",
-   "summary": "L’Inesia structure l’analyse des risques de l’IA avancée pour la sécurité nationale. Les modèles de frontière accélèrent les attaques automatisées et révèlent des failles internes.",
-   "date": "2026-12-08T13:46:00Z",
-   "local": false
-  },
-  {
-   "id": "1356152ef74180b6",
-   "source": "LeMagIT",
-   "title": "Cyberattaques : comment l’agentique affecte la réponse à incident",
-   "link": "https://www.lemagit.fr/actualites/366655648/Cyberattaques-comment-lagentique-affecte-la-reponse-a-incident",
-   "summary": "Les frameworks offensifs agentiques sont là, durablement. Ils affectent le rythme des cyberattaques, mais pas uniquement : la réponse aux incidents n’est pas épargnée.",
-   "date": "2026-12-08T13:13:00Z",
    "local": false
   },
   {
@@ -269,15 +287,6 @@
    "link": "https://www.cnil.fr/fr/paname",
    "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de…",
    "date": "2026-12-08T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "8cfc4811356a9789",
-   "source": "Le Monde Informatique",
-   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux…",
-   "date": "2026-12-08T10:09:28Z",
    "local": false
   },
   {
@@ -305,15 +314,6 @@
    "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
    "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à…",
    "date": "2026-12-04T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "7d24d09657d5db1a",
-   "source": "CNIL",
-   "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
-   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
-   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-   "date": "2026-12-03T12:00:00Z",
    "local": false
   },
   {
@@ -368,15 +368,6 @@
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-047/",
    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
    "date": "2026-11-09T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "258b15ab8eb17dfb",
-   "source": "CERT-FR · actualités",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-046 (02 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-046/",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
-   "date": "2026-11-02T00:00:00Z",
    "local": false
   }
  ],
