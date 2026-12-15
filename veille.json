@@ -1,6 +1,96 @@
 {
- "updatedAt": "2026-12-14T21:07:03Z",
+ "updatedAt": "2026-12-15T19:38:45Z",
  "articles": [
+  {
+   "id": "abc3badd56e03be9",
+   "source": "IT-Connect",
+   "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
+   "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
+   "summary": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait. Le post Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux…",
+   "date": "2026-12-15T13:55:00Z",
+   "local": false
+  },
+  {
+   "id": "2b2e96478fc90372",
+   "source": "LeMagIT",
+   "title": "NemesIIS : après les rançongiciels, place au ver",
+   "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
+   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d'elle, avec notamment non pas un mais deux ransomware déployés dans le sillage de son exploitation, ainsi qu'un ver.",
+   "date": "2026-12-15T12:26:00Z",
+   "local": true
+  },
+  {
+   "id": "5163397cbe93eed5",
+   "source": "CNIL",
+   "title": "Rapport social unique",
+   "link": "https://www.cnil.fr/fr/rapport-social-unique",
+   "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL.",
+   "date": "2026-12-15T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "79acdf60b95c501c",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
+   "summary": "Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique.…",
+   "date": "2026-12-15T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "604eb10ca9c3ad14",
+   "source": "Le Monde Informatique",
+   "title": "iLovePDF victime d'une fuite de données après une intrusion",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
+   "summary": "Le service de traitement de fichiers PDF iLovePDF a confirmé un accès non autorisé à une partie de ses systèmes informatiques. Les noms, prénoms et adresses e-mail d'un nombre limité d'utilisateurs ont pu être copiés, tandis que les…",
+   "date": "2026-12-15T10:17:02Z",
+   "local": false
+  },
+  {
+   "id": "d6ed376aaa92fd59",
+   "source": "ZDNet",
+   "title": "Cybersécurité : Red Hat corrige plus de 1 000 failles inconnues pour contrer les menaces liées à l’IA",
+   "link": "https://www.zdnet.fr/actualites/cybersecurite-red-hat-corrige-plus-de-1-000-failles-inconnues-pour-contrer-les-menaces-liees-a-lia-510115.htm#xtor=RSS-1",
+   "summary": "Avec Lightwell, Red Hat et IBM accélèrent la détection et la correction des vulnérabilités non divulguées dans les environnements logiciels d’entreprise. Leur approche vise à sécuriser les applications existantes sans imposer de mises à…",
+   "date": "2026-12-15T10:12:12Z",
+   "local": false
+  },
+  {
+   "id": "e2197115a2259c7f",
+   "source": "Le Monde Informatique",
+   "title": "La cybersécurité reste un point faible des TPE-PME françaises",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
+   "summary": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des…",
+   "date": "2026-12-15T09:24:39Z",
+   "local": false
+  },
+  {
+   "id": "83d65882b7bb541e",
+   "source": "IT-Connect",
+   "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
+   "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
+   "summary": "Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir. Le post L’opération Dystopia frappe le ransomware Akira : plus de 300…",
+   "date": "2026-12-15T06:49:00Z",
+   "local": true
+  },
+  {
+   "id": "b0165090fdaee95e",
+   "source": "IT-Connect",
+   "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
+   "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
+   "summary": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude…",
+   "date": "2026-12-15T06:00:48Z",
+   "local": false
+  },
+  {
+   "id": "bae406fc8744245c",
+   "source": "ZDNet",
+   "title": "De nombreuses agences américaines victimes d'une cyberattaque par IA exploitant une faille de sécurité de Microsoft, ce que l'on sait",
+   "link": "https://www.zdnet.fr/actualites/de-nombreuses-agences-americaines-victimes-dune-cyberattaque-par-ia-exploitant-une-faille-de-securite-de-microsoft-ce-que-lon-sait-510199.htm#xtor=RSS-1",
+   "summary": "Les entreprises de sécurité soupçonnent des pirates informatiques d'avoir utilisé un outil d'intelligence artificielle open source pour obtenir les identifiants de plusieurs organismes, dont la NASA, en seulement 13 heures.",
+   "date": "2026-12-15T04:12:38Z",
+   "local": false
+  },
   {
    "id": "2814f5df3832c6de",
    "source": "IT-Connect",
@@ -74,33 +164,6 @@
    "local": false
   },
   {
-   "id": "c5bc7dd18201e16e",
-   "source": "IT-Connect",
-   "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
-   "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
-   "summary": "Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant. Le post Home Assistant : l’accès à distance coupé suite à des failles critiques…",
-   "date": "2026-12-14T08:05:03Z",
-   "local": false
-  },
-  {
-   "id": "8c2d0f5940f06da1",
-   "source": "Le Monde Informatique",
-   "title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
-   "summary": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense. Selon le Capgemini Research Institute, 85 % des organisations craignent d’être…",
-   "date": "2026-12-14T07:30:00Z",
-   "local": false
-  },
-  {
-   "id": "88e81e9cca2c3b72",
-   "source": "Le Monde Informatique",
-   "title": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
-   "summary": "La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé Microsoft 365, notamment Outlook, Word et Excel, au cours…",
-   "date": "2026-12-14T07:15:00Z",
-   "local": true
-  },
-  {
    "id": "48992336f1223a4e",
    "source": "ZDNet",
    "title": "ESET Home Security Premium : la solution de sécurité est-elle à la hauteur de sa réputation ?",
@@ -128,24 +191,6 @@
    "local": false
   },
   {
-   "id": "17a6132f412235ff",
-   "source": "Le Monde Informatique",
-   "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
-   "summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont concernées par le…",
-   "date": "2026-12-11T14:58:19Z",
-   "local": true
-  },
-  {
-   "id": "28608558c795dc8b",
-   "source": "IT-Connect",
-   "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
-   "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
-   "summary": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des…",
-   "date": "2026-12-11T14:27:05Z",
-   "local": false
-  },
-  {
    "id": "40cd6712b88c1fa8",
    "source": "LeMagIT",
    "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
@@ -153,15 +198,6 @@
    "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
    "date": "2026-12-11T12:35:00Z",
    "local": false
-  },
-  {
-   "id": "3ce1f012efc767f9",
-   "source": "ZDNet",
-   "title": "Députés et sénateurs scellent l'accord sur NIS 2 et DORA",
-   "link": "https://www.zdnet.fr/actualites/deputes-et-senateurs-scellent-laccord-sur-nis-2-et-dora-509987.htm#xtor=RSS-1",
-   "summary": "Bloqué depuis le printemps 2025, le projet de loi cybersécurité a franchi une étape décisive le 10 décembre 2026 avec un accord en commission mixte paritaire. Le compromis encadre les obligations de plus de 15 000 entités sous NIS 2 et…",
-   "date": "2026-12-11T12:12:25Z",
-   "local": true
   },
   {
    "id": "00ae8070d0635707",
@@ -179,15 +215,6 @@
    "link": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026",
    "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
    "date": "2026-12-11T10:28:00Z",
-   "local": false
-  },
-  {
-   "id": "49a40d75b436c8a0",
-   "source": "IT-Connect",
-   "title": "Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement",
-   "link": "https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/",
-   "summary": "Anthropic interdit d'utiliser Claude pour développer de nouvelles attaques contre la cryptographie. Ce qui est bloqué, ce qui reste permis : voici la réponse. Le post Anthropic interdit d’utiliser Claude pour développer de nouvelles…",
-   "date": "2026-12-11T08:31:00Z",
    "local": false
   },
   {
@@ -225,15 +252,6 @@
    "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
    "date": "2026-12-10T12:00:00Z",
    "local": true
-  },
-  {
-   "id": "253f579cbb291389",
-   "source": "ZDNet",
-   "title": "Arnaques, virus, faux sites : Avast Premium Security profite de 60 % de remise",
-   "link": "https://www.zdnet.fr/publicite/arnaques-virus-faux-sites-avast-premium-security-profite-de-60-de-remise-509406.htm#xtor=RSS-1",
-   "summary": "Avec jusqu’à 60 % de réduction la première année, Avast Premium Security renforce la protection des ordinateurs et des mobiles contre les virus, les sites frauduleux et les arnaques en ligne.",
-   "date": "2026-12-10T04:12:41Z",
-   "local": false
   },
   {
    "id": "eda4ea016d9806f8",
@@ -305,15 +323,6 @@
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
    "date": "2026-12-07T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "1cec3f2244a40610",
-   "source": "CNIL",
-   "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
-   "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
-   "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à…",
-   "date": "2026-12-04T12:00:00Z",
    "local": false
   },
   {
