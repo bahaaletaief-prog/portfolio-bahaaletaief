@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-16T09:14:12Z",
+ "updatedAt": "2026-12-16T21:12:51Z",
  "articles": [
+  {
+   "id": "c6c04f58413bb13f",
+   "source": "IT-Connect",
+   "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+   "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+   "summary": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en…",
+   "date": "2026-12-16T16:24:13Z",
+   "local": false
+  },
+  {
+   "id": "beff3ad1c82a3019",
+   "source": "Le Monde Informatique",
+   "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+   "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre…",
+   "date": "2026-12-16T15:18:47Z",
+   "local": false
+  },
   {
    "id": "31c57dc072b38371",
    "source": "CNIL",
@@ -11,12 +29,30 @@
    "local": false
   },
   {
+   "id": "f89a290305b31f2a",
+   "source": "IT-Connect",
+   "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+   "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+   "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui…",
+   "date": "2026-12-16T11:12:00Z",
+   "local": true
+  },
+  {
    "id": "81bb82c0154662d6",
    "source": "Le Monde Informatique",
    "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
    "summary": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins…",
    "date": "2026-12-16T07:30:00Z",
+   "local": false
+  },
+  {
+   "id": "3be65e603855243e",
+   "source": "ZDNet",
+   "title": "Framework exploit_agent : l'autopsie de Stormshield démystifie l'attaque IA 100 % autonome",
+   "link": "https://www.zdnet.fr/actualites/framework-exploit_agent-lautopsie-de-stormshield-demystifie-lattaque-ia-100-autonome-510363.htm#xtor=RSS-1",
+   "summary": "L'équipe Cyber Threat Intelligence de Stormshield a analysé 2 Go de données brutes issues d'un serveur d'attaque piloté par IA. Si près de 60 % des 67 000 sessions ciblaient des domaines français, l'agent n'a généré que dix failles…",
+   "date": "2026-12-16T07:12:58Z",
    "local": false
   },
   {
@@ -38,12 +74,30 @@
    "local": false
   },
   {
+   "id": "e9c015cff09ec67b",
+   "source": "ZDNet",
+   "title": "8 façons dont les agents IA ont transformé nos achats de Noël pendant la Cyber Week",
+   "link": "https://www.zdnet.fr/actualites/8-facons-dont-les-agents-ia-ont-transforme-nos-achats-de-noel-pendant-la-cyber-week-510312.htm#xtor=RSS-1",
+   "summary": "Selon l'étude Cyber Week de Salesforce, les commerçants équipés d'agents IA voient leurs ventes grimper 69 % plus vite. Portée par des assistants comme Grok Bot ou Meta Muse et confirmée par Gartner, cette tendance redéfinit déjà…",
+   "date": "2026-12-16T04:12:45Z",
+   "local": false
+  },
+  {
    "id": "056af69d75eab8e5",
    "source": "LeMagIT",
    "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
    "link": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
    "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
    "date": "2026-12-16T03:42:00Z",
+   "local": false
+  },
+  {
+   "id": "db4f7e3225592c33",
+   "source": "ZDNet",
+   "title": "95 % des entreprises utilisent l'IA, mais seules 10 % disposent des mesures de sécurité nécessaires pour en garantir la sécurité",
+   "link": "https://www.zdnet.fr/actualites/95-des-entreprises-utilisent-lia-mais-seules-10-disposent-des-mesures-de-securite-necessaires-pour-en-garantir-la-securite-510294.htm#xtor=RSS-1",
+   "summary": "Les cyberattaques basées sur l'IA sont en hausse, et les entreprises ne parviennent pas à suivre le rythme, selon un nouveau rapport d'Accenture.",
+   "date": "2026-12-16T01:12:54Z",
    "local": false
   },
   {
@@ -60,7 +114,7 @@
    "source": "LeMagIT",
    "title": "NemesIIS : après les rançongiciels, place au ver",
    "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
-   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d'elle, avec notamment non pas un mais deux ransomware déployés dans le sillage de son exploitation, ainsi qu'un ver.",
+   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
    "date": "2026-12-15T12:26:00Z",
    "local": true
   },
@@ -119,15 +173,6 @@
    "local": true
   },
   {
-   "id": "b0165090fdaee95e",
-   "source": "IT-Connect",
-   "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
-   "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
-   "summary": "Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait. Le post Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude…",
-   "date": "2026-12-15T06:00:48Z",
-   "local": false
-  },
-  {
    "id": "bae406fc8744245c",
    "source": "ZDNet",
    "title": "De nombreuses agences américaines victimes d'une cyberattaque par IA exploitant une faille de sécurité de Microsoft, ce que l'on sait",
@@ -137,30 +182,12 @@
    "local": false
   },
   {
-   "id": "2814f5df3832c6de",
-   "source": "IT-Connect",
-   "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
-   "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
-   "summary": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs…",
-   "date": "2026-12-14T18:13:32Z",
-   "local": false
-  },
-  {
    "id": "1b5379eab33949bd",
    "source": "Le Monde Informatique",
    "title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
    "summary": "Référencée CVE-2026-105519, elle permet notamment de contourner certaines restrictions d'accès aux applications et pourrait conduire à une exécution de code à distance. Les entreprises doivent prioriser les serveurs exposés à Internet.",
    "date": "2026-12-14T14:44:55Z",
-   "local": false
-  },
-  {
-   "id": "46cf9920b68cf93e",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
-   "summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
-   "date": "2026-12-14T14:04:29Z",
    "local": false
   },
   {
@@ -180,24 +207,6 @@
    "summary": "Le 9 décembre 2026, une opération internationale coordonnée par Europol et Eurojust a permis de toucher une partie de l’infrastructure du groupe de rançongiciel Akira, l’un des plus actifs au monde.",
    "date": "2026-12-14T10:25:00Z",
    "local": true
-  },
-  {
-   "id": "48992336f1223a4e",
-   "source": "ZDNet",
-   "title": "ESET Home Security Premium : la solution de sécurité est-elle à la hauteur de sa réputation ?",
-   "link": "https://www.zdnet.fr/publicite/eset-home-security-premium-la-solution-de-securite-est-elle-a-la-hauteur-de-sa-reputation-509382.htm#xtor=RSS-1",
-   "summary": "Antivirus, VPN illimité, protection contre le phishing, sécurisation des paiements en ligne et désormais des conversations avec l’intelligence artificielle… Avec ESET HOME Security Premium, l’éditeur slovaque entend aller bien au-delà de…",
-   "date": "2026-12-14T06:12:11Z",
-   "local": false
-  },
-  {
-   "id": "98f1346f6ff098ee",
-   "source": "ZDNet",
-   "title": "Microsoft publie un correctif de sécurité d'urgence pour les pros suite à une « exploitation active »",
-   "link": "https://www.zdnet.fr/actualites/microsoft-publie-un-correctif-de-securite-durgence-pour-les-pros-suite-a-une-exploitation-active-510079.htm#xtor=RSS-1",
-   "summary": "Une deuxième faille de sécurité a été découverte dans les Services Internet de Windows (IIS), pouvant permettre l'injection de code à distance",
-   "date": "2026-12-14T01:12:55Z",
-   "local": false
   },
   {
    "id": "50dc8b349cbc8430",
@@ -260,15 +269,6 @@
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
    "summary": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un attaquant non authentifié d'exécuter du code arbitraire à distance avec les droits…",
    "date": "2026-12-10T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "376f56b826f79224",
-   "source": "LeMagIT",
-   "title": "NemesIIS : la faille de pré-authentification d’IIS et ASP.NET déjà exploitée en masse",
-   "link": "https://www.lemagit.fr/actualites/366655833/NemesIIS-la-faille-pre-authentification-dIIS-et-ASPNET-deja-exploitee-en-masse",
-   "summary": "Cette vulnérabilité critique affecte IIS et ASP.NET. Présente dans la configuration par défaut, exploitable via une seule requête HTTP non authentifiée, elle permet l’exécution de code à distance.",
-   "date": "2026-12-09T13:39:00Z",
    "local": false
   },
   {
