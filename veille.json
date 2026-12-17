@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-17T15:10:46Z",
+ "updatedAt": "2026-12-17T20:38:02Z",
  "articles": [
+  {
+   "id": "17f864a0e6ab4733",
+   "source": "Le Monde Informatique",
+   "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+   "summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les…",
+   "date": "2026-12-17T16:53:48Z",
+   "local": false
+  },
+  {
+   "id": "8172d18743d387c4",
+   "source": "Le Monde Informatique",
+   "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+   "summary": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions…",
+   "date": "2026-12-17T16:11:48Z",
+   "local": false
+  },
   {
    "id": "6f99cceab84d8856",
    "source": "IT-Connect",
@@ -20,6 +38,15 @@
    "local": false
   },
   {
+   "id": "5c3ce1a81cfaf8d8",
+   "source": "LeMagIT",
+   "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
+   "link": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
+   "summary": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
+   "date": "2026-12-17T12:39:00Z",
+   "local": false
+  },
+  {
    "id": "d5e13d5782d64e39",
    "source": "Le Monde Informatique",
    "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
@@ -35,6 +62,15 @@
    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
    "date": "2026-12-17T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "038a62889888a2d5",
+   "source": "LeMagIT",
+   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
+   "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
+   "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
+   "date": "2026-12-17T11:40:00Z",
    "local": false
   },
   {
@@ -110,15 +146,6 @@
    "local": false
   },
   {
-   "id": "beff3ad1c82a3019",
-   "source": "Le Monde Informatique",
-   "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-   "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre…",
-   "date": "2026-12-16T15:18:47Z",
-   "local": false
-  },
-  {
    "id": "31c57dc072b38371",
    "source": "CNIL",
    "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
@@ -135,15 +162,6 @@
    "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui…",
    "date": "2026-12-16T11:12:00Z",
    "local": true
-  },
-  {
-   "id": "81bb82c0154662d6",
-   "source": "Le Monde Informatique",
-   "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
-   "summary": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins…",
-   "date": "2026-12-16T07:30:00Z",
-   "local": false
   },
   {
    "id": "3be65e603855243e",
@@ -245,30 +263,12 @@
    "local": false
   },
   {
-   "id": "40cd6712b88c1fa8",
-   "source": "LeMagIT",
-   "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
-   "link": "https://www.lemagit.fr/actualites/366655859/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
-   "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
-   "date": "2026-12-11T12:35:00Z",
-   "local": false
-  },
-  {
    "id": "00ae8070d0635707",
    "source": "CNIL",
    "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
    "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
    "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une…",
    "date": "2026-12-11T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "e2cd11d22d2e6082",
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 11 décembre 2026 : encore une semaine redoutablement intense",
-   "link": "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "date": "2026-12-11T10:28:00Z",
    "local": false
   },
   {
