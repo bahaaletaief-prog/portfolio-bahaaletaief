@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T15:06:03Z",
+ "updatedAt": "2026-12-18T20:36:21Z",
  "articles": [
   {
    "id": "b3e22a3f5f81386e",
@@ -26,6 +26,15 @@
    "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
    "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «…",
    "date": "2026-12-18T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "69b00ae56f196a1f",
+   "source": "LeMagIT",
+   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
+   "link": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
+   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
+   "date": "2026-12-18T11:15:00Z",
    "local": false
   },
   {
