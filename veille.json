@@ -1,6 +1,60 @@
 {
- "updatedAt": "2026-12-17T20:38:02Z",
+ "updatedAt": "2026-12-18T15:06:03Z",
  "articles": [
+  {
+   "id": "b3e22a3f5f81386e",
+   "source": "Le Monde Informatique",
+   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+   "summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072…",
+   "date": "2026-12-18T12:03:45Z",
+   "local": false
+  },
+  {
+   "id": "9de8ff2611777296",
+   "source": "CNIL",
+   "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+   "link": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+   "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+   "date": "2026-12-18T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "06b66d76e2448413",
+   "source": "CNIL",
+   "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+   "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+   "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «…",
+   "date": "2026-12-18T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "80a28dc27bac785b",
+   "source": "ZDNet",
+   "title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
+   "link": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
+   "summary": "Au moins quatre équipes de campagne ont été visées par un faux questionnaire usurpant l'identité de journalistes de Libération. Un mode opératoire qui rappelle les MacronLeaks de 2017, alors que l'Anssi ne mobilise que 400 jours-agent —…",
+   "date": "2026-12-18T11:12:31Z",
+   "local": false
+  },
+  {
+   "id": "571d8e02e50323a8",
+   "source": "ZDNet",
+   "title": "Faille critique dans Wallix Bastion : Synacktiv publie un exploit développé avec l'IA",
+   "link": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm#xtor=RSS-1",
+   "summary": "Synacktiv publie l'analyse technique et une preuve de concept, conçue avec l'aide de l'IA, d'une vulnérabilité critique permettant de prendre le contrôle total (root) de la solution de cybersécurité Wallix Bastion sans authentification.…",
+   "date": "2026-12-18T03:12:12Z",
+   "local": false
+  },
+  {
+   "id": "9573f03c572541f1",
+   "source": "CERT-FR · alertes",
+   "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+   "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation…",
+   "date": "2026-12-18T00:00:00Z",
+   "local": false
+  },
   {
    "id": "17f864a0e6ab4733",
    "source": "Le Monde Informatique",
@@ -110,15 +164,6 @@
    "local": false
   },
   {
-   "id": "568b32081cbc021d",
-   "source": "Le Monde Informatique",
-   "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
-   "summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays…",
-   "date": "2026-12-17T07:15:00Z",
-   "local": false
-  },
-  {
    "id": "2e02405169c04eaa",
    "source": "CERT-FR · alertes",
    "title": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
@@ -130,7 +175,7 @@
   {
    "id": "a1a1f392d3eaef1c",
    "source": "CERT-FR · actualités",
-   "title": "Evolution des publications vulnérabilités du CERT FR (17 décembre 2026)",
+   "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
    "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre…",
    "date": "2026-12-17T00:00:00Z",
@@ -227,15 +272,6 @@
    "local": false
   },
   {
-   "id": "bae406fc8744245c",
-   "source": "ZDNet",
-   "title": "De nombreuses agences américaines victimes d'une cyberattaque par IA exploitant une faille de sécurité de Microsoft, ce que l'on sait",
-   "link": "https://www.zdnet.fr/actualites/de-nombreuses-agences-americaines-victimes-dune-cyberattaque-par-ia-exploitant-une-faille-de-securite-de-microsoft-ce-que-lon-sait-510199.htm#xtor=RSS-1",
-   "summary": "Les entreprises de sécurité soupçonnent des pirates informatiques d'avoir utilisé un outil d'intelligence artificielle open source pour obtenir les identifiants de plusieurs organismes, dont la NASA, en seulement 13 heures.",
-   "date": "2026-12-15T04:12:38Z",
-   "local": false
-  },
-  {
    "id": "0b2fa3dfb9f1e5a1",
    "source": "CNIL",
    "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
@@ -245,39 +281,12 @@
    "local": false
   },
   {
-   "id": "679e15b8b79a73b3",
-   "source": "LeMagIT",
-   "title": "Ransomware : Akira frappé par une opération judiciaire internationale",
-   "link": "https://www.lemagit.fr/actualites/366655861/Ransomware-Akira-frappe-par-une-operation-judiciaire-internationale",
-   "summary": "Le 9 décembre 2026, une opération internationale coordonnée par Europol et Eurojust a permis de toucher une partie de l’infrastructure du groupe de rançongiciel Akira, l’un des plus actifs au monde.",
-   "date": "2026-12-14T10:25:00Z",
-   "local": true
-  },
-  {
    "id": "50dc8b349cbc8430",
    "source": "CERT-FR · actualités",
    "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
    "date": "2026-12-14T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "00ae8070d0635707",
-   "source": "CNIL",
-   "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
-   "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
-   "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une…",
-   "date": "2026-12-11T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "e2e34349e868a319",
-   "source": "CNIL",
-   "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
-   "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
-   "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
-   "date": "2026-12-10T12:00:00Z",
    "local": false
   },
   {
@@ -323,15 +332,6 @@
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
    "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
    "date": "2026-12-07T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "bfd50a168a4031ed",
-   "source": "CERT-FR · alertes",
-   "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-   "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business…",
-   "date": "2026-12-02T00:00:00Z",
    "local": false
   },
   {
