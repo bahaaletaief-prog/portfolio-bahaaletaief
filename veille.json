@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:36:21Z",
+ "updatedAt": "2026-12-19T14:18:52Z",
  "articles": [
   {
    "id": "b3e22a3f5f81386e",
@@ -251,15 +251,6 @@
    "link": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
    "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
    "date": "2026-12-16T03:42:00Z",
-   "local": false
-  },
-  {
-   "id": "db4f7e3225592c33",
-   "source": "ZDNet",
-   "title": "95 % des entreprises utilisent l'IA, mais seules 10 % disposent des mesures de sécurité nécessaires pour en garantir la sécurité",
-   "link": "https://www.zdnet.fr/actualites/95-des-entreprises-utilisent-lia-mais-seules-10-disposent-des-mesures-de-securite-necessaires-pour-en-garantir-la-securite-510294.htm#xtor=RSS-1",
-   "summary": "Les cyberattaques basées sur l'IA sont en hausse, et les entreprises ne parviennent pas à suivre le rythme, selon un nouveau rapport d'Accenture.",
-   "date": "2026-12-16T01:12:54Z",
    "local": false
   },
   {
