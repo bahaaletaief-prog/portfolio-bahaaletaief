@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-19T14:18:52Z",
+ "updatedAt": "2026-12-19T23:10:12Z",
  "articles": [
+  {
+   "id": "0d17c5bb237e30e2",
+   "source": "ZDNet",
+   "title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
+   "link": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
+   "summary": "Neuf personnes ont été mises en examen après la cyberattaque visant le Crédit mutuel Arkéa. L'enquête judiciaire révèle un préjudice de 220 millions d'euros blanchis vers la crypto Monero, plus du double de la première estimation, et une…",
+   "date": "2026-12-19T11:12:50Z",
+   "local": false
+  },
   {
    "id": "b3e22a3f5f81386e",
    "source": "Le Monde Informatique",
@@ -233,15 +242,6 @@
    "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
    "summary": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires. Le post NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs…",
    "date": "2026-12-16T06:58:00Z",
-   "local": false
-  },
-  {
-   "id": "e9c015cff09ec67b",
-   "source": "ZDNet",
-   "title": "8 façons dont les agents IA ont transformé nos achats de Noël pendant la Cyber Week",
-   "link": "https://www.zdnet.fr/actualites/8-facons-dont-les-agents-ia-ont-transforme-nos-achats-de-noel-pendant-la-cyber-week-510312.htm#xtor=RSS-1",
-   "summary": "Selon l'étude Cyber Week de Salesforce, les commerçants équipés d'agents IA voient leurs ventes grimper 69 % plus vite. Portée par des assistants comme Grok Bot ou Meta Muse et confirmée par Gartner, cette tendance redéfinit déjà…",
-   "date": "2026-12-16T04:12:45Z",
    "local": false
   },
   {
