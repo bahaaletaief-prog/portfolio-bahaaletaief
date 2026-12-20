@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T23:10:12Z",
+ "updatedAt": "2026-12-20T20:09:12Z",
  "articles": [
   {
    "id": "0d17c5bb237e30e2",
@@ -225,15 +225,6 @@
    "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui…",
    "date": "2026-12-16T11:12:00Z",
    "local": true
-  },
-  {
-   "id": "3be65e603855243e",
-   "source": "ZDNet",
-   "title": "Framework exploit_agent : l'autopsie de Stormshield démystifie l'attaque IA 100 % autonome",
-   "link": "https://www.zdnet.fr/actualites/framework-exploit_agent-lautopsie-de-stormshield-demystifie-lattaque-ia-100-autonome-510363.htm#xtor=RSS-1",
-   "summary": "L'équipe Cyber Threat Intelligence de Stormshield a analysé 2 Go de données brutes issues d'un serveur d'attaque piloté par IA. Si près de 60 % des 67 000 sessions ciblaient des domaines français, l'agent n'a généré que dix failles…",
-   "date": "2026-12-16T07:12:58Z",
-   "local": false
   },
   {
    "id": "cef2cc5026ee8a77",
