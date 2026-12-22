@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-22T11:45:03Z",
+ "updatedAt": "2026-12-22T19:26:01Z",
  "articles": [
+  {
+   "id": "e4597385c0a83cef",
+   "source": "IT-Connect",
+   "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
+   "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+   "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle…",
+   "date": "2026-12-22T16:15:00Z",
+   "local": false
+  },
+  {
+   "id": "7e2e0254ca674a37",
+   "source": "IT-Connect",
+   "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
+   "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+   "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée. Le post iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde…",
+   "date": "2026-12-22T15:30:27Z",
+   "local": false
+  },
   {
    "id": "bafacb3262f92444",
    "source": "ZDNet",
@@ -38,6 +56,24 @@
    "local": false
   },
   {
+   "id": "bd111613aa7200e6",
+   "source": "ZDNet",
+   "title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
+   "link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
+   "summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber. Nathalie Granier, psychologue spécialisée en psychologie sociale et cognitive chez Login Sécurité (groupe Constellation),…",
+   "date": "2026-12-22T05:12:18Z",
+   "local": false
+  },
+  {
+   "id": "7189ad1ce0ac66de",
+   "source": "ZDNet",
+   "title": "Attaques agentiques : l’une des meilleures parades, la coupure",
+   "link": "https://www.zdnet.fr/actualites/attaques-agentiques-lune-des-meilleurs-parades-la-coupure-510762.htm#xtor=RSS-1",
+   "summary": "Face aux cyberattaques dopées à l’IA comme Artex ou la faille NemesIIS, l’Anssi et le C4 recommandent désormais l’isolation sans délai d’internet.",
+   "date": "2026-12-22T02:12:20Z",
+   "local": false
+  },
+  {
    "id": "9730e27eeba40c06",
    "source": "IT-Connect",
    "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
@@ -56,15 +92,6 @@
    "local": false
   },
   {
-   "id": "4cf432ab392fec64",
-   "source": "IT-Connect",
-   "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-   "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-   "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir. Le post Keycloak : la faille critique CVE-2026-127227 serait exploitée pour…",
-   "date": "2026-12-21T17:30:53Z",
-   "local": false
-  },
-  {
    "id": "5b34141287386e8b",
    "source": "Le Monde Informatique",
    "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
@@ -80,6 +107,15 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
    "summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
    "date": "2026-12-21T15:31:28Z",
+   "local": false
+  },
+  {
+   "id": "c1ca686b2a410c7e",
+   "source": "LeMagIT",
+   "title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
+   "link": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
+   "summary": "La triste litanie des vulnérabilités critiques exploitées dans le cadre de cyberattaques se poursuit, avec quatre nouvelles d'entres elles.",
+   "date": "2026-12-21T12:44:00Z",
    "local": false
   },
   {
@@ -128,24 +164,6 @@
    "local": false
   },
   {
-   "id": "a8d5ed3e1fc7609b",
-   "source": "ZDNet",
-   "title": "Bruno Durand, Sophos : La fiabilité des fournisseurs de cybersécurité doit devenir une priorité pour les entreprises",
-   "link": "https://www.zdnet.fr/tribune/bruno-durand-sophos-la-fiabilite-des-fournisseurs-de-cybersecurite-doit-devenir-une-priorite-pour-les-entreprises-509988.htm#xtor=RSS-1",
-   "summary": "Accès privilégiés, maintenance à distance, obligations issues de NIS2 : confier sa cybersécurité à un prestataire engage bien plus que l'informatique. Bruno Durand, vice-président des Ventes Europe du Sud chez Sophos, plaide pour des…",
-   "date": "2026-12-21T05:12:55Z",
-   "local": true
-  },
-  {
-   "id": "0d17c5bb237e30e2",
-   "source": "ZDNet",
-   "title": "Piratage au Crédit mutuel Arkéa, 220 millions d'euros volés sur cinq mois",
-   "link": "https://www.zdnet.fr/actualites/piratage-au-credit-mutuel-arkea-220-millions-deuros-voles-sur-cinq-mois-510588.htm#xtor=RSS-1",
-   "summary": "Neuf personnes ont été mises en examen après la cyberattaque visant le Crédit mutuel Arkéa. L'enquête judiciaire révèle un préjudice de 220 millions d'euros blanchis vers la crypto Monero, plus du double de la première estimation, et une…",
-   "date": "2026-12-19T11:12:50Z",
-   "local": false
-  },
-  {
    "id": "b3e22a3f5f81386e",
    "source": "Le Monde Informatique",
    "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
@@ -191,15 +209,6 @@
    "local": false
   },
   {
-   "id": "6f99cceab84d8856",
-   "source": "IT-Connect",
-   "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-   "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-   "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des…",
-   "date": "2026-12-17T15:08:21Z",
-   "local": false
-  },
-  {
    "id": "5c3ce1a81cfaf8d8",
    "source": "LeMagIT",
    "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
@@ -224,15 +233,6 @@
    "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
    "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
    "date": "2026-12-17T11:40:00Z",
-   "local": false
-  },
-  {
-   "id": "489c3a872b5387d6",
-   "source": "IT-Connect",
-   "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-   "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-   "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA avant de les…",
-   "date": "2026-12-17T08:15:00Z",
    "local": false
   },
   {
@@ -261,24 +261,6 @@
    "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000 téléchargements et un…",
    "date": "2026-12-16T12:00:00Z",
    "local": false
-  },
-  {
-   "id": "056af69d75eab8e5",
-   "source": "LeMagIT",
-   "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
-   "link": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
-   "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
-   "date": "2026-12-16T03:42:00Z",
-   "local": false
-  },
-  {
-   "id": "2b2e96478fc90372",
-   "source": "LeMagIT",
-   "title": "NemesIIS : après les rançongiciels, place au ver",
-   "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
-   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
-   "date": "2026-12-15T12:26:00Z",
-   "local": true
   },
   {
    "id": "5163397cbe93eed5",
