@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-22T02:12:35Z",
+ "updatedAt": "2026-12-22T11:45:03Z",
  "articles": [
+  {
+   "id": "bafacb3262f92444",
+   "source": "ZDNet",
+   "title": "Apple publie iOS 27.3.1 contre une faille exploitée, les flottes MDM en alerte",
+   "link": "https://www.zdnet.fr/actualites/apple-publie-ios-27-3-1-contre-une-faille-exploitee-les-flottes-mdm-en-alerte-510735.htm#xtor=RSS-1",
+   "summary": "Apple a déployé en urgence iOS 27.3.1 et iPadOS 27.3.1 pour colmater la vulnérabilité CVE-2026-145459 dans MobileBackup, déjà exploitée dans une attaque ciblée. Problème pour les entreprises, les correctifs publiés pour iOS 18 et iPadOS…",
+   "date": "2026-12-22T12:12:07Z",
+   "local": false
+  },
+  {
+   "id": "af0348ccfa7791f4",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
+   "summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet. Elles préconisent également…",
+   "date": "2026-12-22T10:49:57Z",
+   "local": false
+  },
+  {
+   "id": "176dab75a0330437",
+   "source": "Le Monde Informatique",
+   "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+   "summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
+   "date": "2026-12-22T09:14:46Z",
+   "local": false
+  },
+  {
+   "id": "d69983d02c848baf",
+   "source": "IT-Connect",
+   "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
+   "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
+   "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une…",
+   "date": "2026-12-22T07:13:00Z",
+   "local": false
+  },
   {
    "id": "9730e27eeba40c06",
    "source": "IT-Connect",
@@ -49,7 +85,7 @@
   {
    "id": "f7e4f9e03e2cc2e6",
    "source": "CNIL",
-   "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+   "title": "Certification « Sous-traitant RGPD » : le futur label européen de confiance",
    "link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
    "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne,…",
    "date": "2026-12-21T12:00:00Z",
@@ -146,39 +182,12 @@
    "local": false
   },
   {
-   "id": "80a28dc27bac785b",
-   "source": "ZDNet",
-   "title": "Présidentielle 2027, le phishing vise les candidats comme lors des MacronLeaks",
-   "link": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
-   "summary": "Au moins quatre équipes de campagne ont été visées par un faux questionnaire usurpant l'identité de journalistes de Libération. Un mode opératoire qui rappelle les MacronLeaks de 2017, alors que l'Anssi ne mobilise que 400 jours-agent —…",
-   "date": "2026-12-18T11:12:31Z",
-   "local": false
-  },
-  {
    "id": "9573f03c572541f1",
    "source": "CERT-FR · alertes",
    "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
    "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation…",
    "date": "2026-12-18T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "17f864a0e6ab4733",
-   "source": "Le Monde Informatique",
-   "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-   "summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les…",
-   "date": "2026-12-17T16:53:48Z",
-   "local": false
-  },
-  {
-   "id": "8172d18743d387c4",
-   "source": "Le Monde Informatique",
-   "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
-   "summary": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions…",
-   "date": "2026-12-17T16:11:48Z",
    "local": false
   },
   {
@@ -224,15 +233,6 @@
    "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
    "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post SkillSpector : auditer la sécurité des skills de vos agents IA avant de les…",
    "date": "2026-12-17T08:15:00Z",
-   "local": false
-  },
-  {
-   "id": "8b01381e166af2a8",
-   "source": "IT-Connect",
-   "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-   "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
-   "summary": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger. Le post Oracle24Shell : cette faille vieille de 24 ans permet de prendre le…",
-   "date": "2026-12-17T08:10:28Z",
    "local": false
   },
   {
