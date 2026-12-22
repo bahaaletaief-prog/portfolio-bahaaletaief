@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-21T17:58:24Z",
+ "updatedAt": "2026-12-22T02:12:35Z",
  "articles": [
+  {
+   "id": "9730e27eeba40c06",
+   "source": "IT-Connect",
+   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+   "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+   "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été…",
+   "date": "2026-12-21T22:34:02Z",
+   "local": false
+  },
+  {
+   "id": "e084aba5dd12fee6",
+   "source": "IT-Connect",
+   "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+   "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+   "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans…",
+   "date": "2026-12-21T19:07:00Z",
+   "local": false
+  },
   {
    "id": "4cf432ab392fec64",
    "source": "IT-Connect",
@@ -65,6 +83,15 @@
    "local": false
   },
   {
+   "id": "9249658412def867",
+   "source": "ZDNet",
+   "title": "Cryptographie : l’Anssi revoit encore ses recommandations",
+   "link": "https://www.zdnet.fr/actualites/cryptographie-lanssi-revoit-encore-ses-recommandations-510615.htm#xtor=RSS-1",
+   "summary": "L’agence de cybersécurité française plaide pour au moins une augmentation de la taille des clés pour les courbes elliptiques et le RSA.",
+   "date": "2026-12-21T08:12:46Z",
+   "local": false
+  },
+  {
    "id": "a8d5ed3e1fc7609b",
    "source": "ZDNet",
    "title": "Bruno Durand, Sophos : La fiabilité des fournisseurs de cybersécurité doit devenir une priorité pour les entreprises",
@@ -125,15 +152,6 @@
    "link": "https://www.zdnet.fr/actualites/presidentielle-2027-le-phishing-vise-les-candidats-comme-lors-des-macronleaks-510465.htm#xtor=RSS-1",
    "summary": "Au moins quatre équipes de campagne ont été visées par un faux questionnaire usurpant l'identité de journalistes de Libération. Un mode opératoire qui rappelle les MacronLeaks de 2017, alors que l'Anssi ne mobilise que 400 jours-agent —…",
    "date": "2026-12-18T11:12:31Z",
-   "local": false
-  },
-  {
-   "id": "571d8e02e50323a8",
-   "source": "ZDNet",
-   "title": "Faille critique dans Wallix Bastion : Synacktiv publie un exploit développé avec l'IA",
-   "link": "https://www.zdnet.fr/actualites/faille-critique-dans-wallix-bastion-synacktiv-publie-un-exploit-developpe-avec-lia-510546.htm#xtor=RSS-1",
-   "summary": "Synacktiv publie l'analyse technique et une preuve de concept, conçue avec l'aide de l'IA, d'une vulnérabilité critique permettant de prendre le contrôle total (root) de la solution de cybersécurité Wallix Bastion sans authentification.…",
-   "date": "2026-12-18T03:12:12Z",
    "local": false
   },
   {
@@ -236,15 +254,6 @@
    "local": false
   },
   {
-   "id": "c6c04f58413bb13f",
-   "source": "IT-Connect",
-   "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
-   "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
-   "summary": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027. Le post Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en…",
-   "date": "2026-12-16T16:24:13Z",
-   "local": false
-  },
-  {
    "id": "31c57dc072b38371",
    "source": "CNIL",
    "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
@@ -254,15 +263,6 @@
    "local": false
   },
   {
-   "id": "f89a290305b31f2a",
-   "source": "IT-Connect",
-   "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
-   "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
-   "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel. Le post NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui…",
-   "date": "2026-12-16T11:12:00Z",
-   "local": true
-  },
-  {
    "id": "056af69d75eab8e5",
    "source": "LeMagIT",
    "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
@@ -270,6 +270,15 @@
    "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
    "date": "2026-12-16T03:42:00Z",
    "local": false
+  },
+  {
+   "id": "2b2e96478fc90372",
+   "source": "LeMagIT",
+   "title": "NemesIIS : après les rançongiciels, place au ver",
+   "link": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
+   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
+   "date": "2026-12-15T12:26:00Z",
+   "local": true
   },
   {
    "id": "5163397cbe93eed5",
