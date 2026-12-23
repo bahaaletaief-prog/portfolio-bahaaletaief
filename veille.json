@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-22T19:26:01Z",
+ "updatedAt": "2026-12-23T00:33:20Z",
  "articles": [
+  {
+   "id": "4f3ec8099abac23c",
+   "source": "IT-Connect",
+   "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+   "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+   "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le…",
+   "date": "2026-12-22T23:15:02Z",
+   "local": false
+  },
+  {
+   "id": "0e9d0b6b0670693b",
+   "source": "IT-Connect",
+   "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+   "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+   "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une…",
+   "date": "2026-12-22T21:59:00Z",
+   "local": false
+  },
   {
    "id": "e4597385c0a83cef",
    "source": "IT-Connect",
@@ -80,15 +98,6 @@
    "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
    "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été…",
    "date": "2026-12-21T22:34:02Z",
-   "local": false
-  },
-  {
-   "id": "e084aba5dd12fee6",
-   "source": "IT-Connect",
-   "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
-   "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
-   "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné. Le post Apache et mod_php : deux failles critiques vieilles de plus de 20 ans…",
-   "date": "2026-12-21T19:07:00Z",
    "local": false
   },
   {
