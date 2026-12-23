@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-23T00:33:20Z",
+ "updatedAt": "2026-12-23T11:36:54Z",
  "articles": [
+  {
+   "id": "b7290aed196adc0a",
+   "source": "ZDNet",
+   "title": "ZD Tech : Google et OpenAI perdent leurs experts sécurité, devez-vous vous inquiéter ?",
+   "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
+   "summary": "Après les départs de David Robinson et Caitlin Kalinowski chez OpenAI, Google perd Neel Nanda, responsable de l'interprétabilité. Entre modèles opaques et contrats avec le Pentagone, les DSI et CTO doivent désormais imposer des garde-fous…",
+   "date": "2026-12-23T08:12:34Z",
+   "local": false
+  },
+  {
+   "id": "24e7fdde2de3f2e2",
+   "source": "IT-Connect",
+   "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+   "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+   "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages,…",
+   "date": "2026-12-23T05:00:00Z",
+   "local": false
+  },
   {
    "id": "4f3ec8099abac23c",
    "source": "IT-Connect",
@@ -65,15 +83,6 @@
    "local": false
   },
   {
-   "id": "d69983d02c848baf",
-   "source": "IT-Connect",
-   "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
-   "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
-   "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une…",
-   "date": "2026-12-22T07:13:00Z",
-   "local": false
-  },
-  {
    "id": "bd111613aa7200e6",
    "source": "ZDNet",
    "title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
@@ -89,15 +98,6 @@
    "link": "https://www.zdnet.fr/actualites/attaques-agentiques-lune-des-meilleurs-parades-la-coupure-510762.htm#xtor=RSS-1",
    "summary": "Face aux cyberattaques dopées à l’IA comme Artex ou la faille NemesIIS, l’Anssi et le C4 recommandent désormais l’isolation sans délai d’internet.",
    "date": "2026-12-22T02:12:20Z",
-   "local": false
-  },
-  {
-   "id": "9730e27eeba40c06",
-   "source": "IT-Connect",
-   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
-   "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
-   "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source. Le post GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source a été…",
-   "date": "2026-12-21T22:34:02Z",
    "local": false
   },
   {
@@ -161,15 +161,6 @@
    "link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
    "summary": "Pour le patron de Microsoft, l'IA fait basculer la cybersécurité en faveur des attaquants. Il réclame un accès prioritaire des défenseurs aux modèles les plus puissants, une défense facturée au coût du calcul et des infrastructures…",
    "date": "2026-12-21T08:12:54Z",
-   "local": false
-  },
-  {
-   "id": "9249658412def867",
-   "source": "ZDNet",
-   "title": "Cryptographie : l’Anssi revoit encore ses recommandations",
-   "link": "https://www.zdnet.fr/actualites/cryptographie-lanssi-revoit-encore-ses-recommandations-510615.htm#xtor=RSS-1",
-   "summary": "L’agence de cybersécurité française plaide pour au moins une augmentation de la taille des clés pour les courbes elliptiques et le RSA.",
-   "date": "2026-12-21T08:12:46Z",
    "local": false
   },
   {
