@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-23T11:36:54Z",
+ "updatedAt": "2026-12-23T19:07:00Z",
  "articles": [
+  {
+   "id": "1c894341ab7984d7",
+   "source": "IT-Connect",
+   "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+   "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+   "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans a été…",
+   "date": "2026-12-23T18:20:00Z",
+   "local": false
+  },
+  {
+   "id": "d6816bb764d7f27e",
+   "source": "LeMagIT",
+   "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
+   "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
+   "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
+   "date": "2026-12-23T11:47:00Z",
+   "local": false
+  },
   {
    "id": "b7290aed196adc0a",
    "source": "ZDNet",
@@ -8,6 +26,15 @@
    "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
    "summary": "Après les départs de David Robinson et Caitlin Kalinowski chez OpenAI, Google perd Neel Nanda, responsable de l'interprétabilité. Entre modèles opaques et contrats avec le Pentagone, les DSI et CTO doivent désormais imposer des garde-fous…",
    "date": "2026-12-23T08:12:34Z",
+   "local": false
+  },
+  {
+   "id": "c0c97dfbaea11078",
+   "source": "ZDNet",
+   "title": "Les 4 compétences indispensables aux pros de la sécurité alors que l'IA bouleverse les descriptions de poste",
+   "link": "https://www.zdnet.fr/actualites/les-4-competences-indispensables-aux-pros-de-la-securite-alors-que-lia-bouleverse-les-descriptions-de-poste-509808.htm#xtor=RSS-1",
+   "summary": "Réussir dans le domaine de la cybersécurité n'a jamais été facile. Mais l'IA rend la tâche encore plus ardue. Voici comment lancer votre carrière, d'après une nouvelle étude.",
+   "date": "2026-12-23T07:12:51Z",
    "local": false
   },
   {
@@ -44,15 +71,6 @@
    "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
    "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle…",
    "date": "2026-12-22T16:15:00Z",
-   "local": false
-  },
-  {
-   "id": "7e2e0254ca674a37",
-   "source": "IT-Connect",
-   "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
-   "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
-   "summary": "Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée. Le post iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde…",
-   "date": "2026-12-22T15:30:27Z",
    "local": false
   },
   {
@@ -146,21 +164,12 @@
    "local": false
   },
   {
-   "id": "76e83ac6b7e44d94",
+   "id": "9249658412def867",
    "source": "ZDNet",
-   "title": "Cyberattaque au Crédit mutuel Arkéa : pourquoi le parquet de Paris rétropédale sur les 220 millions d'euros volés",
-   "link": "https://www.zdnet.fr/actualites/cyberattaque-au-credit-mutuel-arkea-pourquoi-le-parquet-de-paris-retropedale-sur-les-220-millions-deuros-voles-510632.htm#xtor=RSS-1",
-   "summary": "Le parquet de Paris fait marche arrière et juge ce montant incertain. Ce rétropédalage ne remet pas en cause la durée critique de la compromission.",
-   "date": "2026-12-21T09:12:40Z",
-   "local": false
-  },
-  {
-   "id": "6ad4eed1dcb2d3ea",
-   "source": "ZDNet",
-   "title": "Satya Nadella (Microsoft) : l'IA brise l'équilibre de la cybersécurité, la défense doit être repensée",
-   "link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
-   "summary": "Pour le patron de Microsoft, l'IA fait basculer la cybersécurité en faveur des attaquants. Il réclame un accès prioritaire des défenseurs aux modèles les plus puissants, une défense facturée au coût du calcul et des infrastructures…",
-   "date": "2026-12-21T08:12:54Z",
+   "title": "Cryptographie : l’Anssi revoit encore ses recommandations",
+   "link": "https://www.zdnet.fr/actualites/cryptographie-lanssi-revoit-encore-ses-recommandations-510615.htm#xtor=RSS-1",
+   "summary": "L’agence de cybersécurité française plaide pour au moins une augmentation de la taille des clés pour les courbes elliptiques et le RSA.",
+   "date": "2026-12-21T08:12:46Z",
    "local": false
   },
   {
@@ -224,15 +233,6 @@
    "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
    "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9 h 30 avec l’ordre du jour suivant :",
    "date": "2026-12-17T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "038a62889888a2d5",
-   "source": "LeMagIT",
-   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
-   "link": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
-   "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
-   "date": "2026-12-17T11:40:00Z",
    "local": false
   },
   {
