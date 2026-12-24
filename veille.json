@@ -1,6 +1,33 @@
 {
- "updatedAt": "2026-12-23T19:07:00Z",
+ "updatedAt": "2026-12-24T11:40:07Z",
  "articles": [
+  {
+   "id": "537bdb56ebea4586",
+   "source": "ZDNet",
+   "title": "Ces piratages de 2026 dont on se souviendra",
+   "link": "https://www.zdnet.fr/actualites/ces-piratages-de-2026-dont-on-se-souviendra-510873.htm#xtor=RSS-1",
+   "summary": "Cette année, le traditionnel bilan des attaques informatiques a un goût de changement d’époque.",
+   "date": "2026-12-24T11:12:01Z",
+   "local": false
+  },
+  {
+   "id": "3d6942c3264864a0",
+   "source": "ZDNet",
+   "title": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
+   "link": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
+   "summary": "En 20 minutes, un étudiant de Stanford a reconstitué 90 % de documents déchiquetés de l'affaire Epstein grâce à GPT 6.3 Astra d'OpenAI. Si la détection de codes PIN par vidéo reste contestée par The Verge, les entreprises doivent déjà…",
+   "date": "2026-12-24T08:12:46Z",
+   "local": false
+  },
+  {
+   "id": "276ba8048c9cd2f9",
+   "source": "Le Monde Informatique",
+   "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+   "summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal…",
+   "date": "2026-12-24T08:00:00Z",
+   "local": false
+  },
   {
    "id": "1c894341ab7984d7",
    "source": "IT-Connect",
@@ -65,15 +92,6 @@
    "local": false
   },
   {
-   "id": "e4597385c0a83cef",
-   "source": "IT-Connect",
-   "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
-   "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
-   "summary": "Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel. Le post OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle…",
-   "date": "2026-12-22T16:15:00Z",
-   "local": false
-  },
-  {
    "id": "bafacb3262f92444",
    "source": "ZDNet",
    "title": "Apple publie iOS 27.3.1 contre une faille exploitée, les flottes MDM en alerte",
@@ -107,15 +125,6 @@
    "link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
    "summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber. Nathalie Granier, psychologue spécialisée en psychologie sociale et cognitive chez Login Sécurité (groupe Constellation),…",
    "date": "2026-12-22T05:12:18Z",
-   "local": false
-  },
-  {
-   "id": "7189ad1ce0ac66de",
-   "source": "ZDNet",
-   "title": "Attaques agentiques : l’une des meilleures parades, la coupure",
-   "link": "https://www.zdnet.fr/actualites/attaques-agentiques-lune-des-meilleurs-parades-la-coupure-510762.htm#xtor=RSS-1",
-   "summary": "Face aux cyberattaques dopées à l’IA comme Artex ou la faille NemesIIS, l’Anssi et le C4 recommandent désormais l’isolation sans délai d’internet.",
-   "date": "2026-12-22T02:12:20Z",
    "local": false
   },
   {
@@ -161,24 +170,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
    "summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à…",
    "date": "2026-12-21T10:41:09Z",
-   "local": false
-  },
-  {
-   "id": "9249658412def867",
-   "source": "ZDNet",
-   "title": "Cryptographie : l’Anssi revoit encore ses recommandations",
-   "link": "https://www.zdnet.fr/actualites/cryptographie-lanssi-revoit-encore-ses-recommandations-510615.htm#xtor=RSS-1",
-   "summary": "L’agence de cybersécurité française plaide pour au moins une augmentation de la taille des clés pour les courbes elliptiques et le RSA.",
-   "date": "2026-12-21T08:12:46Z",
-   "local": false
-  },
-  {
-   "id": "b3e22a3f5f81386e",
-   "source": "Le Monde Informatique",
-   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
-   "summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072…",
-   "date": "2026-12-18T12:03:45Z",
    "local": false
   },
   {
