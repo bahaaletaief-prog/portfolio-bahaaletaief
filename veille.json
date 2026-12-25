@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-24T18:54:34Z",
+ "updatedAt": "2026-12-25T11:38:01Z",
  "articles": [
+  {
+   "id": "696cb3bbdef53a08",
+   "source": "ZDNet",
+   "title": "Sécurité pratique : utilisateurs des clés de sécurité YubiKey, vérifiez un point précis !",
+   "link": "https://www.zdnet.fr/pratique/securite-pratique-utilisateurs-des-cles-de-securite-yubikey-verifiez-un-point-precis-510980.htm#xtor=RSS-1",
+   "summary": "Les produits de cette marque sont une excellente solution de protection contre le phishing. Mais saviez-vous que leur micrologiciel ne peut pas être mis à jour ? Si votre modèle date et que vous vous en servez pour accéder à beaucoup de…",
+   "date": "2026-12-25T01:12:07Z",
+   "local": false
+  },
   {
    "id": "3c227952aeebfb16",
    "source": "Le Monde Informatique",
@@ -134,15 +143,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
    "summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
    "date": "2026-12-22T09:14:46Z",
-   "local": false
-  },
-  {
-   "id": "bd111613aa7200e6",
-   "source": "ZDNet",
-   "title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
-   "link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
-   "summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber. Nathalie Granier, psychologue spécialisée en psychologie sociale et cognitive chez Login Sécurité (groupe Constellation),…",
-   "date": "2026-12-22T05:12:18Z",
    "local": false
   },
   {
