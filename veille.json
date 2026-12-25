@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-25T11:38:01Z",
+ "updatedAt": "2026-12-25T18:48:59Z",
  "articles": [
+  {
+   "id": "179c2b692d23d073",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+   "summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à…",
+   "date": "2026-12-25T15:27:38Z",
+   "local": true
+  },
   {
    "id": "696cb3bbdef53a08",
    "source": "ZDNet",
@@ -119,15 +128,6 @@
    "local": false
   },
   {
-   "id": "bafacb3262f92444",
-   "source": "ZDNet",
-   "title": "Apple publie iOS 27.3.1 contre une faille exploitée, les flottes MDM en alerte",
-   "link": "https://www.zdnet.fr/actualites/apple-publie-ios-27-3-1-contre-une-faille-exploitee-les-flottes-mdm-en-alerte-510735.htm#xtor=RSS-1",
-   "summary": "Apple a déployé en urgence iOS 27.3.1 et iPadOS 27.3.1 pour colmater la vulnérabilité CVE-2026-145459 dans MobileBackup, déjà exploitée dans une attaque ciblée. Problème pour les entreprises, les correctifs publiés pour iOS 18 et iPadOS…",
-   "date": "2026-12-22T12:12:07Z",
-   "local": false
-  },
-  {
    "id": "af0348ccfa7791f4",
    "source": "Le Monde Informatique",
    "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
@@ -146,21 +146,21 @@
    "local": false
   },
   {
+   "id": "bd111613aa7200e6",
+   "source": "ZDNet",
+   "title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
+   "link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
+   "summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber. Nathalie Granier, psychologue spécialisée en psychologie sociale et cognitive chez Login Sécurité (groupe Constellation),…",
+   "date": "2026-12-22T05:12:18Z",
+   "local": false
+  },
+  {
    "id": "5b34141287386e8b",
    "source": "Le Monde Informatique",
    "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
    "summary": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des…",
    "date": "2026-12-21T16:00:57Z",
-   "local": false
-  },
-  {
-   "id": "788cbf3ead470102",
-   "source": "Le Monde Informatique",
-   "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
-   "summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
-   "date": "2026-12-21T15:31:28Z",
    "local": false
   },
   {
