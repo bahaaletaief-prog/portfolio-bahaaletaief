@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T20:11:38Z",
+ "updatedAt": "2026-12-26T23:44:52Z",
  "articles": [
   {
    "id": "8662955b0b5a47d5",
@@ -143,15 +143,6 @@
    "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
    "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le…",
    "date": "2026-12-22T23:15:02Z",
-   "local": false
-  },
-  {
-   "id": "0e9d0b6b0670693b",
-   "source": "IT-Connect",
-   "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
-   "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
-   "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait. Le post CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une…",
-   "date": "2026-12-22T21:59:00Z",
    "local": false
   },
   {
