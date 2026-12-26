@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-25T18:48:59Z",
+ "updatedAt": "2026-12-26T14:57:51Z",
  "articles": [
+  {
+   "id": "5a033fe52338eff4",
+   "source": "IT-Connect",
+   "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+   "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+   "summary": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027. Le post Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6…",
+   "date": "2026-12-26T07:00:00Z",
+   "local": false
+  },
+  {
+   "id": "285ebfe2b790930e",
+   "source": "ZDNet",
+   "title": "Sécurité, autonomie, performances : 5 fonctions natives de Samsung One UI à activer sur vos Galaxy",
+   "link": "https://www.zdnet.fr/pratique/securite-autonomie-performances-5-fonctions-natives-de-samsung-one-ui-a-activer-sur-vos-galaxy-510913.htm#xtor=RSS-1",
+   "summary": "Cinq réglages gratuits cachés dans Maintenance de l’appareil (One UI) permettent d’améliorer l’autonomie, les performances et la sécurité de votre Samsung Galaxy en moins d’une minute chacun.",
+   "date": "2026-12-26T03:12:42Z",
+   "local": false
+  },
   {
    "id": "179c2b692d23d073",
    "source": "Le Monde Informatique",
@@ -143,15 +161,6 @@
    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
    "summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
    "date": "2026-12-22T09:14:46Z",
-   "local": false
-  },
-  {
-   "id": "bd111613aa7200e6",
-   "source": "ZDNet",
-   "title": "Nathalie Granier, Login Sécurité : Cybersécurité : protéger les systèmes ne suffit plus, il faut protéger ceux qui les défendent",
-   "link": "https://www.zdnet.fr/tribune/nathalie-granier-login-securite-cybersecurite-proteger-les-systemes-ne-suffit-plus-il-faut-proteger-ceux-qui-les-defendent-509993.htm#xtor=RSS-1",
-   "summary": "Tant que le sous-effectif des équipes de sécurité reste un simple sujet RH, il échappe aux grilles de risque cyber. Nathalie Granier, psychologue spécialisée en psychologie sociale et cognitive chez Login Sécurité (groupe Constellation),…",
-   "date": "2026-12-22T05:12:18Z",
    "local": false
   },
   {
