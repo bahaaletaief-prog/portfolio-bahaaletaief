@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-26T14:57:51Z",
+ "updatedAt": "2026-12-26T20:11:38Z",
  "articles": [
+  {
+   "id": "8662955b0b5a47d5",
+   "source": "IT-Connect",
+   "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+   "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+   "summary": "ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer. Le post ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ? a été publié sur…",
+   "date": "2026-12-26T20:08:49Z",
+   "local": false
+  },
   {
    "id": "5a033fe52338eff4",
    "source": "IT-Connect",
