@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-27T15:26:18Z",
+ "updatedAt": "2026-12-27T20:45:09Z",
  "articles": [
+  {
+   "id": "328dbb27537a791f",
+   "source": "IT-Connect",
+   "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+   "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+   "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via…",
+   "date": "2026-12-27T16:00:00Z",
+   "local": false
+  },
   {
    "id": "c04fc70df7443474",
    "source": "IT-Connect",
@@ -17,6 +26,15 @@
    "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
    "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment…",
    "date": "2026-12-27T12:00:00Z",
+   "local": false
+  },
+  {
+   "id": "a8edc4eb1d9c4a58",
+   "source": "ZDNet",
+   "title": "Nouvel iPhone sous le sapin : activez le DNS privé en 2 minutes pour blinder la sécurité de vos proches",
+   "link": "https://www.zdnet.fr/pratique/nouvel-iphone-sous-le-sapin-activez-le-dns-prive-en-2-minutes-pour-blinder-la-securite-de-vos-proches-509654.htm#xtor=RSS-1",
+   "summary": "Entre un nouvel iPhone tout juste déballé au pied du sapin et les connexions sur les réseaux Wi-Fi publics des gares, des aéroports ou des hôtels pendant les vacances de fin d'année, les smartphones de la famille sont particulièrement…",
+   "date": "2026-12-27T07:12:24Z",
    "local": false
   },
   {
@@ -134,24 +152,6 @@
    "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
    "summary": "Après les départs de David Robinson et Caitlin Kalinowski chez OpenAI, Google perd Neel Nanda, responsable de l'interprétabilité. Entre modèles opaques et contrats avec le Pentagone, les DSI et CTO doivent désormais imposer des garde-fous…",
    "date": "2026-12-23T08:12:34Z",
-   "local": false
-  },
-  {
-   "id": "c0c97dfbaea11078",
-   "source": "ZDNet",
-   "title": "Les 4 compétences indispensables aux pros de la sécurité alors que l'IA bouleverse les descriptions de poste",
-   "link": "https://www.zdnet.fr/actualites/les-4-competences-indispensables-aux-pros-de-la-securite-alors-que-lia-bouleverse-les-descriptions-de-poste-509808.htm#xtor=RSS-1",
-   "summary": "Réussir dans le domaine de la cybersécurité n'a jamais été facile. Mais l'IA rend la tâche encore plus ardue. Voici comment lancer votre carrière, d'après une nouvelle étude.",
-   "date": "2026-12-23T07:12:51Z",
-   "local": false
-  },
-  {
-   "id": "24e7fdde2de3f2e2",
-   "source": "IT-Connect",
-   "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
-   "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
-   "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages,…",
-   "date": "2026-12-23T05:00:00Z",
    "local": false
   },
   {
