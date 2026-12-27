@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-26T23:44:52Z",
+ "updatedAt": "2026-12-27T15:26:18Z",
  "articles": [
+  {
+   "id": "c04fc70df7443474",
+   "source": "IT-Connect",
+   "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+   "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+   "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de…",
+   "date": "2026-12-27T13:28:00Z",
+   "local": false
+  },
+  {
+   "id": "184ff0196f7efc02",
+   "source": "IT-Connect",
+   "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+   "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+   "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger. Le post Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment…",
+   "date": "2026-12-27T12:00:00Z",
+   "local": false
+  },
   {
    "id": "8662955b0b5a47d5",
    "source": "IT-Connect",
@@ -134,15 +152,6 @@
    "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
    "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille. Le post RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages,…",
    "date": "2026-12-23T05:00:00Z",
-   "local": false
-  },
-  {
-   "id": "4f3ec8099abac23c",
-   "source": "IT-Connect",
-   "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
-   "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-   "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le…",
-   "date": "2026-12-22T23:15:02Z",
    "local": false
   },
   {
