@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-27T20:45:09Z",
+ "updatedAt": "2026-12-28T06:54:21Z",
  "articles": [
+  {
+   "id": "750a2b0442a8aff5",
+   "source": "ZDNet",
+   "title": "Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe",
+   "link": "https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm#xtor=RSS-1",
+   "summary": "La start-up française Mistral AI a confirmé qu’un tiers non autorisé avait accédé début novembre à des environnements cloud temporaires (sandbox) de son assistant Vibe. Code source GitHub, fichiers importés et clés d’API figurent parmi…",
+   "date": "2026-12-28T08:12:01Z",
+   "local": false
+  },
+  {
+   "id": "409059f55ad680e3",
+   "source": "IT-Connect",
+   "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+   "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+   "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif…",
+   "date": "2026-12-28T05:00:00Z",
+   "local": false
+  },
   {
    "id": "328dbb27537a791f",
    "source": "IT-Connect",
@@ -128,30 +146,12 @@
    "local": false
   },
   {
-   "id": "1c894341ab7984d7",
-   "source": "IT-Connect",
-   "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-   "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-   "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans a été…",
-   "date": "2026-12-23T18:20:00Z",
-   "local": false
-  },
-  {
    "id": "d6816bb764d7f27e",
    "source": "LeMagIT",
    "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
    "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
    "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
    "date": "2026-12-23T11:47:00Z",
-   "local": false
-  },
-  {
-   "id": "b7290aed196adc0a",
-   "source": "ZDNet",
-   "title": "ZD Tech : Google et OpenAI perdent leurs experts sécurité, devez-vous vous inquiéter ?",
-   "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
-   "summary": "Après les départs de David Robinson et Caitlin Kalinowski chez OpenAI, Google perd Neel Nanda, responsable de l'interprétabilité. Entre modèles opaques et contrats avec le Pentagone, les DSI et CTO doivent désormais imposer des garde-fous…",
-   "date": "2026-12-23T08:12:34Z",
    "local": false
   },
   {
