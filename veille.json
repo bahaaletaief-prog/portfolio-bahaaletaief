@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-28T06:54:21Z",
+ "updatedAt": "2026-12-28T19:12:44Z",
  "articles": [
+  {
+   "id": "7c62afa378b2b495",
+   "source": "Le Monde Informatique",
+   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les…",
+   "date": "2026-12-28T14:32:02Z",
+   "local": false
+  },
+  {
+   "id": "bb96711a6c9ce14f",
+   "source": "Le Monde Informatique",
+   "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+   "date": "2026-12-28T14:27:14Z",
+   "local": false
+  },
+  {
+   "id": "3163490981bee373",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à…",
+   "date": "2026-12-28T14:12:00Z",
+   "local": false
+  },
+  {
+   "id": "b62c77b23f5c5502",
+   "source": "IT-Connect",
+   "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+   "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+   "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger. Le post Adminer : cette faille critique permet d’exécuter du code depuis la page de…",
+   "date": "2026-12-28T10:00:00Z",
+   "local": false
+  },
   {
    "id": "750a2b0442a8aff5",
    "source": "ZDNet",
@@ -17,6 +53,15 @@
    "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
    "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif…",
    "date": "2026-12-28T05:00:00Z",
+   "local": false
+  },
+  {
+   "id": "e321cf0405ea02d4",
+   "source": "ZDNet",
+   "title": "Sécurité : Apple vient de corriger une faille zero-day liée à des attaques ciblées",
+   "link": "https://www.zdnet.fr/actualites/securite-apple-vient-de-corriger-une-faille-zero-day-liee-a-des-attaques-ciblees-511026.htm#xtor=RSS-1",
+   "summary": "Tous les utilisateurs des appareils de la marque à la pomme devraient installer la dernière mise à jour afin de corriger une vulnérabilité grave. Voici pourquoi.",
+   "date": "2026-12-28T01:12:05Z",
    "local": false
   },
   {
@@ -65,15 +110,6 @@
    "local": false
   },
   {
-   "id": "5a033fe52338eff4",
-   "source": "IT-Connect",
-   "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
-   "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
-   "summary": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027. Le post Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6…",
-   "date": "2026-12-26T07:00:00Z",
-   "local": false
-  },
-  {
    "id": "285ebfe2b790930e",
    "source": "ZDNet",
    "title": "Sécurité, autonomie, performances : 5 fonctions natives de Samsung One UI à activer sur vos Galaxy",
@@ -119,15 +155,6 @@
    "local": false
   },
   {
-   "id": "3d6942c3264864a0",
-   "source": "ZDNet",
-   "title": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
-   "link": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
-   "summary": "En 20 minutes, un étudiant de Stanford a reconstitué 90 % de documents déchiquetés de l'affaire Epstein grâce à GPT 6.3 Astra d'OpenAI. Si la détection de codes PIN par vidéo reste contestée par The Verge, les entreprises doivent déjà…",
-   "date": "2026-12-24T08:12:46Z",
-   "local": false
-  },
-  {
    "id": "276ba8048c9cd2f9",
    "source": "Le Monde Informatique",
    "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
@@ -152,33 +179,6 @@
    "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
    "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
    "date": "2026-12-23T11:47:00Z",
-   "local": false
-  },
-  {
-   "id": "af0348ccfa7791f4",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
-   "summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet. Elles préconisent également…",
-   "date": "2026-12-22T10:49:57Z",
-   "local": false
-  },
-  {
-   "id": "176dab75a0330437",
-   "source": "Le Monde Informatique",
-   "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
-   "summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
-   "date": "2026-12-22T09:14:46Z",
-   "local": false
-  },
-  {
-   "id": "5b34141287386e8b",
-   "source": "Le Monde Informatique",
-   "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
-   "summary": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des…",
-   "date": "2026-12-21T16:00:57Z",
    "local": false
   },
   {
@@ -215,15 +215,6 @@
    "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
    "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article 10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «…",
    "date": "2026-12-18T12:00:00Z",
-   "local": false
-  },
-  {
-   "id": "69b00ae56f196a1f",
-   "source": "LeMagIT",
-   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
-   "link": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
-   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
-   "date": "2026-12-18T11:15:00Z",
    "local": false
   },
   {
