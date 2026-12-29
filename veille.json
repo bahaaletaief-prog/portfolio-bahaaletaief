@@ -1,6 +1,51 @@
 {
- "updatedAt": "2026-12-29T12:45:12Z",
+ "updatedAt": "2026-12-29T22:15:32Z",
  "articles": [
+  {
+   "id": "f6690d688b459850",
+   "source": "IT-Connect",
+   "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+   "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+   "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués…",
+   "date": "2026-12-29T22:00:00Z",
+   "local": false
+  },
+  {
+   "id": "deb9f63f08ab3795",
+   "source": "IT-Connect",
+   "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
+   "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
+   "summary": "La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir. Le post GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en…",
+   "date": "2026-12-29T20:48:00Z",
+   "local": false
+  },
+  {
+   "id": "26a9d76915e0ee62",
+   "source": "IT-Connect",
+   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
+   "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+   "summary": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler. Le post Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous…",
+   "date": "2026-12-29T15:16:20Z",
+   "local": false
+  },
+  {
+   "id": "207b505969080bc8",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+   "summary": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage…",
+   "date": "2026-12-29T14:56:49Z",
+   "local": true
+  },
+  {
+   "id": "8c1778d12aea2629",
+   "source": "Le Monde Informatique",
+   "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+   "summary": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant les congés. Dans deux entretiens accordés à LMI, Benoît Grunemwald,…",
+   "date": "2026-12-29T14:00:00Z",
+   "local": false
+  },
   {
    "id": "c4b01e337c739900",
    "source": "Le Monde Informatique",
@@ -74,39 +119,12 @@
    "local": false
   },
   {
-   "id": "409059f55ad680e3",
-   "source": "IT-Connect",
-   "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
-   "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
-   "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer. Le post authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif…",
-   "date": "2026-12-28T05:00:00Z",
-   "local": false
-  },
-  {
    "id": "e321cf0405ea02d4",
    "source": "ZDNet",
    "title": "Sécurité : Apple vient de corriger une faille zero-day liée à des attaques ciblées",
    "link": "https://www.zdnet.fr/actualites/securite-apple-vient-de-corriger-une-faille-zero-day-liee-a-des-attaques-ciblees-511026.htm#xtor=RSS-1",
    "summary": "Tous les utilisateurs des appareils de la marque à la pomme devraient installer la dernière mise à jour afin de corriger une vulnérabilité grave. Voici pourquoi.",
    "date": "2026-12-28T01:12:05Z",
-   "local": false
-  },
-  {
-   "id": "328dbb27537a791f",
-   "source": "IT-Connect",
-   "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
-   "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
-   "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez. Le post Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via…",
-   "date": "2026-12-27T16:00:00Z",
-   "local": false
-  },
-  {
-   "id": "c04fc70df7443474",
-   "source": "IT-Connect",
-   "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
-   "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
-   "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer. Le post MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de…",
-   "date": "2026-12-27T13:28:00Z",
    "local": false
   },
   {
@@ -128,15 +146,6 @@
    "local": false
   },
   {
-   "id": "179c2b692d23d073",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
-   "summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à…",
-   "date": "2026-12-25T15:27:38Z",
-   "local": true
-  },
-  {
    "id": "696cb3bbdef53a08",
    "source": "ZDNet",
    "title": "Sécurité pratique : utilisateurs des clés de sécurité YubiKey, vérifiez un point précis !",
@@ -144,15 +153,6 @@
    "summary": "Les produits de cette marque sont une excellente solution de protection contre le phishing. Mais saviez-vous que leur micrologiciel ne peut pas être mis à jour ? Si votre modèle date et que vous vous en servez pour accéder à beaucoup de…",
    "date": "2026-12-25T01:12:07Z",
    "local": false
-  },
-  {
-   "id": "3c227952aeebfb16",
-   "source": "Le Monde Informatique",
-   "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
-   "summary": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni…",
-   "date": "2026-12-24T18:19:58Z",
-   "local": true
   },
   {
    "id": "537bdb56ebea4586",
@@ -166,9 +166,9 @@
   {
    "id": "e0e3921e467ff565",
    "source": "CERT-FR · alertes",
-   "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-   "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des…",
+   "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les…",
    "date": "2026-12-24T00:00:00Z",
    "local": false
   },
