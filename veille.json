@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-29T03:02:33Z",
+ "updatedAt": "2026-12-29T12:45:12Z",
  "articles": [
+  {
+   "id": "c4b01e337c739900",
+   "source": "Le Monde Informatique",
+   "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+   "summary": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un entretien accordé au Monde Informatique, Jeanne Heuré,…",
+   "date": "2026-12-29T12:10:15Z",
+   "local": false
+  },
   {
    "id": "fc1891c62632c13d",
    "source": "IT-Connect",
@@ -152,15 +161,6 @@
    "link": "https://www.zdnet.fr/actualites/ces-piratages-de-2026-dont-on-se-souviendra-510873.htm#xtor=RSS-1",
    "summary": "Cette année, le traditionnel bilan des attaques informatiques a un goût de changement d’époque.",
    "date": "2026-12-24T11:12:01Z",
-   "local": false
-  },
-  {
-   "id": "276ba8048c9cd2f9",
-   "source": "Le Monde Informatique",
-   "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
-   "summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal…",
-   "date": "2026-12-24T08:00:00Z",
    "local": false
   },
   {
