@@ -1,6 +1,69 @@
 {
- "updatedAt": "2026-12-30T06:46:35Z",
+ "updatedAt": "2026-12-30T16:16:07Z",
  "articles": [
+  {
+   "id": "ae5d47b90e58809f",
+   "source": "IT-Connect",
+   "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
+   "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
+   "summary": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque. Le post Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient…",
+   "date": "2026-12-30T14:12:24Z",
+   "local": false
+  },
+  {
+   "id": "529a7b8aef7f2e53",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+   "summary": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission concerne un…",
+   "date": "2026-12-30T13:35:16Z",
+   "local": false
+  },
+  {
+   "id": "16090b83558322e4",
+   "source": "ZDNet",
+   "title": "Canal+ et Monoprix touchés par des cyberattaques",
+   "link": "https://www.zdnet.fr/actualites/canal-et-monoprix-touches-par-des-cyberattaques-511115.htm#xtor=RSS-1",
+   "summary": "En décembre, Monoprix et Canal+ ont informé leurs clients d’un risque de compromission de leurs données personnelles. La fuite touchant le groupe audiovisuel est la conséquence d’un incident de sécurité chez son prestataire Isoskèle.",
+   "date": "2026-12-30T12:12:07Z",
+   "local": false
+  },
+  {
+   "id": "c6db8670e82820d8",
+   "source": "Le Monde Informatique",
+   "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+   "summary": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets…",
+   "date": "2026-12-30T11:53:13Z",
+   "local": true
+  },
+  {
+   "id": "2fa926cea06373ca",
+   "source": "ZDNet",
+   "title": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
+   "link": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
+   "summary": "Sept chercheurs et anciens salariés du secteur de l’IA mettent en cause les pratiques internes des deux entreprises dans des témoignages sous serment.",
+   "date": "2026-12-30T10:12:24Z",
+   "local": false
+  },
+  {
+   "id": "437837e158ce1558",
+   "source": "Le Monde Informatique",
+   "title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+   "summary": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un message…",
+   "date": "2026-12-30T09:53:43Z",
+   "local": false
+  },
+  {
+   "id": "2a7ceac7ee14cdd0",
+   "source": "ZDNet",
+   "title": "Gemini 4 piraté : la question des poids du modèle reste sans réponse",
+   "link": "https://www.zdnet.fr/actualites/gemini-4-pirate-la-question-des-poids-du-modele-reste-sans-reponse-511094.htm#xtor=RSS-1",
+   "summary": "Un intrus est parvenu à copier une partie des secrets de Gemini 4 Hydrogen et Carbon. Google assure que les données de ses clients sont intactes, mais reste muet sur l’étendue exacte du vol.",
+   "date": "2026-12-30T09:12:09Z",
+   "local": false
+  },
   {
    "id": "6b05d05b0b4a661d",
    "source": "IT-Connect",
@@ -74,42 +137,6 @@
    "local": false
   },
   {
-   "id": "fc1891c62632c13d",
-   "source": "IT-Connect",
-   "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-   "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-   "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post Vim : un simple fichier texte peut exécuter des commandes à votre insu…",
-   "date": "2026-12-28T22:18:00Z",
-   "local": false
-  },
-  {
-   "id": "7c62afa378b2b495",
-   "source": "Le Monde Informatique",
-   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
-   "summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les…",
-   "date": "2026-12-28T14:32:02Z",
-   "local": false
-  },
-  {
-   "id": "bb96711a6c9ce14f",
-   "source": "Le Monde Informatique",
-   "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
-   "summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
-   "date": "2026-12-28T14:27:14Z",
-   "local": false
-  },
-  {
-   "id": "3163490981bee373",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
-   "summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à…",
-   "date": "2026-12-28T14:12:00Z",
-   "local": false
-  },
-  {
    "id": "750a2b0442a8aff5",
    "source": "ZDNet",
    "title": "Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe",
@@ -137,33 +164,6 @@
    "local": false
   },
   {
-   "id": "285ebfe2b790930e",
-   "source": "ZDNet",
-   "title": "Sécurité, autonomie, performances : 5 fonctions natives de Samsung One UI à activer sur vos Galaxy",
-   "link": "https://www.zdnet.fr/pratique/securite-autonomie-performances-5-fonctions-natives-de-samsung-one-ui-a-activer-sur-vos-galaxy-510913.htm#xtor=RSS-1",
-   "summary": "Cinq réglages gratuits cachés dans Maintenance de l’appareil (One UI) permettent d’améliorer l’autonomie, les performances et la sécurité de votre Samsung Galaxy en moins d’une minute chacun.",
-   "date": "2026-12-26T03:12:42Z",
-   "local": false
-  },
-  {
-   "id": "696cb3bbdef53a08",
-   "source": "ZDNet",
-   "title": "Sécurité pratique : utilisateurs des clés de sécurité YubiKey, vérifiez un point précis !",
-   "link": "https://www.zdnet.fr/pratique/securite-pratique-utilisateurs-des-cles-de-securite-yubikey-verifiez-un-point-precis-510980.htm#xtor=RSS-1",
-   "summary": "Les produits de cette marque sont une excellente solution de protection contre le phishing. Mais saviez-vous que leur micrologiciel ne peut pas être mis à jour ? Si votre modèle date et que vous vous en servez pour accéder à beaucoup de…",
-   "date": "2026-12-25T01:12:07Z",
-   "local": false
-  },
-  {
-   "id": "537bdb56ebea4586",
-   "source": "ZDNet",
-   "title": "Ces piratages de 2026 dont on se souviendra",
-   "link": "https://www.zdnet.fr/actualites/ces-piratages-de-2026-dont-on-se-souviendra-510873.htm#xtor=RSS-1",
-   "summary": "Cette année, le traditionnel bilan des attaques informatiques a un goût de changement d’époque.",
-   "date": "2026-12-24T11:12:01Z",
-   "local": false
-  },
-  {
    "id": "e0e3921e467ff565",
    "source": "CERT-FR · alertes",
    "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
@@ -179,15 +179,6 @@
    "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
    "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
    "date": "2026-12-23T11:47:00Z",
-   "local": false
-  },
-  {
-   "id": "c1ca686b2a410c7e",
-   "source": "LeMagIT",
-   "title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
-   "link": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
-   "summary": "La triste litanie des vulnérabilités critiques exploitées dans le cadre de cyberattaques se poursuit, avec quatre nouvelles d'entres elles.",
-   "date": "2026-12-21T12:44:00Z",
    "local": false
   },
   {
