@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-30T22:14:52Z",
+ "updatedAt": "2026-12-31T06:45:22Z",
  "articles": [
+  {
+   "id": "2718d59007ff6191",
+   "source": "IT-Connect",
+   "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+   "link": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+   "summary": "Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir. Le post Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables a…",
+   "date": "2026-12-31T06:00:00Z",
+   "local": false
+  },
+  {
+   "id": "7f722788475c5ead",
+   "source": "IT-Connect",
+   "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+   "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+   "summary": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais exploitée…",
+   "date": "2026-12-30T22:39:00Z",
+   "local": false
+  },
   {
    "id": "a2f1358a5a488a8d",
    "source": "IT-Connect",
@@ -89,24 +107,6 @@
    "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
    "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS…",
    "date": "2026-12-30T05:00:00Z",
-   "local": false
-  },
-  {
-   "id": "f2e392650d5e6ad0",
-   "source": "IT-Connect",
-   "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
-   "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
-   "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à des attaques…",
-   "date": "2026-12-29T23:32:53Z",
-   "local": false
-  },
-  {
-   "id": "f6690d688b459850",
-   "source": "IT-Connect",
-   "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
-   "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
-   "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués…",
-   "date": "2026-12-29T22:00:00Z",
    "local": false
   },
   {
