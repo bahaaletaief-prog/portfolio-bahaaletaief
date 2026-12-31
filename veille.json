@@ -1,6 +1,87 @@
 {
- "updatedAt": "2026-12-31T06:45:22Z",
+ "updatedAt": "2026-12-31T16:30:07Z",
  "articles": [
+  {
+   "id": "0a6b5988fc2cb478",
+   "source": "IT-Connect",
+   "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+   "link": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+   "summary": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait. Le post Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par…",
+   "date": "2026-12-31T16:03:00Z",
+   "local": false
+  },
+  {
+   "id": "9b9efc71ae98b1fa",
+   "source": "IT-Connect",
+   "title": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+   "link": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+   "summary": "TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer. Le post TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le…",
+   "date": "2026-12-31T15:24:39Z",
+   "local": false
+  },
+  {
+   "id": "f7930987ba2600dd",
+   "source": "Le Monde Informatique",
+   "title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+   "summary": "WhatsApp déconnecte déjà les utilisateurs dont les comptes présentent des signes de compromission. À partir de janvier 2027, l'accès à la messagerie de Meta dépendra également du niveau de sécurité d'iOS. Cette mesure pourrait contraindre…",
+   "date": "2026-12-31T14:15:00Z",
+   "local": false
+  },
+  {
+   "id": "e5b68a2803c22923",
+   "source": "Le Monde Informatique",
+   "title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+   "summary": "Une vulnérabilité dans le pilote de pavé tactile de plusieurs générations de PC portables Asus permet une élévation de privilèges sous Windows. Après avoir préconisé l'abandon des machines concernées, le constructeur recommande désormais…",
+   "date": "2026-12-31T13:15:00Z",
+   "local": false
+  },
+  {
+   "id": "ab2c7bd78a0e47c9",
+   "source": "LeMagIT",
+   "title": "Cybersécurité : comment l’IA a changé la donne en 2026",
+   "link": "https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026",
+   "summary": "Les cyberattaques explosent avec l’IA agentique ; la sécurité primera, avec interruptions temporaires de services. Le prix à payer en attendant, au moins, de résorber la dette technique.",
+   "date": "2026-12-31T10:14:00Z",
+   "local": false
+  },
+  {
+   "id": "1dd5689d1402878d",
+   "source": "ZDNet",
+   "title": "L’Assemblée nationale visée par une attaque informatique, le gouvernement pressé « d’agir »",
+   "link": "https://www.zdnet.fr/actualites/lassemblee-nationale-visee-par-une-attaque-informatique-le-gouvernement-presse-dagir-511129.htm#xtor=RSS-1",
+   "summary": "Le Palais-Bourbon a été victime d’une attaque par défacement suivi d’une revendication d’une fuite de données.",
+   "date": "2026-12-31T09:12:01Z",
+   "local": false
+  },
+  {
+   "id": "949b0ea55ce67b50",
+   "source": "IT-Connect",
+   "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+   "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+   "summary": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi OS : cette faille critique permet de contourner l’authentification…",
+   "date": "2026-12-31T09:00:00Z",
+   "local": false
+  },
+  {
+   "id": "129b7f88cc5df721",
+   "source": "Le Monde Informatique",
+   "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+   "summary": "Présent depuis plus d'un quart de siècle dans la bibliothèque GNU C, un défaut de filtrage d'une variable d'environnement expose plusieurs distributions Linux à une élévation de privilèges. Un chercheur de Wakefield a publié un code…",
+   "date": "2026-12-31T08:07:28Z",
+   "local": false
+  },
+  {
+   "id": "f426c20d000b87bf",
+   "source": "Le Monde Informatique",
+   "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+   "summary": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de modèles ou de données clients n'a été relevé, d'après une source…",
+   "date": "2026-12-31T07:45:00Z",
+   "local": false
+  },
   {
    "id": "2718d59007ff6191",
    "source": "IT-Connect",
@@ -26,24 +107,6 @@
    "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
    "summary": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger. Le post Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans…",
    "date": "2026-12-30T21:39:00Z",
-   "local": false
-  },
-  {
-   "id": "6fd509a6ae96e49b",
-   "source": "IT-Connect",
-   "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
-   "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
-   "summary": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir. Le post La fondation Apache piratée à cause d’une démo en ligne avec un accès…",
-   "date": "2026-12-30T20:57:00Z",
-   "local": false
-  },
-  {
-   "id": "ae5d47b90e58809f",
-   "source": "IT-Connect",
-   "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-   "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
-   "summary": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque. Le post Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient…",
-   "date": "2026-12-30T14:12:24Z",
    "local": false
   },
   {
@@ -83,57 +146,12 @@
    "local": false
   },
   {
-   "id": "437837e158ce1558",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
-   "summary": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un message…",
-   "date": "2026-12-30T09:53:43Z",
-   "local": false
-  },
-  {
    "id": "2a7ceac7ee14cdd0",
    "source": "ZDNet",
    "title": "Gemini 4 piraté : la question des poids du modèle reste sans réponse",
    "link": "https://www.zdnet.fr/actualites/gemini-4-pirate-la-question-des-poids-du-modele-reste-sans-reponse-511094.htm#xtor=RSS-1",
    "summary": "Un intrus est parvenu à copier une partie des secrets de Gemini 4 Hydrogen et Carbon. Google assure que les données de ses clients sont intactes, mais reste muet sur l’étendue exacte du vol.",
    "date": "2026-12-30T09:12:09Z",
-   "local": false
-  },
-  {
-   "id": "6b05d05b0b4a661d",
-   "source": "IT-Connect",
-   "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-   "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-   "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS…",
-   "date": "2026-12-30T05:00:00Z",
-   "local": false
-  },
-  {
-   "id": "207b505969080bc8",
-   "source": "Le Monde Informatique",
-   "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
-   "summary": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage…",
-   "date": "2026-12-29T14:56:49Z",
-   "local": true
-  },
-  {
-   "id": "8c1778d12aea2629",
-   "source": "Le Monde Informatique",
-   "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
-   "summary": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant les congés. Dans deux entretiens accordés à LMI, Benoît Grunemwald,…",
-   "date": "2026-12-29T14:00:00Z",
-   "local": false
-  },
-  {
-   "id": "c4b01e337c739900",
-   "source": "Le Monde Informatique",
-   "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
-   "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
-   "summary": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un entretien accordé au Monde Informatique, Jeanne Heuré,…",
-   "date": "2026-12-29T12:10:15Z",
    "local": false
   },
   {
@@ -155,30 +173,12 @@
    "local": false
   },
   {
-   "id": "a8edc4eb1d9c4a58",
-   "source": "ZDNet",
-   "title": "Nouvel iPhone sous le sapin : activez le DNS privé en 2 minutes pour blinder la sécurité de vos proches",
-   "link": "https://www.zdnet.fr/pratique/nouvel-iphone-sous-le-sapin-activez-le-dns-prive-en-2-minutes-pour-blinder-la-securite-de-vos-proches-509654.htm#xtor=RSS-1",
-   "summary": "Entre un nouvel iPhone tout juste déballé au pied du sapin et les connexions sur les réseaux Wi-Fi publics des gares, des aéroports ou des hôtels pendant les vacances de fin d'année, les smartphones de la famille sont particulièrement…",
-   "date": "2026-12-27T07:12:24Z",
-   "local": false
-  },
-  {
    "id": "e0e3921e467ff565",
    "source": "CERT-FR · alertes",
    "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-   "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les…",
+   "summary": "**[Mise à jour du 31 décembre 2026]** L'éditeur a effectué plusieurs mises à jour de son avis, notamment pour indiquer que : * la branche 24, pourtant encore activement maintenue, ne recevra pas de correctif pour les vulnérabilités citées…",
    "date": "2026-12-24T00:00:00Z",
-   "local": false
-  },
-  {
-   "id": "d6816bb764d7f27e",
-   "source": "LeMagIT",
-   "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
-   "link": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
-   "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
-   "date": "2026-12-23T11:47:00Z",
    "local": false
   },
   {
