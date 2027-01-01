@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-31T16:30:07Z",
+ "updatedAt": "2027-01-01T01:27:14Z",
  "articles": [
+  {
+   "id": "dab43d25f3d42723",
+   "source": "IT-Connect",
+   "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+   "link": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+   "summary": "GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel. Le post GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de…",
+   "date": "2026-12-31T19:35:54Z",
+   "local": false
+  },
   {
    "id": "0a6b5988fc2cb478",
    "source": "IT-Connect",
@@ -98,15 +107,6 @@
    "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
    "summary": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ? Le post VMware vCenter : une faille corrigée mi-décembre est désormais exploitée…",
    "date": "2026-12-30T22:39:00Z",
-   "local": false
-  },
-  {
-   "id": "a2f1358a5a488a8d",
-   "source": "IT-Connect",
-   "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
-   "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
-   "summary": "Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger. Le post Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans…",
-   "date": "2026-12-30T21:39:00Z",
    "local": false
   },
   {
