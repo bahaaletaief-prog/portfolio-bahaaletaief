@@ -1,6 +1,15 @@
 {
- "updatedAt": "2027-01-01T01:27:14Z",
+ "updatedAt": "2027-01-01T12:56:20Z",
  "articles": [
+  {
+   "id": "0385322179fef8e0",
+   "source": "ZDNet",
+   "title": "Avast Premium Security : un ordinateur et un smartphone protégés dès 41,88 €",
+   "link": "https://www.zdnet.fr/publicite/avast-premium-security-un-ordinateur-et-un-smartphone-proteges-des-4188-e-511154.htm#xtor=RSS-1",
+   "summary": "Avast élargit sa protection aux smartphones avec une application mobile offerte. Son offre à 41,88 € permet de sécuriser un ordinateur et un téléphone pendant un an.",
+   "date": "2027-01-01T10:01:28Z",
+   "local": false
+  },
   {
    "id": "dab43d25f3d42723",
    "source": "IT-Connect",
@@ -161,15 +170,6 @@
    "link": "https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm#xtor=RSS-1",
    "summary": "La start-up française Mistral AI a confirmé qu’un tiers non autorisé avait accédé début novembre à des environnements cloud temporaires (sandbox) de son assistant Vibe. Code source GitHub, fichiers importés et clés d’API figurent parmi…",
    "date": "2026-12-28T08:12:01Z",
-   "local": false
-  },
-  {
-   "id": "e321cf0405ea02d4",
-   "source": "ZDNet",
-   "title": "Sécurité : Apple vient de corriger une faille zero-day liée à des attaques ciblées",
-   "link": "https://www.zdnet.fr/actualites/securite-apple-vient-de-corriger-une-faille-zero-day-liee-a-des-attaques-ciblees-511026.htm#xtor=RSS-1",
-   "summary": "Tous les utilisateurs des appareils de la marque à la pomme devraient installer la dernière mise à jour afin de corriger une vulnérabilité grave. Voici pourquoi.",
-   "date": "2026-12-28T01:12:05Z",
    "local": false
   },
   {
