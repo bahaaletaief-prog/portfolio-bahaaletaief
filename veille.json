@@ -1,6 +1,15 @@
 {
- "updatedAt": "2027-01-01T22:19:39Z",
+ "updatedAt": "2027-01-02T06:42:57Z",
  "articles": [
+  {
+   "id": "e99a476fcb3c745d",
+   "source": "IT-Connect",
+   "title": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+   "link": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+   "summary": "Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger. Le post Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID…",
+   "date": "2027-01-02T06:00:00Z",
+   "local": false
+  },
   {
    "id": "487e2d6dec3ae985",
    "source": "IT-Connect",
@@ -89,15 +98,6 @@
    "link": "https://www.zdnet.fr/actualites/lassemblee-nationale-visee-par-une-attaque-informatique-le-gouvernement-presse-dagir-511129.htm#xtor=RSS-1",
    "summary": "Le Palais-Bourbon a été victime d’une attaque par défacement suivi d’une revendication d’une fuite de données.",
    "date": "2026-12-31T09:12:01Z",
-   "local": false
-  },
-  {
-   "id": "949b0ea55ce67b50",
-   "source": "IT-Connect",
-   "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
-   "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
-   "summary": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi OS : cette faille critique permet de contourner l’authentification…",
-   "date": "2026-12-31T09:00:00Z",
    "local": false
   },
   {
